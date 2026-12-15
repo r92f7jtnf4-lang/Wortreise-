@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wortreise — Road to Germany</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f0e4;color:#243d34;font:16px system-ui,sans-serif}header{background:#24483d;color:#fff;padding:32px 6%;border-bottom:6px solid #d9a74d}h1{font: bold 42px Georgia;margin:8px 0}main{max-width:950px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}button{background:#315b4b;color:white;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;font:inherit}button.alt{background:#a44e38}input,select,textarea{font:inherit;padding:12px;border:1px solid #c7c9b9;border-radius:10px;max-width:100%;background:white}input{width:100%}.panel{background:#fffdf7;padding:22px;border-radius:18px;margin:14px 0;box-shadow:0 4px 18px #243d3410}.muted{color:#68776c;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.tile{background:#e9e5d5;padding:16px;border-radius:14px}h2{margin-top:0}h3{margin-bottom:8px}progress{width:100%;accent-color:#315b4b}a{color:#315b4b}svg{width:100%;height:130px}button:focus,input:focus{outline:3px solid #d9a74d} .line{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.line input{flex:1;min-width:140px}</style><header><small>DEUTSCH • 日本語 • ENGLISH • 中文</small><h1>Wortreise</h1><div>你的德國單字旅行手帳 · Road to Germany</div></header><main><nav id="nav"></nav><div id="app"></div></main><script>
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wortreise 4.0 — Road to Germany</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f0e4;color:#243d34;font:16px system-ui,sans-serif}header{background:#24483d;color:#fff;padding:32px 6%;border-bottom:6px solid #d9a74d}h1{font: bold 42px Georgia;margin:8px 0}main{max-width:950px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}button{background:#315b4b;color:white;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;font:inherit}button.alt{background:#a44e38}input,select,textarea{font:inherit;padding:12px;border:1px solid #c7c9b9;border-radius:10px;max-width:100%;background:white}input{width:100%}.panel{background:#fffdf7;padding:22px;border-radius:18px;margin:14px 0;box-shadow:0 4px 18px #243d3410}.muted{color:#68776c;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.tile{background:#e9e5d5;padding:16px;border-radius:14px}h2{margin-top:0}h3{margin-bottom:8px}progress{width:100%;accent-color:#315b4b}a{color:#315b4b}svg{width:100%;height:130px}button:focus,input:focus{outline:3px solid #d9a74d} .line{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.line input{flex:1;min-width:140px}</style><header><small>DEUTSCH • 日本語 • ENGLISH • 中文</small><h1>Wortreise</h1><div>你的德國單字旅行手帳 · Road to Germany · v4.0</div></header><main><nav id="nav"></nav><div id="app"></div></main><script>
 const raw=`erledigen|v|完成、處理|済ませる|to complete|erledigt, erledigte, hat erledigt|Ich erledige heute meine Aufgaben.
 vermeiden|v|避免|避ける|to avoid|vermeidet, vermied, hat vermieden|Ich vermeide unnötigen Stress.
 vereinbaren|v|約定|取り決める|to arrange|vereinbart, vereinbarte, hat vereinbart|Wir vereinbaren einen Termin.
@@ -53,7 +53,252 @@ aufmerksam|adj|專注的|注意深い|attentive|aufmerksamer, am aufmerksamsten|
 geduldig|adj|有耐心的|忍耐強い|patient|geduldiger, am geduldigsten|Du musst geduldig sein.
 selbstständig|adj|獨立的|自立した|independent|selbstständiger, am selbstständigsten|Ich arbeite selbstständig.
 verständlich|adj|易懂的|分かりやすい|understandable|verständlicher, am verständlichsten|Die Erklärung ist verständlich.
-angenehm|adj|舒適愉快的|心地よい|pleasant|angenehmer, am angenehmsten|Das Wetter ist angenehm.`;
-let db=raw.split('\n').map(x=>x.split('|'));const key='wortreise-v1';let s;try{s=JSON.parse(localStorage.getItem(key))||{}}catch(e){s={}};s.saved??=[];s.seen??=['das Angebot','das Ziel','das Zeugnis','selten','tauschen','hart','sparen','leer','passen'];s.master??=[];s.custom??=[];db.push(...s.custom);let page='查單字',q=[],current=null,stats={right:0,total:0},feedback='',locked=false;const $=x=>document.getElementById(x);const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function persist(){try{localStorage.setItem(key,JSON.stringify(s))}catch(e){alert('此瀏覽器無法儲存資料，請使用備份功能。')}}function get(w){return db.find(x=>x[0]===w)}function save(w){if(!s.saved.includes(w))s.saved.push(w);persist();document.querySelectorAll("[data-save]").forEach(b=>{if(b.dataset.save===w)b.textContent="✓ 已收藏"})}function say(w){if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(w);u.lang='de-DE';speechSynthesis.speak(u)}}function card(w){return `<div class="panel"><div class="muted">${esc(w[1])}</div><h2>${esc(w[0])}</h2><p>🇹🇼 ${esc(w[2])}<br>🇯🇵 ${esc(w[3])}<br>🇬🇧 ${esc(w[4])}</p><p><b>形態變化</b><br>${esc(w[5])}</p><p><b>例句</b><br>${esc(w[6])}</p><div class="line"><button data-say="${esc(w[0])}">🔊 發音</button><button data-save="${esc(w[0])}">${s.saved.includes(w[0])?'✓ 已收藏':'＋ 收藏'}</button></div></div>`}function daily(){let d=new Date().toLocaleDateString('sv-SE');if(s.day!==d){let groups=['v','der','die','das','adj'].map(t=>db.filter(w=>w[1]===t&&!s.seen.includes(w[0])));let g=groups.find(a=>a.length>=10)||groups.sort((a,b)=>b.length-a.length)[0];s.today=g.slice(0,15).map(w=>w[0]);s.day=d;persist()}return (s.today||[]).map(get).filter(Boolean)}function start(words){if(!words.length)return alert('請先收藏或加入單字');q=words.slice(0,10).flatMap(w=>[{w,d:0,n:0},{w,d:1,n:0}]);q.sort((a,b)=>a.d-b.d);stats={right:0,total:0};current=q.shift();feedback='';locked=false;page='測驗';render()}function norm(x){return x.trim().toLowerCase().replace(/[，、；。,.!?]/g,' ').replace(/\s+/g,' ')}function answer(force){if(locked||!current)return;let a=$('ans').value,w=current.w;let ok=force===true||(current.d===0?norm(a)===norm(w[0]):w[2].split(/[、，；]/).some(t=>norm(t)===norm(a)));stats.total++;if(ok){stats.right++;current.n++;if(current.n<2)q.push(current)}else{current.n=0;q.splice(Math.min(2,q.length),0,current)}if(!s.seen.includes(w[0]))s.seen.push(w[0]);persist();feedback=(ok?'✓ 正確':'再練一次')+' · '+w[0]+' — '+w[2];locked=true;render()}function next(){if(!locked)return;current=q.shift();locked=false;feedback='';if(!current){s.master=[...new Set([...s.master,...sessionWords])];persist()}render()}let sessionWords=[];function launch(ws){sessionWords=ws.slice(0,10).map(w=>w[0]);start(ws)}function render(){ $('nav').innerHTML=['查單字','每日推薦','單字庫','測驗','德國探索','設定'].map(t=>`<button class="${page===t?'alt':''}" data-page="${t}">${t}</button>`).join('');let h='';if(page==='查單字')h=`<div class="panel"><h2>Wörterbuch</h2><form id="search"><div class="line"><input id="term" placeholder="輸入德文、中文、日文或英文" required><button>查詢</button></div></form><p class="muted">內建 ${db.length} 筆詞條，查無結果時自動查詢德語維基詞典。動詞顯示第三人稱現在式、過去式、完成式。</p></div><div id="results">${card(db[0])}</div>`;if(page==='每日推薦'){let a=daily();h=`<div class="panel"><h2>今日單字 · ${a.length} 個</h2><p>同詞性推薦，排除已記錄考過的詞。詞庫不足時不以舊詞補足。</p><button id="all">全部收藏</button> <button id="dailytest">開始前十個測驗</button></div>`+a.map(card).join('')}if(page==='單字庫')h=`<div class="panel"><h2>Meine Wörter · ${s.saved.length}</h2><p>已熟練 ${s.master.length} 個</p><button id="test">測驗未熟練單字</button> <button id="review">複習收藏</button></div>`+s.saved.map(get).filter(Boolean).map(w=>card(w)+`<button class="alt" data-remove="${esc(w[0])}">移除收藏</button>`).join('');if(page==='測驗')h=current?`<div class="panel"><div class="muted">${current.d?'德翻中':'中翻德（名詞須含冠詞）'} · 剩餘 ${q.length+1} 項待熟練</div><h1>${esc(current.w[current.d?0:2])}</h1><form id="quiz"><input id="ans" autocomplete="off" ${locked?'disabled':''} placeholder="輸入答案"><p>${locked?`<b>${esc(feedback)}</b><br><button type="button" id="next">下一題</button>`:'<button>確認答案</button>'}</p></form><p>正確 ${stats.right} / ${stats.total} · 每個方向連續答對兩次才算熟練</p></div>`:`<div class="panel"><h2>${stats.total?'旅行印章已取得！':'準備好出發了嗎？'}</h2><p>${stats.total?'本輪正確率 '+Math.round(stats.right/stats.total*100)+'%':'從單字庫或每日推薦開始測驗。'}</p></div>`;if(page==='德國探索')h=`<div class="panel"><h2>Deutschland entdecken</h2><div class="grid">${[['Köln','科隆大教堂','der Dom · 大教堂','雙塔哥德式建築，科隆的地標。'],['Berlin','布蘭登堡門','das Tor · 城門','柏林的重要歷史象徵。'],['München','啤酒花園','der Biergarten · 啤酒花園','巴伐利亞的戶外社交文化。'],['Füssen','新天鵝堡','das Schloss · 城堡','位於巴伐利亞阿爾卑斯山麓。']].map((p,i)=>`<div class="tile"><svg viewBox="0 0 180 100"><rect width="180" height="100" rx="12" fill="#d8e1d0"/><circle cx="145" cy="20" r="12" fill="#d9a74d"/><path d="M0 95L40 55 70 85 120 45 180 95" fill="#91ab92"/><g fill="#a44e38">${i===0?'<path d="M40 85V30L55 4 70 30V85H110V30L125 4 140 30V85Z"/>':i===1?'<path d="M30 30H150V42H30Z M40 42H52V85H40Z M70 42H82V85H70Z M100 42H112V85H100Z M130 42H142V85H130Z"/>':i===2?'<path d="M25 45L90 12 155 45Z M45 45H135V85H45Z"/>':'<path d="M35 85V35L50 12 65 35V85H75V45L90 20 105 45V85H115V25L130 3 145 25V85Z"/>'}</g></svg><h3>${p[0]}</h3>${p[1]}<details><summary>探索文化</summary><p>${p[2]}</p><p>${p[3]}</p></details></div>`).join('')}</div></div>`;if(page==='設定')h=`<div class="panel"><h2>學習紀錄</h2><p>已考過 ${s.seen.length} 個詞。可匯入以前考過的單字，每行一個。</p><textarea id="old" rows="5" placeholder="der Tisch"></textarea><p><button id="import">匯入舊單字</button> <button id="backup">匯出備份</button></p><label>還原備份 <input type="file" id="restore" accept="application/json"></label></div><div class="panel"><h2>新增詞條</h2><form id="custom">${['德文（名詞含冠詞）','詞性 v / der / die / das / adj','中文（同義詞用、分隔）','日文','英文','形態變化','德文例句'].map((p,i)=>`<p><input required name="f${i}" placeholder="${p}"></p>`).join('')}<button>新增</button></form></div>`;$('app').innerHTML=h;if(page==='測驗'&&current&&!locked)$('ans').focus()}
-document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.page){page=d.page;render()}if(d.save)save(d.save);if(d.say)say(d.say);if(d.remove){s.saved=s.saved.filter(x=>x!==d.remove);persist();render()}if(b.id==='all'){s.saved=[...new Set([...s.saved,...daily().map(w=>w[0])])];persist();render()}if(b.id==='dailytest')launch(daily().filter(w=>!s.master.includes(w[0])));if(b.id==='test')launch(s.saved.filter(w=>!s.master.includes(w)).map(get).filter(Boolean));if(b.id==='review')launch(s.saved.map(get).filter(Boolean));if(b.id==='next')next();if(b.id==='import'){s.seen=[...new Set([...s.seen,...$('old').value.split(/\n/).map(x=>x.trim()).filter(Boolean)])];s.today=(s.today||[]).filter(x=>!s.seen.includes(x));persist();render()}if(b.id==='backup'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='wortreise-backup.json';a.click();URL.revokeObjectURL(a.href)}});let lookupSeq=0;async function onlineLookup(term){let seq=++lookupSeq;let target=$('results');target.innerHTML='<div class="panel">正在查詢維基詞典…</div>';let word=term.trim().replace(/^(der|die|das)\s+/i,'');try{let url='https://de.wiktionary.org/w/api.php?origin=*&action=parse&format=json&prop=wikitext&page='+encodeURIComponent(word)+'&redirects=1';let res=await fetch(url);if(!res.ok)throw Error();let data=await res.json();if(data.error)throw Error();let raw=data.parse.wikitext['*'];let title=data.parse.title;let german=raw.split(/^==\s*[^=].*?==\s*$/m);let idx=raw.search(/\{\{Sprache\|Deutsch\}\}/);if(idx<0)throw Error();raw=raw.slice(idx).split(/^==[^=].*?==\s*$/m)[0];let clean=x=>x.replace(/\[\[([^\]|]+\|)?([^\]]+)\]\]/g,'$2').replace(/\{\{[^{}]*\}\}/g,'').replace(/<[^>]+>/g,'').replace(/'{2,}/g,'').trim();let trans=lang=>[...raw.matchAll(new RegExp('\\{\\{Ü(?:t|xx|\u003f)?\\|'+lang+'\\|([^|}]+)','g'))].map(m=>clean(m[1])).filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).slice(0,8).join('、');let zh=trans('zh'),ja=trans('ja'),en=trans('en');let example=clean((raw.split('{{Beispiele}}')[1]||'').split(/\n\{\{/)[0].split('\n').find(x=>/^:\[/.test(x))||'').replace(/^:\[[^\]]+\]\s*/,'');let fields=[...raw.matchAll(/^\|\s*([^=\n]+?)\s*=\s*([^\n]+)/gm)].filter(m=>/Präteritum|Partizip II|Hilfsverb|Präsens_er|Präsens er|Nominativ Plural|Komparativ|Superlativ/.test(m[1])).slice(0,12).map(m=>m[1]+': '+clean(m[2])).join(' · ');let pos=/\{\{Wortart\|Verb\|Deutsch/.test(raw)?'v':/\{\{Wortart\|Adjektiv\|Deutsch/.test(raw)?'adj':/\{\{m\}\}/.test(raw)?'der':/\{\{f\}\}/.test(raw)?'die':/\{\{n\}\}/.test(raw)?'das':'';let lemma=['der','die','das'].includes(pos)?pos+' '+title:title;if(seq!==lookupSeq||!target.isConnected)return;target.innerHTML='<div class="panel"><small>線上資料 · 德語維基詞典（未人工校訂）</small><h2>'+esc(lemma)+'</h2><p>🇹🇼 '+esc(zh||'未提供')+'<br>🇯🇵 '+esc(ja||'未提供')+'<br>🇬🇧 '+esc(en||'未提供')+'</p><p>形態變化：'+esc(fields||'請參閱原詞條')+'</p><p>例句：'+esc(example||'未提供')+'</p><p><a target="_blank" rel="noopener" href="https://de.wiktionary.org/wiki/'+encodeURIComponent(title)+'">原始詞條及授權</a></p><button id="onlineadd">加入個人字庫（可補充缺漏）</button></div>'; $('onlineadd').onclick=()=>{page='設定';render();let vals=[lemma,pos,zh,ja,en,fields,example];[...$('custom').querySelectorAll('input')].forEach((el,i)=>el.value=vals[i]||'');$('custom').scrollIntoView()};}catch(e){if(seq!==lookupSeq||!target.isConnected)return;target.innerHTML='<div class="panel">未取得線上詞條。請確認拼字、網路，或嘗試原形。<p><a target="_blank" rel="noopener" href="https://de.wiktionary.org/wiki/'+encodeURIComponent(word)+'">直接查維基詞典</a> · <a target="_blank" rel="noopener" href="https://www.dwds.de/wb/'+encodeURIComponent(word)+'">DWDS</a></p></div>'}}
-document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='search'){lookupSeq++;let term=$('term').value;let t=norm(term);let a=db.filter(w=>w.slice(0,5).some((v,i)=>i!==1&&norm(v).includes(t))||norm(w[5]).split(/[^\p{L}]+/u).includes(t));if(a.length){$('results').innerHTML=a.map(card).join('')+'<button id="moreonline">查詢線上詞典</button>';$('moreonline').onclick=()=>onlineLookup(term)}else onlineLookup(term)}if(e.target.id==='quiz')answer();if(e.target.id==='custom'){let w=[...new FormData(e.target).values()];if(get(w[0]))return alert('此詞已存在');if(!['v','der','die','das','adj'].includes(w[1]))return alert('請輸入指定詞性');db.push(w);s.custom.push(w);persist();page='查單字';render();$('results').innerHTML=card(w)}});document.addEventListener('change',async e=>{if(e.target.id==='restore'&&e.target.files[0]){try{let x=JSON.parse(await e.target.files[0].text());if(!['saved','seen','master','custom'].every(k=>Array.isArray(x[k])))throw Error();s=x;persist();location.reload()}catch(e){alert('備份格式不正確')}}});render();</script></html>
+angenehm|adj|舒適愉快的|心地よい|pleasant|angenehmer, am angenehmsten|Das Wetter ist angenehm.
+berücksichtigen|v|考慮、顧及|考慮する|take into account|berücksichtigt, berücksichtigte, hat berücksichtigt|Wir berücksichtigen deine Wünsche.
+beurteilen|v|評估、判斷|判断する|assess|beurteilt, beurteilte, hat beurteilt|Wie beurteilst du die Situation?
+behaupten|v|聲稱|主張する|claim|behauptet, behauptete, hat behauptet|Er behauptet, dass er recht hat.
+feststellen|v|確認、發現|確認する|determine|stellt fest, stellte fest, hat festgestellt|Ich stelle einen Fehler fest.
+verzichten|v|放棄、不使用|断念する|do without|verzichtet, verzichtete, hat verzichtet|Ich verzichte auf Zucker.
+abhängen|v|取決於|次第である|depend|hängt ab, hing ab, hat abgehangen|Das hängt vom Wetter ab.
+beitragen|v|貢獻|貢献する|contribute|trägt bei, trug bei, hat beigetragen|Alle tragen zum Erfolg bei.
+übernehmen|v|接手、承擔|引き受ける|take over|übernimmt, übernahm, hat übernommen|Sie übernimmt die Verantwortung.
+vermitteln|v|傳達、媒介|伝える|convey|vermittelt, vermittelte, hat vermittelt|Der Kurs vermittelt Wissen.
+bewältigen|v|克服、應付|乗り越える|cope with|bewältigt, bewältigte, hat bewältigt|Wir bewältigen die Aufgabe.
+entwickeln|v|發展、開發|発展させる|develop|entwickelt, entwickelte, hat entwickelt|Sie entwickelt eine Idee.
+erfordern|v|需要|必要とする|require|erfordert, erforderte, hat erfordert|Das erfordert Geduld.
+ermöglichen|v|使成為可能|可能にする|enable|ermöglicht, ermöglichte, hat ermöglicht|Das ermöglicht uns eine Reise.
+verändern|v|改變|変える|change|verändert, veränderte, hat verändert|Die Reise verändert mich.
+verbessern|v|改善|改善する|improve|verbessert, verbesserte, hat verbessert|Ich verbessere mein Deutsch.
+veröffentlichen|v|發布|公開する|publish|veröffentlicht, veröffentlichte, hat veröffentlicht|Sie veröffentlicht einen Artikel.
+begründen|v|說明理由|理由を述べる|justify|begründet, begründete, hat begründet|Bitte begründen Sie Ihre Meinung.
+der Zusammenhang|der|關聯|関連|connection|die Zusammenhänge|Ich verstehe den Zusammenhang.
+der Aufwand|der|投入、耗費|手間|effort|die Aufwände|Der Aufwand ist groß.
+der Anspruch|der|要求、權利|要求|claim|die Ansprüche|Sie hat hohe Ansprüche.
+der Einfluss|der|影響|影響|influence|die Einflüsse|Das hat großen Einfluss.
+der Beitrag|der|貢獻、文章|貢献、記事|contribution|die Beiträge|Danke für deinen Beitrag.
+der Zugang|der|入口、使用權|アクセス|access|die Zugänge|Wir haben Zugang zum Internet.
+der Umgang|der|相處、處理方式|付き合い方| handling|通常無複數|Der Umgang mit Kritik ist wichtig.
+der Fortschritt|der|進步|進歩|progress|die Fortschritte|Du machst Fortschritte.
+der Bedarf|der|需求|需要|need|通常無複數|Der Bedarf steigt.
+der Zweck|der|目的|目的|purpose|die Zwecke|Was ist der Zweck?
+der Bereich|der|領域|分野|area|die Bereiche|Ich arbeite in diesem Bereich.
+der Bestandteil|der|組成部分|構成要素|component|die Bestandteile|Das ist ein wichtiger Bestandteil.
+der Vorschlag|der|建議|提案|suggestion|die Vorschläge|Ich habe einen Vorschlag.
+der Nachweis|der|證明|証明|proof|die Nachweise|Ich brauche einen Nachweis.
+der Abschluss|der|結業、學位|修了、学位|qualification|die Abschlüsse|Sie hat einen Abschluss.
+die Zuverlässigkeit|die|可靠性|信頼性|reliability|通常無複數|Zuverlässigkeit ist wichtig.
+die Herausforderung|die|挑戰|課題|challenge|die Herausforderungen|Das ist eine Herausforderung.
+die Verantwortung|die|責任|責任|responsibility|die Verantwortungen|Ich übernehme Verantwortung.
+die Maßnahme|die|措施|対策|measure|die Maßnahmen|Die Regierung plant Maßnahmen.
+die Auswirkung|die|影響、後果|影響|effect|die Auswirkungen|Das hat Auswirkungen auf uns.
+die Nachfrage|die|需求、詢問|需要、問い合わせ|demand|die Nachfragen|Die Nachfrage steigt.
+die Kenntnis|die|知識|知識|knowledge|die Kenntnisse|Sie hat gute Kenntnisse.
+die Fähigkeit|die|能力|能力|ability|die Fähigkeiten|Er hat viele Fähigkeiten.
+die Entwicklung|die|發展|発展|development|die Entwicklungen|Die Entwicklung ist positiv.
+die Einstellung|die|態度、設定|態度、設定|attitude|die Einstellungen|Ihre Einstellung gefällt mir.
+die Absicht|die|意圖|意図|intention|die Absichten|Das war nicht meine Absicht.
+die Auswahl|die|選擇|選択|selection|die Auswahlen|Die Auswahl ist groß.
+die Zustimmung|die|同意|同意|approval|die Zustimmungen|Wir brauchen Ihre Zustimmung.
+das Verfahren|das|程序、方法|手続き|procedure|die Verfahren|Das Verfahren dauert lange.
+das Bewusstsein|das|意識|意識|awareness|通常無複數|Das Bewusstsein wächst.
+das Ereignis|das|事件|出来事|event|die Ereignisse|Das war ein wichtiges Ereignis.
+das Merkmal|das|特徵|特徴|feature|die Merkmale|Das ist ein typisches Merkmal.
+das Mittel|das|手段、資源|手段|means|die Mittel|Uns fehlen die Mittel.
+das Anliegen|das|訴求、關切事項|要望|concern|die Anliegen|Ich verstehe Ihr Anliegen.
+das Vorhaben|das|計畫|計画|plan|die Vorhaben|Das Vorhaben ist interessant.
+das Ausmaß|das|程度、規模|規模|extent|die Ausmaße|Das Ausmaß ist noch unklar.
+das Hindernis|das|障礙|障害|obstacle|die Hindernisse|Wir überwinden das Hindernis.
+das Fachgebiet|das|專業領域|専門分野|specialty|die Fachgebiete|Das ist mein Fachgebiet.
+das Konzept|das|概念、方案|構想|concept|die Konzepte|Das Konzept überzeugt mich.
+das Umfeld|das|周遭環境|周辺環境|environment|die Umfelder|Das Umfeld ist wichtig.
+das Missverständnis|das|誤會|誤解|misunderstanding|die Missverständnisse|Das war ein Missverständnis.
+ausreichend|adj|足夠的|十分な|sufficient|ausreichender, am ausreichendsten|Das ist ausreichend.
+erheblich|adj|顯著的|かなりの|considerable|erheblicher, am erheblichsten|Die Kosten sind erheblich.
+wesentlich|adj|重要的、本質的|本質的な|essential|wesentlicher, am wesentlichsten|Das ist ein wesentlicher Unterschied.
+geeignet|adj|適合的|適した|suitable|geeigneter, am geeignetsten|Das Zimmer ist geeignet.
+verantwortlich|adj|負責的|責任がある|responsible|通常不比較|Wer ist dafür verantwortlich?
+abhängig|adj|依賴的|依存した|dependent|abhängiger, am abhängigsten|Wir sind davon abhängig.
+verbindlich|adj|有約束力的|拘束力のある|binding|verbindlicher, am verbindlichsten|Die Anmeldung ist verbindlich.
+vorläufig|adj|暫時的|暫定的な|provisional|通常不比較|Das ist ein vorläufiges Ergebnis.
+zuständig|adj|主管、負責的|担当の|in charge|通常不比較|Wer ist zuständig?
+angemessen|adj|適當的|適切な|appropriate|angemessener, am angemessensten|Der Preis ist angemessen.
+vielfältig|adj|多樣的|多様な|diverse|vielfältiger, am vielfältigsten|Das Angebot ist vielfältig.
+absagen|v|取消|取り消す|cancel|sagt ab, sagte ab, hat abgesagt|Ich sage den Termin ab.
+zusagen|v|答應|承諾する|accept|sagt zu, sagte zu, hat zugesagt|Sie hat zugesagt.
+verschweigen|v|隱瞞|隠す|conceal|verschweigt, verschwieg, hat verschwiegen|Er verschweigt die Wahrheit.
+nachweisen|v|證明|証明する|prove|weist nach, wies nach, hat nachgewiesen|Ich weise meine Kenntnisse nach.
+einreichen|v|提交|提出する|submit|reicht ein, reichte ein, hat eingereicht|Ich reiche die Unterlagen ein.
+ausfüllen|v|填寫|記入する|fill in|füllt aus, füllte aus, hat ausgefüllt|Bitte füllen Sie das Formular aus.
+verlängern|v|延長|延長する|extend|verlängert, verlängerte, hat verlängert|Ich verlängere meinen Aufenthalt.
+kündigen|v|解約、辭職|解約する、退職する|terminate|kündigt, kündigte, hat gekündigt|Sie kündigt den Vertrag.
+überweisen|v|匯款|振り込む|transfer|überweist, überwies, hat überwiesen|Ich überweise die Miete.
+erstatten|v|退還、報銷|払い戻す|reimburse|erstattet, erstattete, hat erstattet|Die Firma erstattet die Kosten.
+bestätigen|v|確認|確認する|confirm|bestätigt, bestätigte, hat bestätigt|Bitte bestätigen Sie den Termin.
+zulassen|v|准許|許可する|admit|lässt zu, ließ zu, hat zugelassen|Die Hochschule lässt ihn zu.
+scheitern|v|失敗|失敗する|fail|scheitert, scheiterte, ist gescheitert|Der Versuch ist gescheitert.
+aufgeben|v|放棄|諦める|give up|gibt auf, gab auf, hat aufgegeben|Ich gebe nicht auf.
+aufnehmen|v|接收、錄製|受け入れる、録音する|admit, record|nimmt auf, nahm auf, hat aufgenommen|Die Schule nimmt neue Schüler auf.
+festlegen|v|訂定|定める|determine|legt fest, legte fest, hat festgelegt|Wir legen einen Termin fest.
+verlangen|v|要求|要求する|demand|verlangt, verlangte, hat verlangt|Er verlangt eine Erklärung.
+gewährleisten|v|確保|保証する|ensure|gewährleistet, gewährleistete, hat gewährleistet|Das gewährleistet Sicherheit.
+befürchten|v|擔心|恐れる|fear|befürchtet, befürchtete, hat befürchtet|Ich befürchte eine Verspätung.
+der Mietvertrag|der|租約|賃貸契約|rental contract|die Mietverträge|Ich unterschreibe den Mietvertrag.
+der Vermieter|der|房東|大家|landlord|die Vermieter|Der Vermieter antwortet schnell.
+der Mieter|der|租客|借主|tenant|die Mieter|Der Mieter zahlt die Miete.
+der Wohnsitz|der|住所|住所|residence|die Wohnsitze|Ich melde meinen Wohnsitz an.
+der Aufenthaltstitel|der|居留許可|滞在許可|residence permit|die Aufenthaltstitel|Ich brauche einen Aufenthaltstitel.
+der Reisepass|der|護照|パスポート|passport|die Reisepässe|Mein Reisepass ist gültig.
+der Ausweis|der|身分證件|身分証明書|identity document|die Ausweise|Bitte zeigen Sie Ihren Ausweis.
+der Beleg|der|憑證|領収書、証拠|receipt, proof|die Belege|Ich bewahre den Beleg auf.
+der Betrag|der|金額|金額|amount|die Beträge|Der Betrag ist zu hoch.
+der Zuschuss|der|補助金|補助金|subsidy|die Zuschüsse|Sie erhält einen Zuschuss.
+der Antragsteller|der|申請人|申請者|applicant|die Antragsteller|Der Antragsteller wartet.
+der Studiengang|der|學位課程|専攻課程|degree program|die Studiengänge|Dieser Studiengang interessiert mich.
+der Stundenplan|der|課表|時間割|timetable|die Stundenpläne|Mein Stundenplan ist voll.
+der Unterricht|der|課程、教學|授業|instruction|通常無複數|Der Unterricht beginnt um neun.
+der Wortschatz|der|詞彙量|語彙|vocabulary|die Wortschätze|Ich erweitere meinen Wortschatz.
+die Kaution|die|押金|敷金|deposit|die Kautionen|Die Kaution beträgt 800 Euro.
+die Nebenkosten|die|附加費用|共益費など|additional costs|僅複數|Sind die Nebenkosten enthalten?
+die Anmeldung|die|登記、報名|登録、申込み|registration|die Anmeldungen|Die Anmeldung ist erforderlich.
+die Abmeldung|die|註銷登記|登録抹消|deregistration|die Abmeldungen|Ich erledige die Abmeldung.
+die Meldebescheinigung|die|住所登記證明|住民登録証明書|registration certificate|die Meldebescheinigungen|Ich brauche eine Meldebescheinigung.
+die Frist|die|期限|期限|deadline|die Fristen|Die Frist endet morgen.
+die Rechnung|die|帳單|請求書|invoice|die Rechnungen|Ich bezahle die Rechnung.
+die Erstattung|die|退款、報銷|払い戻し|reimbursement|die Erstattungen|Ich warte auf die Erstattung.
+die Zulassung|die|錄取、許可|入学許可|admission|die Zulassungen|Ich habe die Zulassung erhalten.
+die Immatrikulation|die|入學註冊|入学手続き|enrollment|die Immatrikulationen|Die Immatrikulation erfolgt online.
+die Vorlesung|die|大學講課|講義|lecture|die Vorlesungen|Die Vorlesung beginnt gleich.
+die Hausarbeit|die|書面報告、家務|レポート、家事|term paper, housework|die Hausarbeiten|Ich schreibe eine Hausarbeit.
+die Rückmeldung|die|回覆、回饋|返答|feedback|die Rückmeldungen|Danke für die Rückmeldung.
+das Formular|das|表格|用紙|form|die Formulare|Ich fülle das Formular aus.
+das Zeugnis|das|成績證明、證書|成績証明書|certificate|die Zeugnisse|Ich reiche das Zeugnis ein.
+das Visum|das|簽證|ビザ|visa|die Visa|Mein Visum ist gültig.
+das Konto|das|帳戶|口座|account|die Konten|Ich eröffne ein Konto.
+das Guthaben|das|帳戶餘額|残高|balance|die Guthaben|Das Guthaben reicht aus.
+das Stipendium|das|獎學金|奨学金|scholarship|die Stipendien|Sie erhält ein Stipendium.
+das Semester|das|學期|学期|semester|die Semester|Das Semester beginnt bald.
+das Seminar|das|研討課|ゼミ|seminar|die Seminare|Ich besuche ein Seminar.
+das Praktikum|das|實習|インターンシップ|internship|die Praktika|Ich mache ein Praktikum.
+das Vorstellungsgespräch|das|面試|面接|job interview|die Vorstellungsgespräche|Das Vorstellungsgespräch lief gut.
+das Einkommen|das|收入|収入|income|die Einkommen|Mein Einkommen ist gering.
+das Budget|das|預算|予算|budget|die Budgets|Das Budget ist begrenzt.
+das Wohnheim|das|宿舍|学生寮|dormitory|die Wohnheime|Sie wohnt im Wohnheim.
+gültig|adj|有效的|有効な|valid|通常不比較|Der Pass ist gültig.
+fristgerecht|adj|符合期限的|期限内の|on time|通常不比較|Ich reiche alles fristgerecht ein.
+vollständig|adj|完整的|完全な|complete|vollständiger, am vollständigsten|Die Unterlagen sind vollständig.
+verpflichtend|adj|強制的|義務的な|mandatory|通常不比較|Der Kurs ist verpflichtend.
+freiwillig|adj|自願的|自発的な|voluntary|通常不比較|Die Teilnahme ist freiwillig.
+kostenlos|adj|免費的|無料の|free of charge|通常不比較|Der Eintritt ist kostenlos.
+preiswert|adj|物有所值的|割安な|good value|preiswerter, am preiswertesten|Die Wohnung ist preiswert.
+befristet|adj|有期限的|期限付きの|fixed-term|通常不比較|Der Vertrag ist befristet.
+unbefristet|adj|無固定期限的|無期限の|indefinite|通常不比較|Der Vertrag ist unbefristet.
+vertraut|adj|熟悉的|慣れ親しんだ|familiar|vertrauter, am vertrautesten|Die Umgebung ist mir vertraut.
+fremd|adj|陌生的、外國的|見知らぬ、外国の|foreign, unfamiliar|fremder, am fremdesten|Die Stadt ist mir fremd.
+flexibel|adj|有彈性的|柔軟な|flexible|flexibler, am flexibelsten|Ich bin zeitlich flexibel.
+pünktlich|adj|準時的|時間に正確な|punctual|pünktlicher, am pünktlichsten|Der Zug ist pünktlich.
+neugierig|adj|好奇的|好奇心の強い|curious|neugieriger, am neugierigsten|Ich bin neugierig auf Deutschland.
+lernen|v|學習|学ぶ|learn|lernt, lernte, hat gelernt|Ich lerne Deutsch.|我學德文。
+arbeiten|v|工作|働く|work|arbeitet, arbeitete, hat gearbeitet|Sie arbeitet heute.|她今天工作。
+wohnen|v|居住|住む|live|wohnt, wohnte, hat gewohnt|Ich wohne in Köln.|我住在科隆。
+reisen|v|旅行|旅行する|travel|reist, reiste, ist gereist|Wir reisen nach Berlin.|我們去柏林旅行。
+sprechen|v|說話|話す|speak|spricht, sprach, hat gesprochen|Er spricht Deutsch.|他說德文。
+lesen|v|閱讀|読む|read|liest, las, hat gelesen|Ich lese ein Buch.|我讀一本書。
+schreiben|v|寫|書く|write|schreibt, schrieb, hat geschrieben|Sie schreibt einen Brief.|她寫一封信。
+verstehen|v|理解|理解する|understand|versteht, verstand, hat verstanden|Ich verstehe die Frage.|我理解這個問題。
+vergessen|v|忘記|忘れる|forget|vergisst, vergaß, hat vergessen|Ich vergesse den Termin.|我忘記了約定。
+verlieren|v|失去|失う|lose|verliert, verlor, hat verloren|Er verliert seinen Schlüssel.|他弄丟了鑰匙。
+finden|v|找到|見つける|find|findet, fand, hat gefunden|Ich finde eine Wohnung.|我找到一間房子。
+suchen|v|尋找|探す|search|sucht, suchte, hat gesucht|Sie sucht ihre Tasche.|她尋找自己的包包。
+bleiben|v|留下|残る|stay|bleibt, blieb, ist geblieben|Wir bleiben zu Hause.|我們留在家裡。
+fahren|v|搭車、駕駛|乗る、運転する|drive, travel|fährt, fuhr, ist gefahren|Ich fahre nach Köln.|我搭車去科隆。
+kommen|v|來|来る|come|kommt, kam, ist gekommen|Er kommt morgen.|他明天來。
+gehen|v|走、去|行く|go|geht, ging, ist gegangen|Ich gehe zur Schule.|我去學校。
+helfen|v|幫助|助ける|help|hilft, half, hat geholfen|Sie hilft mir.|她幫助我。
+antworten|v|回答|答える|answer|antwortet, antwortete, hat geantwortet|Er antwortet auf die Frage.|他回答問題。
+fragen|v|詢問|尋ねる|ask|fragt, fragte, hat gefragt|Ich frage den Lehrer.|我詢問老師。
+entsprechen|v|符合|一致する|correspond|entspricht, entsprach, hat entsprochen|Das entspricht meinen Erwartungen.|這符合我的期待。
+entstehen|v|產生|生じる|arise|entsteht, entstand, ist entstanden|Ein Problem entsteht.|一個問題產生了。
+verlaufen|v|進行|進む|proceed|verläuft, verlief, ist verlaufen|Das Gespräch verläuft gut.|談話進行得很順利。
+verfügen|v|擁有、支配|有する|have at one's disposal|verfügt, verfügte, hat verfügt|Sie verfügt über Erfahrung.|她擁有經驗。
+fordern|v|要求|要求する|demand|fordert, forderte, hat gefordert|Sie fordert eine Antwort.|她要求答覆。
+fördern|v|促進、扶持|促進する|promote|fördert, förderte, hat gefördert|Sport fördert die Gesundheit.|運動促進健康。
+begegnen|v|遇見|出会う|encounter|begegnet, begegnete, ist begegnet|Ich begegne einem Freund.|我遇見一位朋友。
+aufstehen|v|起床|起きる|get up|steht auf, stand auf, ist aufgestanden|Ich stehe früh auf.|我很早起床。
+einkaufen|v|購物|買い物する|shop|kauft ein, kaufte ein, hat eingekauft|Wir kaufen heute ein.|我們今天購物。
+anrufen|v|打電話|電話する|call|ruft an, rief an, hat angerufen|Ich rufe dich an.|我打電話給你。
+mitbringen|v|帶來|持ってくる|bring along|bringt mit, brachte mit, hat mitgebracht|Bitte bring Wasser mit.|請帶水來。
+abholen|v|接人、領取|迎えに行く、受け取る|pick up|holt ab, holte ab, hat abgeholt|Ich hole dich ab.|我去接你。
+umziehen|v|搬家|引っ越す|move house|zieht um, zog um, ist umgezogen|Wir ziehen nach Köln um.|我們搬到科隆。
+bezahlen|v|付款|支払う|pay|bezahlt, bezahlte, hat bezahlt|Ich bezahle die Rechnung.|我支付帳單。
+bestellen|v|訂購|注文する|order|bestellt, bestellte, hat bestellt|Sie bestellt einen Kaffee.|她點了一杯咖啡。
+empfangen|v|接收、迎接|受け取る、迎える|receive|empfängt, empfing, hat empfangen|Wir empfangen Gäste.|我們接待客人。
+verbringen|v|度過|過ごす|spend time|verbringt, verbrachte, hat verbracht|Ich verbringe den Abend zu Hause.|我在家度過晚上。
+der Schlüssel|der|鑰匙|鍵|key|die Schlüssel|Wo ist der Schlüssel?|鑰匙在哪裡？
+der Bahnhof|der|火車站|駅|station|die Bahnhöfe|Der Bahnhof ist nah.|火車站很近。
+der Flughafen|der|機場|空港|airport|die Flughäfen|Wir fahren zum Flughafen.|我們去機場。
+der Bus|der|公車|バス|bus|die Busse|Der Bus kommt gleich.|公車馬上來。
+der Zug|der|火車|列車|train|die Züge|Der Zug hat Verspätung.|火車誤點了。
+der Tisch|der|桌子|机|table|die Tische|Der Tisch ist groß.|桌子很大。
+der Stuhl|der|椅子|椅子|chair|die Stühle|Der Stuhl ist bequem.|椅子很舒服。
+der Schrank|der|櫃子|戸棚|cupboard|die Schränke|Der Schrank ist leer.|櫃子是空的。
+der Kühlschrank|der|冰箱|冷蔵庫|refrigerator|die Kühlschränke|Die Milch ist im Kühlschrank.|牛奶在冰箱裡。
+der Herd|der|爐具|コンロ|stove|die Herde|Der Herd ist neu.|爐具是新的。
+der Spiegel|der|鏡子|鏡|mirror|die Spiegel|Der Spiegel hängt an der Wand.|鏡子掛在牆上。
+der Nachbar|der|鄰居|隣人|neighbor|die Nachbarn|Mein Nachbar ist nett.|我的鄰居很親切。
+der Arzt|der|醫師|医師|doctor|die Ärzte|Ich gehe zum Arzt.|我去看醫生。
+der Termin|der|預約、約定|予約、予定|appointment|die Termine|Ich habe einen Termin.|我有一個預約。
+der Unfall|der|事故|事故|accident|die Unfälle|Es gab einen Unfall.|發生了一起事故。
+der Schmerz|der|疼痛|痛み|pain|die Schmerzen|Der Schmerz lässt nach.|疼痛減輕了。
+die Wohnung|die|住宅、公寓|住居|apartment|die Wohnungen|Die Wohnung ist hell.|公寓很明亮。
+die Küche|die|廚房|台所|kitchen|die Küchen|Die Küche ist klein.|廚房很小。
+die Tür|die|門|ドア|door|die Türen|Die Tür ist offen.|門開著。
+die Wand|die|牆壁|壁|wall|die Wände|Die Wand ist weiß.|牆壁是白色的。
+die Straße|die|街道|通り|street|die Straßen|Die Straße ist ruhig.|街道很安靜。
+die Haltestelle|die|停靠站|停留所|stop|die Haltestellen|Die Haltestelle ist dort.|停靠站在那裡。
+die Fahrkarte|die|車票|乗車券|ticket|die Fahrkarten|Ich kaufe eine Fahrkarte.|我買一張車票。
+die Versicherung|die|保險|保険|insurance|die Versicherungen|Ich brauche eine Versicherung.|我需要保險。
+die Gesundheit|die|健康|健康|health|通常無複數|Gesundheit ist wichtig.|健康很重要。
+die Verletzung|die|傷勢|けが|injury|die Verletzungen|Die Verletzung heilt langsam.|傷勢慢慢癒合。
+die Behandlung|die|治療、處理|治療、処理|treatment|die Behandlungen|Die Behandlung beginnt morgen.|治療明天開始。
+die Meinung|die|意見|意見|opinion|die Meinungen|Was ist deine Meinung?|你的意見是什麼？
+die Lösung|die|解決方法|解決策|solution|die Lösungen|Wir suchen eine Lösung.|我們尋找解決方法。
+die Ursache|die|原因|原因|cause|die Ursachen|Die Ursache ist unklar.|原因不明。
+die Folge|die|後果、集數|結果、回|consequence, episode|die Folgen|Das hat ernste Folgen.|這有嚴重後果。
+die Umwelt|die|環境|環境|environment|通常無複數|Wir schützen die Umwelt.|我們保護環境。
+die Gesellschaft|die|社會|社会|society|die Gesellschaften|Die Gesellschaft verändert sich.|社會正在改變。
+das Zimmer|das|房間|部屋|room|die Zimmer|Das Zimmer ist gemütlich.|房間很舒適。
+das Fenster|das|窗戶|窓|window|die Fenster|Ich öffne das Fenster.|我打開窗戶。
+das Bett|das|床|ベッド|bed|die Betten|Das Bett ist bequem.|床很舒服。
+das Bad|das|浴室|浴室|bathroom|die Bäder|Das Bad ist sauber.|浴室很乾淨。
+das Fahrrad|das|腳踏車|自転車|bicycle|die Fahrräder|Ich fahre mit dem Fahrrad.|我騎腳踏車。
+das Krankenhaus|das|醫院|病院|hospital|die Krankenhäuser|Sie ist im Krankenhaus.|她在醫院。
+das Medikament|das|藥物|薬|medication|die Medikamente|Ich nehme ein Medikament.|我服用一種藥物。
+das Rezept|das|食譜、處方|レシピ、処方箋|recipe, prescription|die Rezepte|Der Arzt schreibt ein Rezept.|醫生開處方。
+das Problem|das|問題|問題|problem|die Probleme|Wir lösen das Problem.|我們解決問題。
+das Beispiel|das|例子|例|example|die Beispiele|Das ist ein gutes Beispiel.|這是個好例子。
+das Thema|das|主題|テーマ|topic|die Themen|Das Thema interessiert mich.|我對這個主題有興趣。
+das Wissen|das|知識|知識|knowledge|通常無複數|Wissen ist wertvoll.|知識很珍貴。
+das Gefühl|das|感覺|感情|feeling|die Gefühle|Ich habe ein gutes Gefühl.|我有很好的預感。
+das Vertrauen|das|信任|信頼|trust|通常無複數|Vertrauen braucht Zeit.|信任需要時間。
+das Gesetz|das|法律|法律|law|die Gesetze|Das Gesetz gilt für alle.|法律適用於所有人。
+das Recht|das|權利、法律|権利、法|right, law|die Rechte|Jeder hat dieses Recht.|每個人都有這項權利。
+hell|adj|明亮的|明るい|bright|heller, am hellsten|Das Zimmer ist hell.|房間很明亮。
+dunkel|adj|昏暗的|暗い|dark|dunkler, am dunkelsten|Es ist dunkel.|天色昏暗。
+gemütlich|adj|舒適的|居心地のよい|cozy|gemütlicher, am gemütlichsten|Das Café ist gemütlich.|咖啡店很舒適。
+ruhig|adj|安靜的|静かな|quiet|ruhiger, am ruhigsten|Die Gegend ist ruhig.|這個地區很安靜。
+laut|adj|吵鬧的|うるさい|loud|lauter, am lautesten|Die Musik ist laut.|音樂很大聲。
+sauber|adj|乾淨的|清潔な|clean|sauberer, am saubersten|Das Bad ist sauber.|浴室很乾淨。
+schmutzig|adj|髒的|汚い|dirty|schmutziger, am schmutzigsten|Der Boden ist schmutzig.|地板很髒。
+sicher|adj|安全的、確定的|安全な、確かな|safe, certain|sicherer, am sichersten|Die Gegend ist sicher.|這個地區很安全。
+gefährlich|adj|危險的|危険な|dangerous|gefährlicher, am gefährlichsten|Das ist gefährlich.|這很危險。
+zufrieden|adj|滿意的|満足した|satisfied|zufriedener, am zufriedensten|Ich bin zufrieden.|我很滿意。
+enttäuscht|adj|失望的|がっかりした|disappointed|enttäuschter, am enttäuschtesten|Sie ist enttäuscht.|她很失望。
+überrascht|adj|驚訝的|驚いた|surprised|überraschter, am überraschtesten|Ich bin überrascht.|我很驚訝。
+anstrengend|adj|費力的|疲れる|exhausting|anstrengender, am anstrengendsten|Der Tag war anstrengend.|這一天很累。
+streng|adj|嚴格的|厳しい|strict|strenger, am strengsten|Der Lehrer ist streng.|老師很嚴格。
+freundlich|adj|友善的|親切な|friendly|freundlicher, am freundlichsten|Sie ist freundlich.|她很友善。
+höflich|adj|有禮貌的|礼儀正しい|polite|höflicher, am höflichsten|Er ist höflich.|他很有禮貌。
+wahrscheinlich|adj|可能的|ありそうな|probable|wahrscheinlicher, am wahrscheinlichsten|Das ist wahrscheinlich.|這很有可能。
+unterschiedlich|adj|不同的|異なる|different|unterschiedlicher, am unterschiedlichsten|Die Meinungen sind unterschiedlich.|意見各不相同。`;
+let db=raw.split('\n').map(x=>x.split('|'));const key='wortreise-v1';let s;try{s=JSON.parse(localStorage.getItem(key))||{}}catch(e){s={}};s.saved??=[];s.seen??=['das Angebot','das Ziel','das Zeugnis','selten','tauschen','hart','sparen','leer','passen'];s.master??=[];s.custom??=[];s.recommended??=[];s.recommended=[...new Set([...s.recommended,...(s.today||[])])];db.push(...s.custom);let page='查單字',q=[],current=null,stats={right:0,total:0},feedback='',locked=false;const $=x=>document.getElementById(x);const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function persist(){try{localStorage.setItem(key,JSON.stringify(s))}catch(e){alert('此瀏覽器無法儲存資料，請使用備份功能。')}}function get(w){return db.find(x=>x[0]===w)}function save(w){if(!s.saved.includes(w))s.saved.push(w);persist();document.querySelectorAll("[data-save]").forEach(b=>{if(b.dataset.save===w)b.textContent="✓ 已收藏"})}function say(w){if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(w);u.lang='de-DE';speechSynthesis.speak(u)}}function card(w){return `<div class="panel"><div class="muted">${esc(w[1])}</div><h2>${esc(w[0])}</h2><p>🇹🇼 ${esc(w[2])}<br>🇯🇵 ${esc(w[3])}<br>🇬🇧 ${esc(w[4])}</p><p><b>形態變化</b><br>${esc(w[5])}</p><p><b>例句</b><br>${esc(w[6])}${w[7]?`<br><span class="muted">${esc(w[7])}</span>`:""}</p><div class="line"><button data-say="${esc(w[0])}">🔊 發音</button><button data-save="${esc(w[0])}">${s.saved.includes(w[0])?'✓ 已收藏':'＋ 收藏'}</button></div></div>`}function lemmaKey(x){return norm(x.normalize("NFC")).replace(/^(der|die|das) /,"")}function daily(){let d=new Date().toLocaleDateString('sv-SE');if(s.day!==d){let excluded=new Set([...s.seen,...(s.recommended||[])].map(lemmaKey));let groups=['v','der','die','das','adj'].map(t=>db.filter(w=>w[1]===t&&!excluded.has(lemmaKey(w[0]))));let offset=Math.floor(new Date(d+"T00:00:00Z").getTime()/86400000)%groups.length;let rotated=groups.slice(offset).concat(groups.slice(0,offset));let g=rotated.find(a=>a.length>=10)||groups.sort((a,b)=>b.length-a.length)[0];s.today=g.slice(0,15).map(w=>w[0]);s.day=d;s.recommended=[...new Set([...(s.recommended||[]),...s.today])];persist()}return (s.today||[]).map(get).filter(Boolean)}function start(words){if(!words.length)return alert('請先收藏或加入單字');q=words.slice(0,10).flatMap(w=>[{w,d:0,n:0},{w,d:1,n:0}]);q.sort((a,b)=>a.d-b.d);stats={right:0,total:0};current=q.shift();feedback='';locked=false;page='測驗';render()}function norm(x){return x.trim().toLowerCase().replace(/[，、；。,.!?]/g,' ').replace(/\s+/g,' ')}function answer(force){if(locked||!current)return;let a=$('ans').value,w=current.w;let ok=force===true||(current.d===0?norm(a)===norm(w[0]):w[2].split(/[、，；]/).some(t=>norm(t)===norm(a)));stats.total++;if(ok){stats.right++;current.n++;if(current.n<2)q.push(current)}else{current.n=0;q.splice(Math.min(2,q.length),0,current)}if(!s.seen.includes(w[0]))s.seen.push(w[0]);persist();feedback=(ok?'✓ 正確':'再練一次')+' · '+w[0]+' — '+w[2];locked=true;render()}function next(){if(!locked)return;current=q.shift();locked=false;feedback='';if(!current){s.master=[...new Set([...s.master,...sessionWords])];persist()}render()}let sessionWords=[];function launch(ws){sessionWords=ws.slice(0,10).map(w=>w[0]);start(ws)}function render(){ $('nav').innerHTML=['查單字','每日推薦','單字庫','測驗','德國探索','設定'].map(t=>`<button class="${page===t?'alt':''}" data-page="${t}">${t}</button>`).join('');let h='';if(page==='查單字')h=`<div class="panel"><h2>Wörterbuch</h2><form id="search"><div class="line"><input id="term" placeholder="輸入德文、中文、日文或英文" required><button>查詢</button></div></form><p class="muted">內建 ${db.length} 筆詞條，完全使用本地詞庫，查無結果可手動新增。動詞顯示第三人稱現在式、過去式、完成式。</p></div><div id="results">${card(db[0])}</div>`;if(page==='每日推薦'){let a=daily();h=`<div class="panel"><h2>今日單字 · ${a.length} 個</h2><p>同詞性推薦，排除已記錄考過或推薦過的詞。詞庫不足時不以舊詞補足。</p><button id="all">全部收藏</button> <button id="dailytest">開始前十個測驗</button></div>`+a.map(card).join('')}if(page==='單字庫')h=`<div class="panel"><h2>Meine Wörter · ${s.saved.length}</h2><p>已熟練 ${s.master.length} 個</p><button id="test">測驗未熟練單字</button> <button id="review">複習收藏</button></div>`+s.saved.map(get).filter(Boolean).map(w=>card(w)+`<button class="alt" data-remove="${esc(w[0])}">移除收藏</button>`).join('');if(page==='測驗')h=current?`<div class="panel"><div class="muted">${current.d?'德翻中':'中翻德（名詞須含冠詞）'} · 剩餘 ${q.length+1} 項待熟練</div><h1>${esc(current.w[current.d?0:2])}</h1><form id="quiz"><input id="ans" autocomplete="off" ${locked?'disabled':''} placeholder="輸入答案"><p>${locked?`<b>${esc(feedback)}</b><br><button type="button" id="next">下一題</button>`:'<button>確認答案</button>'}</p></form><p>正確 ${stats.right} / ${stats.total} · 每個方向連續答對兩次才算熟練</p></div>`:`<div class="panel"><h2>${stats.total?'旅行印章已取得！':'準備好出發了嗎？'}</h2><p>${stats.total?'本輪正確率 '+Math.round(stats.right/stats.total*100)+'%':'從單字庫或每日推薦開始測驗。'}</p></div>`;if(page==='德國探索')h=`<div class="panel"><h2>Deutschland entdecken</h2><div class="grid">${[['Köln','科隆大教堂','der Dom · 大教堂','雙塔哥德式建築，科隆的地標。'],['Berlin','布蘭登堡門','das Tor · 城門','柏林的重要歷史象徵。'],['München','啤酒花園','der Biergarten · 啤酒花園','巴伐利亞的戶外社交文化。'],['Füssen','新天鵝堡','das Schloss · 城堡','位於巴伐利亞阿爾卑斯山麓。']].map((p,i)=>`<div class="tile"><svg viewBox="0 0 180 100"><rect width="180" height="100" rx="12" fill="#d8e1d0"/><circle cx="145" cy="20" r="12" fill="#d9a74d"/><path d="M0 95L40 55 70 85 120 45 180 95" fill="#91ab92"/><g fill="#a44e38">${i===0?'<path d="M40 85V30L55 4 70 30V85H110V30L125 4 140 30V85Z"/>':i===1?'<path d="M30 30H150V42H30Z M40 42H52V85H40Z M70 42H82V85H70Z M100 42H112V85H100Z M130 42H142V85H130Z"/>':i===2?'<path d="M25 45L90 12 155 45Z M45 45H135V85H45Z"/>':'<path d="M35 85V35L50 12 65 35V85H75V45L90 20 105 45V85H115V25L130 3 145 25V85Z"/>'}</g></svg><h3>${p[0]}</h3>${p[1]}<details><summary>探索文化</summary><p>${p[2]}</p><p>${p[3]}</p></details></div>`).join('')}</div></div>`;if(page==='設定')h=`<div class="panel"><h2>學習紀錄</h2><p>已推薦 ${s.recommended.length} 字 · 已熟練 ${s.master.length} 字 · 已考過或匯入排除 ${s.seen.length} 個詞。可匯入以前考過的單字，每行一個。</p><textarea id="old" rows="5" placeholder="der Tisch"></textarea><p><button id="import">匯入舊單字</button> <button id="backup">匯出備份</button></p><label>還原備份 <input type="file" id="restore" accept="application/json"></label></div><div class="panel"><h2>批次匯入詞條</h2><p>每行七欄，以 | 或 Tab 分隔：德文、詞性、中文、日文、英文、形態變化、例句。詞性使用 v / der / die / das / adj。</p><textarea id="bulk" rows="6" style="width:100%" placeholder="德文|v|中文|日文|英文|變化|例句"></textarea><p><button id="bulkadd">匯入詞條</button></p><p id="bulkstatus" role="status"></p></div><div class="panel"><h2>新增詞條</h2><form id="custom">${['德文（名詞含冠詞）','詞性 v / der / die / das / adj','中文（同義詞用、分隔）','日文','英文','形態變化','德文例句'].map((p,i)=>`<p><input ${i<3?'required':''} name="f${i}" placeholder="${p}"></p>`).join('')}<button>新增</button></form></div>`;$('app').innerHTML=h;if(page==='測驗'&&current&&!locked)$('ans').focus()}
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.page){page=d.page;render()}if(d.save)save(d.save);if(d.say)say(d.say);if(d.remove){s.saved=s.saved.filter(x=>x!==d.remove);persist();render()}if(b.id==='all'){s.saved=[...new Set([...s.saved,...daily().map(w=>w[0])])];persist();render()}if(b.id==='dailytest')launch(daily().filter(w=>!s.master.includes(w[0])));if(b.id==='test')launch(s.saved.filter(w=>!s.master.includes(w)).map(get).filter(Boolean));if(b.id==='review')launch(s.saved.map(get).filter(Boolean));if(b.id==='next')next();if(b.id==='import'){s.seen=[...new Set([...s.seen,...$('old').value.split(/\n/).map(x=>x.trim()).filter(Boolean)])];s.today=(s.today||[]).filter(x=>!new Set(s.seen.map(lemmaKey)).has(lemmaKey(x)));persist();render()}if(b.id==='bulkadd'){let result=importRows($('bulk').value);$('bulkstatus').textContent=`新增 ${result.added} 字，重複 ${result.duplicates} 字，格式錯誤 ${result.invalid} 行。`;persist()}if(b.id==='backup'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='wortreise-backup.json';a.click();URL.revokeObjectURL(a.href)}});function importRows(text){let added=0,duplicates=0,invalid=0;let keys=new Set(db.map(w=>lemmaKey(w[0])));for(let line of text.split(/\r?\n/)){if(!line.trim())continue;let w=line.split(line.includes('\t')?'\t':'|').map(x=>x.trim());if(w.length!==7||!w[0]||!w[2]||!['v','der','die','das','adj'].includes(w[1])){invalid++;continue}if(['der','die','das'].includes(w[1])){if(/^(der|die|das) /i.test(w[0])&&!w[0].startsWith(w[1]+' ')){invalid++;continue}if(!w[0].startsWith(w[1]+' '))w[0]=w[1]+' '+w[0]}let k=lemmaKey(w[0]);if(keys.has(k)){duplicates++;continue}keys.add(k);db.push(w);s.custom.push(w);added++}return {added,duplicates,invalid}}let lookupSeq=0;function onlineLookup(term){$('results').innerHTML='<div class="panel">本地詞庫尚未收錄此詞。<p>可在設定中新增詞條。</p><button data-page="設定">前往新增</button></div>'}document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='search'){lookupSeq++;let term=$('term').value;let t=norm(term);let a=db.filter(w=>w.slice(0,5).some((v,i)=>i!==1&&norm(v).includes(t))||norm(w[5]).split(/[^\p{L}]+/u).includes(t)||norm(w[0]).replace(/^(der|die|das) /,'')===t);if(a.length){$('results').innerHTML=a.map(card).join('')+'<button id="moreonline">查詢線上詞典</button>';$('moreonline').onclick=()=>onlineLookup(term)}else onlineLookup(term)}if(e.target.id==='quiz')answer();if(e.target.id==='custom'){let w=[...new FormData(e.target).values()];if(db.some(x=>lemmaKey(x[0])===lemmaKey(w[0])))return alert('此詞已存在');if(!['v','der','die','das','adj'].includes(w[1]))return alert('請輸入指定詞性');db.push(w);s.custom.push(w);persist();page='查單字';render();$('results').innerHTML=card(w)}});document.addEventListener('change',async e=>{if(e.target.id==='restore'&&e.target.files[0]){try{let x=JSON.parse(await e.target.files[0].text());if(!['saved','seen','master','custom'].every(k=>Array.isArray(x[k])))throw Error();s=x;persist();location.reload()}catch(e){alert('備份格式不正確')}}});render();</script></html>

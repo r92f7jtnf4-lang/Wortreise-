@@ -1,4 +1,5 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wortreise 4.0 — Road to Germany</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f0e4;color:#243d34;font:16px system-ui,sans-serif}header{background:#24483d;color:#fff;padding:32px 6%;border-bottom:6px solid #d9a74d}h1{font: bold 42px Georgia;margin:8px 0}main{max-width:950px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}button{background:#315b4b;color:white;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;font:inherit}button.alt{background:#a44e38}input,select,textarea{font:inherit;padding:12px;border:1px solid #c7c9b9;border-radius:10px;max-width:100%;background:white}input{width:100%}.panel{background:#fffdf7;padding:22px;border-radius:18px;margin:14px 0;box-shadow:0 4px 18px #243d3410}.muted{color:#68776c;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.tile{background:#e9e5d5;padding:16px;border-radius:14px}h2{margin-top:0}h3{margin-bottom:8px}progress{width:100%;accent-color:#315b4b}a{color:#315b4b}svg{width:100%;height:130px}button:focus,input:focus{outline:3px solid #d9a74d} .line{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.line input{flex:1;min-width:140px}</style><header><small>DEUTSCH • 日本語 • ENGLISH • 中文</small><h1>Wortreise</h1><div>你的德國單字旅行手帳 · Road to Germany · v4.0</div></header><main><nav id="nav"></nav><div id="app"></div></main><script>
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wortreise 6.0 — Road to Germany</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f0e4;color:#243d34;font:16px system-ui,sans-serif}header{background:#24483d;color:#fff;padding:32px 6%;border-bottom:6px solid #d9a74d}h1{font: bold 42px Georgia;margin:8px 0}main{max-width:950px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}button{background:#315b4b;color:white;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;font:inherit}button.alt{background:#a44e38}input,select,textarea{font:inherit;padding:12px;border:1px solid #c7c9b9;border-radius:10px;max-width:100%;background:white}input{width:100%}.panel{background:#fffdf7;padding:22px;border-radius:18px;margin:14px 0;box-shadow:0 4px 18px #243d3410}.muted{color:#68776c;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.tile{background:#e9e5d5;padding:16px;border-radius:14px}h2{margin-top:0}h3{margin-bottom:8px}progress{width:100%;accent-color:#315b4b}a{color:#315b4b}svg{width:100%;height:130px}button:focus,input:focus{outline:3px solid #d9a74d} .line{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.line input{flex:1;min-width:140px}@media(max-width:600px){header{padding:22px 16px}main{padding:12px}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}nav button{padding:10px 4px;font-size:14px}.panel{padding:16px}h1{font-size:32px}button{min-height:44px}input,select,textarea{font-size:16px}}  .passport{background:linear-gradient(135deg,#24483d,#456a58);color:#fff4dd;border:1px solid #bda36a;border-radius:20px;padding:28px;margin:12px 0 22px;box-shadow:0 8px 22px #243d3422}.passport h2{font:36px Georgia;margin:12px 0}.passport small,.postbody small,.ticket small{letter-spacing:2px;font-size:11px}.passportstats{display:flex;justify-content:space-between;gap:10px;margin:20px 0 8px}.passport progress{accent-color:#e0ba76}.travelgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.postcard{overflow:hidden;background:#fffdf7;border:1px solid #d9cbb1;border-radius:14px;box-shadow:0 5px 15px #243d3415}.postart{display:block;width:100%;height:auto;aspect-ratio:360/220}.postbody{padding:18px}.postbody h3{font: bold 25px Georgia;margin:8px 0}.postbody h3 span{font:14px system-ui;color:#68776c}.postbody p{line-height:1.6}.postbody button{width:100%}.citydetail{max-width:680px;margin:16px auto}.ticket{border:1px dashed #b69a68;background:#f4e8cf;border-radius:10px;padding:18px;margin:20px 0}.traveloptions{display:grid;gap:10px}.stamp{border:4px double #a44e38;color:#a44e38;font-weight:bold;text-align:center;padding:18px;margin:20px auto;max-width:240px;transform:rotate(-3deg);border-radius:50%}@media(max-width:600px){.travelgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.postbody{padding:12px}.postbody h3{font-size:20px}.postbody h3 span{display:block}.passport h2{font-size:28px}.passport{padding:20px}.postbody button{padding:8px 4px;font-size:14px}}  .cafeart{background:linear-gradient(120deg,#b48a65,#e8d1a7);height:90px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:34px}.cafeart span{font:16px Georgia;color:#473b30}.journalform label{display:block;margin:12px 0}.journalform textarea{width:100%}.roomscene{height:260px;background:linear-gradient(#e7d9be 0 72%,#b28c66 72%);border:8px solid #fffdf7;border-radius:16px;position:relative;margin:20px 0;overflow:hidden}.roomwindow{position:absolute;top:20px;left:35%;width:30%;height:110px;background:#c5dce0;border:8px solid #f9f4e8;text-align:center;font-size:24px;padding-top:10px}.roomitems{position:absolute;bottom:18px;left:8px;right:8px;display:flex;flex-wrap:wrap;justify-content:center;align-items:end;gap:12px;font-size:40px}button:disabled{opacity:.45;cursor:not-allowed}.placeart{height:115px;background:linear-gradient(135deg,#a8b49b,#e7d3a8);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:48px;color:#315b4b}.placeart small{font-size:12px;letter-spacing:3px}.nightart{background:linear-gradient(135deg,#161d2a,#573b68);color:#d7b9fa}.gprogress{height:8px;background:#ddd;border-radius:10px;overflow:hidden}.gprogress span{display:block;height:100%;background:#477c68}.gcorrect{background:#d5eadb!important;color:#173d29!important;border:2px solid #477c68!important}.traveloptions button{min-height:48px}@media(max-width:600px){.traveloptions{display:grid;grid-template-columns:1fr}.traveloptions button{text-align:left;white-space:normal}}
+</style><header><small>DEUTSCH • 日本語 • ENGLISH • 中文</small><h1>Wortreise</h1><div>你的德國單字旅行手帳 · Road to Germany · v6.0</div></header><main><nav id="nav"></nav><div id="app"></div></main><script>
 const raw=`erledigen|v|完成、處理|済ませる|to complete|erledigt, erledigte, hat erledigt|Ich erledige heute meine Aufgaben.
 vermeiden|v|避免|避ける|to avoid|vermeidet, vermied, hat vermieden|Ich vermeide unnötigen Stress.
 vereinbaren|v|約定|取り決める|to arrange|vereinbart, vereinbarte, hat vereinbart|Wir vereinbaren einen Termin.
@@ -299,6 +300,2772 @@ streng|adj|嚴格的|厳しい|strict|strenger, am strengsten|Der Lehrer ist str
 freundlich|adj|友善的|親切な|friendly|freundlicher, am freundlichsten|Sie ist freundlich.|她很友善。
 höflich|adj|有禮貌的|礼儀正しい|polite|höflicher, am höflichsten|Er ist höflich.|他很有禮貌。
 wahrscheinlich|adj|可能的|ありそうな|probable|wahrscheinlicher, am wahrscheinlichsten|Das ist wahrscheinlich.|這很有可能。
-unterschiedlich|adj|不同的|異なる|different|unterschiedlicher, am unterschiedlichsten|Die Meinungen sind unterschiedlich.|意見各不相同。`;
-let db=raw.split('\n').map(x=>x.split('|'));const key='wortreise-v1';let s;try{s=JSON.parse(localStorage.getItem(key))||{}}catch(e){s={}};s.saved??=[];s.seen??=['das Angebot','das Ziel','das Zeugnis','selten','tauschen','hart','sparen','leer','passen'];s.master??=[];s.custom??=[];s.recommended??=[];s.recommended=[...new Set([...s.recommended,...(s.today||[])])];db.push(...s.custom);let page='查單字',q=[],current=null,stats={right:0,total:0},feedback='',locked=false;const $=x=>document.getElementById(x);const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function persist(){try{localStorage.setItem(key,JSON.stringify(s))}catch(e){alert('此瀏覽器無法儲存資料，請使用備份功能。')}}function get(w){return db.find(x=>x[0]===w)}function save(w){if(!s.saved.includes(w))s.saved.push(w);persist();document.querySelectorAll("[data-save]").forEach(b=>{if(b.dataset.save===w)b.textContent="✓ 已收藏"})}function say(w){if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(w);u.lang='de-DE';speechSynthesis.speak(u)}}function card(w){return `<div class="panel"><div class="muted">${esc(w[1])}</div><h2>${esc(w[0])}</h2><p>🇹🇼 ${esc(w[2])}<br>🇯🇵 ${esc(w[3])}<br>🇬🇧 ${esc(w[4])}</p><p><b>形態變化</b><br>${esc(w[5])}</p><p><b>例句</b><br>${esc(w[6])}${w[7]?`<br><span class="muted">${esc(w[7])}</span>`:""}</p><div class="line"><button data-say="${esc(w[0])}">🔊 發音</button><button data-save="${esc(w[0])}">${s.saved.includes(w[0])?'✓ 已收藏':'＋ 收藏'}</button></div></div>`}function lemmaKey(x){return norm(x.normalize("NFC")).replace(/^(der|die|das) /,"")}function daily(){let d=new Date().toLocaleDateString('sv-SE');if(s.day!==d){let excluded=new Set([...s.seen,...(s.recommended||[])].map(lemmaKey));let groups=['v','der','die','das','adj'].map(t=>db.filter(w=>w[1]===t&&!excluded.has(lemmaKey(w[0]))));let offset=Math.floor(new Date(d+"T00:00:00Z").getTime()/86400000)%groups.length;let rotated=groups.slice(offset).concat(groups.slice(0,offset));let g=rotated.find(a=>a.length>=10)||groups.sort((a,b)=>b.length-a.length)[0];s.today=g.slice(0,15).map(w=>w[0]);s.day=d;s.recommended=[...new Set([...(s.recommended||[]),...s.today])];persist()}return (s.today||[]).map(get).filter(Boolean)}function start(words){if(!words.length)return alert('請先收藏或加入單字');q=words.slice(0,10).flatMap(w=>[{w,d:0,n:0},{w,d:1,n:0}]);q.sort((a,b)=>a.d-b.d);stats={right:0,total:0};current=q.shift();feedback='';locked=false;page='測驗';render()}function norm(x){return x.trim().toLowerCase().replace(/[，、；。,.!?]/g,' ').replace(/\s+/g,' ')}function answer(force){if(locked||!current)return;let a=$('ans').value,w=current.w;let ok=force===true||(current.d===0?norm(a)===norm(w[0]):w[2].split(/[、，；]/).some(t=>norm(t)===norm(a)));stats.total++;if(ok){stats.right++;current.n++;if(current.n<2)q.push(current)}else{current.n=0;q.splice(Math.min(2,q.length),0,current)}if(!s.seen.includes(w[0]))s.seen.push(w[0]);persist();feedback=(ok?'✓ 正確':'再練一次')+' · '+w[0]+' — '+w[2];locked=true;render()}function next(){if(!locked)return;current=q.shift();locked=false;feedback='';if(!current){s.master=[...new Set([...s.master,...sessionWords])];persist()}render()}let sessionWords=[];function launch(ws){sessionWords=ws.slice(0,10).map(w=>w[0]);start(ws)}function render(){ $('nav').innerHTML=['查單字','每日推薦','單字庫','測驗','德國探索','設定'].map(t=>`<button class="${page===t?'alt':''}" data-page="${t}">${t}</button>`).join('');let h='';if(page==='查單字')h=`<div class="panel"><h2>Wörterbuch</h2><form id="search"><div class="line"><input id="term" placeholder="輸入德文、中文、日文或英文" required><button>查詢</button></div></form><p class="muted">內建 ${db.length} 筆詞條，完全使用本地詞庫，查無結果可手動新增。動詞顯示第三人稱現在式、過去式、完成式。</p></div><div id="results">${card(db[0])}</div>`;if(page==='每日推薦'){let a=daily();h=`<div class="panel"><h2>今日單字 · ${a.length} 個</h2><p>同詞性推薦，排除已記錄考過或推薦過的詞。詞庫不足時不以舊詞補足。</p><button id="all">全部收藏</button> <button id="dailytest">開始前十個測驗</button></div>`+a.map(card).join('')}if(page==='單字庫')h=`<div class="panel"><h2>Meine Wörter · ${s.saved.length}</h2><p>已熟練 ${s.master.length} 個</p><button id="test">測驗未熟練單字</button> <button id="review">複習收藏</button></div>`+s.saved.map(get).filter(Boolean).map(w=>card(w)+`<button class="alt" data-remove="${esc(w[0])}">移除收藏</button>`).join('');if(page==='測驗')h=current?`<div class="panel"><div class="muted">${current.d?'德翻中':'中翻德（名詞須含冠詞）'} · 剩餘 ${q.length+1} 項待熟練</div><h1>${esc(current.w[current.d?0:2])}</h1><form id="quiz"><input id="ans" autocomplete="off" ${locked?'disabled':''} placeholder="輸入答案"><p>${locked?`<b>${esc(feedback)}</b><br><button type="button" id="next">下一題</button>`:'<button>確認答案</button>'}</p></form><p>正確 ${stats.right} / ${stats.total} · 每個方向連續答對兩次才算熟練</p></div>`:`<div class="panel"><h2>${stats.total?'旅行印章已取得！':'準備好出發了嗎？'}</h2><p>${stats.total?'本輪正確率 '+Math.round(stats.right/stats.total*100)+'%':'從單字庫或每日推薦開始測驗。'}</p></div>`;if(page==='德國探索')h=`<div class="panel"><h2>Deutschland entdecken</h2><div class="grid">${[['Köln','科隆大教堂','der Dom · 大教堂','雙塔哥德式建築，科隆的地標。'],['Berlin','布蘭登堡門','das Tor · 城門','柏林的重要歷史象徵。'],['München','啤酒花園','der Biergarten · 啤酒花園','巴伐利亞的戶外社交文化。'],['Füssen','新天鵝堡','das Schloss · 城堡','位於巴伐利亞阿爾卑斯山麓。']].map((p,i)=>`<div class="tile"><svg viewBox="0 0 180 100"><rect width="180" height="100" rx="12" fill="#d8e1d0"/><circle cx="145" cy="20" r="12" fill="#d9a74d"/><path d="M0 95L40 55 70 85 120 45 180 95" fill="#91ab92"/><g fill="#a44e38">${i===0?'<path d="M40 85V30L55 4 70 30V85H110V30L125 4 140 30V85Z"/>':i===1?'<path d="M30 30H150V42H30Z M40 42H52V85H40Z M70 42H82V85H70Z M100 42H112V85H100Z M130 42H142V85H130Z"/>':i===2?'<path d="M25 45L90 12 155 45Z M45 45H135V85H45Z"/>':'<path d="M35 85V35L50 12 65 35V85H75V45L90 20 105 45V85H115V25L130 3 145 25V85Z"/>'}</g></svg><h3>${p[0]}</h3>${p[1]}<details><summary>探索文化</summary><p>${p[2]}</p><p>${p[3]}</p></details></div>`).join('')}</div></div>`;if(page==='設定')h=`<div class="panel"><h2>學習紀錄</h2><p>已推薦 ${s.recommended.length} 字 · 已熟練 ${s.master.length} 字 · 已考過或匯入排除 ${s.seen.length} 個詞。可匯入以前考過的單字，每行一個。</p><textarea id="old" rows="5" placeholder="der Tisch"></textarea><p><button id="import">匯入舊單字</button> <button id="backup">匯出備份</button></p><label>還原備份 <input type="file" id="restore" accept="application/json"></label></div><div class="panel"><h2>批次匯入詞條</h2><p>每行七欄，以 | 或 Tab 分隔：德文、詞性、中文、日文、英文、形態變化、例句。詞性使用 v / der / die / das / adj。</p><textarea id="bulk" rows="6" style="width:100%" placeholder="德文|v|中文|日文|英文|變化|例句"></textarea><p><button id="bulkadd">匯入詞條</button></p><p id="bulkstatus" role="status"></p></div><div class="panel"><h2>新增詞條</h2><form id="custom">${['德文（名詞含冠詞）','詞性 v / der / die / das / adj','中文（同義詞用、分隔）','日文','英文','形態變化','德文例句'].map((p,i)=>`<p><input ${i<3?'required':''} name="f${i}" placeholder="${p}"></p>`).join('')}<button>新增</button></form></div>`;$('app').innerHTML=h;if(page==='測驗'&&current&&!locked)$('ans').focus()}
-document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.page){page=d.page;render()}if(d.save)save(d.save);if(d.say)say(d.say);if(d.remove){s.saved=s.saved.filter(x=>x!==d.remove);persist();render()}if(b.id==='all'){s.saved=[...new Set([...s.saved,...daily().map(w=>w[0])])];persist();render()}if(b.id==='dailytest')launch(daily().filter(w=>!s.master.includes(w[0])));if(b.id==='test')launch(s.saved.filter(w=>!s.master.includes(w)).map(get).filter(Boolean));if(b.id==='review')launch(s.saved.map(get).filter(Boolean));if(b.id==='next')next();if(b.id==='import'){s.seen=[...new Set([...s.seen,...$('old').value.split(/\n/).map(x=>x.trim()).filter(Boolean)])];s.today=(s.today||[]).filter(x=>!new Set(s.seen.map(lemmaKey)).has(lemmaKey(x)));persist();render()}if(b.id==='bulkadd'){let result=importRows($('bulk').value);$('bulkstatus').textContent=`新增 ${result.added} 字，重複 ${result.duplicates} 字，格式錯誤 ${result.invalid} 行。`;persist()}if(b.id==='backup'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='wortreise-backup.json';a.click();URL.revokeObjectURL(a.href)}});function importRows(text){let added=0,duplicates=0,invalid=0;let keys=new Set(db.map(w=>lemmaKey(w[0])));for(let line of text.split(/\r?\n/)){if(!line.trim())continue;let w=line.split(line.includes('\t')?'\t':'|').map(x=>x.trim());if(w.length!==7||!w[0]||!w[2]||!['v','der','die','das','adj'].includes(w[1])){invalid++;continue}if(['der','die','das'].includes(w[1])){if(/^(der|die|das) /i.test(w[0])&&!w[0].startsWith(w[1]+' ')){invalid++;continue}if(!w[0].startsWith(w[1]+' '))w[0]=w[1]+' '+w[0]}let k=lemmaKey(w[0]);if(keys.has(k)){duplicates++;continue}keys.add(k);db.push(w);s.custom.push(w);added++}return {added,duplicates,invalid}}let lookupSeq=0;function onlineLookup(term){$('results').innerHTML='<div class="panel">本地詞庫尚未收錄此詞。<p>可在設定中新增詞條。</p><button data-page="設定">前往新增</button></div>'}document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='search'){lookupSeq++;let term=$('term').value;let t=norm(term);let a=db.filter(w=>w.slice(0,5).some((v,i)=>i!==1&&norm(v).includes(t))||norm(w[5]).split(/[^\p{L}]+/u).includes(t)||norm(w[0]).replace(/^(der|die|das) /,'')===t);if(a.length){$('results').innerHTML=a.map(card).join('')+'<button id="moreonline">查詢線上詞典</button>';$('moreonline').onclick=()=>onlineLookup(term)}else onlineLookup(term)}if(e.target.id==='quiz')answer();if(e.target.id==='custom'){let w=[...new FormData(e.target).values()];if(db.some(x=>lemmaKey(x[0])===lemmaKey(w[0])))return alert('此詞已存在');if(!['v','der','die','das','adj'].includes(w[1]))return alert('請輸入指定詞性');db.push(w);s.custom.push(w);persist();page='查單字';render();$('results').innerHTML=card(w)}});document.addEventListener('change',async e=>{if(e.target.id==='restore'&&e.target.files[0]){try{let x=JSON.parse(await e.target.files[0].text());if(!['saved','seen','master','custom'].every(k=>Array.isArray(x[k])))throw Error();s=x;persist();location.reload()}catch(e){alert('備份格式不正確')}}});render();</script></html>
+unterschiedlich|adj|不同的|異なる|different|unterschiedlicher, am unterschiedlichsten|Die Meinungen sind unterschiedlich.|意見各不相同。
+abschließen|v|完成、締結|終える、締結する|complete, conclude|schließt ab, schloss ab, hat abgeschlossen|Ich schließe den Vertrag ab.|我簽訂合約。
+ankündigen|v|宣布|予告する|announce|kündigt an, kündigte an, hat angekündigt|Die Schule kündigt Änderungen an.|學校宣布變更。
+anpassen|v|調整、適應|調整する|adapt|passt an, passte an, hat angepasst|Wir passen den Plan an.|我們調整計畫。
+anbieten|v|提供|提供する|offer|bietet an, bot an, hat angeboten|Die Schule bietet Kurse an.|學校提供課程。
+annehmen|v|接受、假設|受け入れる、仮定する|accept, assume|nimmt an, nahm an, hat angenommen|Ich nehme das Angebot an.|我接受提議。
+ablehnen|v|拒絕|断る|reject|lehnt ab, lehnte ab, hat abgelehnt|Sie lehnt den Vorschlag ab.|她拒絕提議。
+auffallen|v|引人注意|目立つ|stand out|fällt auf, fiel auf, ist aufgefallen|Der Fehler fällt mir auf.|我注意到這個錯誤。
+aufbauen|v|建立|築く|build up|baut auf, baute auf, hat aufgebaut|Wir bauen Vertrauen auf.|我們建立信任。
+ausgeben|v|花費、發放|使う、配布する|spend, distribute|gibt aus, gab aus, hat ausgegeben|Ich gebe wenig Geld aus.|我花很少錢。
+ausreichen|v|足夠|足りる|suffice|reicht aus, reichte aus, hat ausgereicht|Das Geld reicht aus.|錢夠用。
+auswählen|v|挑選|選ぶ|select|wählt aus, wählte aus, hat ausgewählt|Ich wähle einen Kurs aus.|我選擇一門課。
+beachten|v|注意、遵守|注意する、守る|observe|beachtet, beachtete, hat beachtet|Bitte beachten Sie die Regeln.|請遵守規則。
+behandeln|v|治療、對待|治療する、扱う|treat|behandelt, behandelte, hat behandelt|Der Arzt behandelt den Patienten.|醫生治療病人。
+beeinflussen|v|影響|影響を与える|influence|beeinflusst, beeinflusste, hat beeinflusst|Das Wetter beeinflusst meine Stimmung.|天氣影響我的心情。
+beobachten|v|觀察|観察する|observe|beobachtet, beobachtete, hat beobachtet|Sie beobachtet die Vögel.|她觀察鳥類。
+beschreiben|v|描述|描写する|describe|beschreibt, beschrieb, hat beschrieben|Er beschreibt die Wohnung.|他描述公寓。
+beschließen|v|決定|決議する|resolve|beschließt, beschloss, hat beschlossen|Wir beschließen eine Änderung.|我們決定做出改變。
+besitzen|v|擁有|所有する|possess|besitzt, besaß, hat besessen|Sie besitzt ein Fahrrad.|她擁有一輛腳踏車。
+betonen|v|強調|強調する|emphasize|betont, betonte, hat betont|Er betont die Vorteile.|他強調優點。
+beweisen|v|證明|証明する|prove|beweist, bewies, hat bewiesen|Sie beweist ihre Fähigkeiten.|她證明自己的能力。
+bitten|v|請求|頼む|request|bittet, bat, hat gebeten|Ich bitte dich um Hilfe.|我請你幫忙。
+diskutieren|v|討論|議論する|discuss|diskutiert, diskutierte, hat diskutiert|Wir diskutieren das Thema.|我們討論這個主題。
+durchführen|v|執行|実施する|carry out|führt durch, führte durch, hat durchgeführt|Wir führen eine Umfrage durch.|我們進行問卷調查。
+einführen|v|引進、實施|導入する|introduce|führt ein, führte ein, hat eingeführt|Die Stadt führt neue Regeln ein.|市政府實施新規定。
+einhalten|v|遵守|守る|comply with|hält ein, hielt ein, hat eingehalten|Ich halte die Frist ein.|我遵守期限。
+einschätzen|v|評估|評価する|assess|schätzt ein, schätzte ein, hat eingeschätzt|Ich schätze die Lage ein.|我評估情勢。
+empfinden|v|感受到|感じる|feel|empfindet, empfand, hat empfunden|Ich empfinde große Freude.|我感到非常高興。
+entdecken|v|發現|発見する|discover|entdeckt, entdeckte, hat entdeckt|Wir entdecken die Stadt.|我們探索這座城市。
+enthalten|v|包含|含む|contain|enthält, enthielt, hat enthalten|Der Preis enthält die Gebühren.|價格包含費用。
+entlassen|v|解雇、讓出院|解雇する、退院させる|dismiss, discharge|entlässt, entließ, hat entlassen|Das Krankenhaus entlässt ihn.|醫院讓他出院。
+enttäuschen|v|使失望|失望させる|disappoint|enttäuscht, enttäuschte, hat enttäuscht|Das Ergebnis enttäuscht mich.|結果讓我失望。
+erkennen|v|認出、察覺|認識する|recognize|erkennt, erkannte, hat erkannt|Ich erkenne den Fehler.|我察覺錯誤。
+erklären|v|解釋|説明する|explain|erklärt, erklärte, hat erklärt|Sie erklärt die Grammatik.|她解釋文法。
+erlauben|v|允許|許可する|allow|erlaubt, erlaubte, hat erlaubt|Die Schule erlaubt das.|學校允許這件事。
+erleben|v|經歷|体験する|experience|erlebt, erlebte, hat erlebt|Ich erlebe viel Neues.|我體驗許多新事物。
+erwarten|v|期待、預期|期待する|expect|erwartet, erwartete, hat erwartet|Ich erwarte eine Antwort.|我期待回覆。
+erwähnen|v|提及|言及する|mention|erwähnt, erwähnte, hat erwähnt|Sie erwähnt das Problem.|她提到這個問題。
+fehlen|v|缺少|欠ける|be missing|fehlt, fehlte, hat gefehlt|Mir fehlt die Zeit.|我缺少時間。
+gelingen|v|成功|成功する|succeed|gelingt, gelang, ist gelungen|Das Experiment gelingt.|實驗成功了。
+genießen|v|享受|楽しむ|enjoy|genießt, genoss, hat genossen|Ich genieße den Abend.|我享受這個夜晚。
+beanstanden|v|提出異議|異議を申し立てる|object to|beanstandet, beanstandete, hat beanstandet|Ich beanstande die Rechnung.|我對帳單提出異議。
+besichtigen|v|參觀、看房|見学する|view, visit|besichtigt, besichtigte, hat besichtigt|Wir besichtigen die Wohnung.|我們去看房。
+vermieten|v|出租|貸す|rent out|vermietet, vermietete, hat vermietet|Sie vermietet ein Zimmer.|她出租一間房間。
+unterzeichnen|v|簽署|署名する|sign|unterzeichnet, unterzeichnete, hat unterzeichnet|Sie unterzeichnet den Vertrag.|她簽署合約。
+überprüfen|v|檢查|確認する|check|überprüft, überprüfte, hat überprüft|Ich überprüfe die Angaben.|我檢查資料。
+verhandeln|v|談判|交渉する|negotiate|verhandelt, verhandelte, hat verhandelt|Sie verhandelt über den Preis.|她就價格談判。
+verursachen|v|造成|引き起こす|cause|verursacht, verursachte, hat verursacht|Der Sturm verursacht Schäden.|暴風雨造成損害。
+der Bescheid|der|通知、公文|通知|official notice|die Bescheide|Ich warte auf den Bescheid.|我等待通知。
+der Schwerpunkt|der|重點|重点|focus|die Schwerpunkte|Der Schwerpunkt liegt auf Medien.|重點在媒體。
+der Hörsaal|der|大講堂|講義室|lecture hall|die Hörsäle|Der Hörsaal ist groß.|講堂很大。
+die Bescheinigung|die|證明文件|証明書|certificate|die Bescheinigungen|Ich brauche eine Bescheinigung.|我需要證明文件。
+die Behörde|die|政府機關|官庁|authority|die Behörden|Die Behörde prüft den Antrag.|政府機關審查申請。
+die Überweisung|die|匯款、轉介|振込、紹介|bank transfer, referral|die Überweisungen|Die Überweisung dauert einen Tag.|匯款需要一天。
+die Ausstattung|die|設備|設備|equipment|die Ausstattungen|Die Ausstattung ist modern.|設備很現代。
+die Prüfung|die|考試、審查|試験、審査|exam, examination|die Prüfungen|Ich bestehe die Prüfung.|我通過考試。
+das Fach|das|科目、專業|科目、専門|subject|die Fächer|Deutsch ist mein Lieblingsfach.|德文是我最喜歡的科目。
+das Unternehmen|das|企業|企業|company|die Unternehmen|Das Unternehmen wächst.|企業正在成長。
+das Gerät|das|設備、器具|機器|device|die Geräte|Das Gerät funktioniert.|設備運作正常。
+das Netz|das|網路、網|網|network, net|die Netze|Das Netz ist stabil.|網路很穩定。
+erforderlich|adj|必要的|必要な|required|通常不比較|Ein Nachweis ist erforderlich.|必須提供證明。
+unabhängig|adj|獨立的|独立した|independent|unabhängiger, am unabhängigsten|Ich möchte unabhängig sein.|我想獨立。
+überzeugend|adj|有說服力的|説得力のある|convincing|überzeugender, am überzeugendsten|Das Argument ist überzeugend.|論點很有說服力。
+ähnlich|adj|相似的|似ている|similar|ähnlicher, am ähnlichsten|Die Wörter sind ähnlich.|這些詞很相似。
+üblich|adj|常見的、慣常的|一般的な|usual|üblicher, am üblichsten|Das ist hier üblich.|這在這裡很常見。
+öffentlich|adj|公共的、公開的|公共の|public|通常不比較|Die Bibliothek ist öffentlich zugänglich.|圖書館對外開放。
+privat|adj|私人的|私的な|private|privater, am privatesten|Das ist eine private Nachricht.|這是私人訊息。
+knapp|adj|短缺的、簡短的|乏しい、簡潔な|scarce, brief|knapper, am knappsten|Die Zeit ist knapp.|時間很緊迫。
+die Tanzfläche|die|舞池|ダンスフロア|dance floor|die Tanzflächen|Die Tanzfläche ist voll.|舞池擠滿了人。
+die Garderobe|die|衣帽間|クローク|cloakroom|die Garderoben|Wo ist die Garderobe?|衣帽間在哪裡？
+die Eintrittskarte|die|入場券|入場券|admission ticket|die Eintrittskarten|Ich kaufe eine Eintrittskarte.|我買一張入場券。
+die Getränkekarte|die|飲料單|ドリンクメニュー|drinks menu|die Getränkekarten|Kann ich die Getränkekarte sehen?|我可以看飲料單嗎？
+das Gewächshaus|das|溫室|温室|greenhouse|die Gewächshäuser|Wir besuchen das Gewächshaus.|我們參觀溫室。
+der Bildband|der|圖文畫冊|写真集、画集|illustrated book|die Bildbände|Ich blättere in einem Bildband.|我翻閱一本畫冊。
+der Lesesaal|der|閱覽室|閲覧室|reading room|die Lesesäle|Im Lesesaal ist es ruhig.|閱覽室很安靜。
+die Lautstärke|die|音量|音量|volume|die Lautstärken|Die Lautstärke ist zu hoch.|音量太大了。
+der Gehörschutz|der|聽力防護用品|聴覚保護具|hearing protection|通常無複數|Ich benutze Gehörschutz.|我使用聽力防護用品。
+der Veranstaltungsort|der|活動場地|会場|venue|die Veranstaltungsorte|Der Veranstaltungsort liegt zentral.|活動場地位於市中心。
+die Warteschlange|die|排隊人龍|行列|queue|die Warteschlangen|Die Warteschlange ist lang.|隊伍很長。
+der Einlass|der|入場|入場|admission|通常無複數|Der Einlass beginnt um zehn.|十點開始入場。
+die Abendkasse|die|現場售票處|当日券売り場|box office|die Abendkassen|Gibt es Karten an der Abendkasse?|現場有票嗎？
+die Aufführung|die|演出|公演|performance|die Aufführungen|Die Aufführung beginnt bald.|演出即將開始。
+die Führung|die|導覽、領導|ガイドツアー、指導|guided tour, leadership|die Führungen|Wir nehmen an einer Führung teil.|我們參加導覽。
+die Sammlung|die|收藏|コレクション|collection|die Sammlungen|Die Sammlung ist beeindruckend.|收藏令人印象深刻。
+das Kunstwerk|das|藝術作品|芸術作品|work of art|die Kunstwerke|Das Kunstwerk gefällt mir.|我喜歡這件藝術作品。
+die Skulptur|die|雕塑|彫刻|sculpture|die Skulpturen|Die Skulptur steht im Garten.|雕塑位於花園裡。
+die Buchhandlung|die|書店|書店|bookshop|die Buchhandlungen|Ich gehe in die Buchhandlung.|我去書店。
+der Verlag|der|出版社|出版社|publisher|die Verlage|Der Verlag veröffentlicht Romane.|出版社出版小說。
+die Handlung|die|情節、行動|筋書き、行動|plot, action|die Handlungen|Die Handlung ist spannend.|情節很精彩。
+die Hauptfigur|die|主角|主人公|main character|die Hauptfiguren|Die Hauptfigur lebt in Köln.|主角住在科隆。
+der Abschnitt|der|段落、區段|節、区間|section|die Abschnitte|Ich lese den nächsten Abschnitt.|我閱讀下一段。
+die Ausgabe|die|版本、支出|版、支出|edition, expense|die Ausgaben|Ich kaufe eine neue Ausgabe.|我買一個新版本。
+der Spaziergang|der|散步|散歩|walk|die Spaziergänge|Wir machen einen Spaziergang.|我們去散步。
+das Ufer|das|河岸|岸|bank, shore|die Ufer|Wir sitzen am Ufer.|我們坐在河岸。
+die Aussicht|die|景觀、前景|眺め、見通し|view, prospect|die Aussichten|Die Aussicht ist wunderschön.|景色非常美。
+die Grünanlage|die|綠地|緑地|green space|die Grünanlagen|Die Grünanlage ist gepflegt.|綠地維護得很好。
+der Springbrunnen|der|噴泉|噴水|fountain|die Springbrunnen|Am Springbrunnen treffen wir uns.|我們在噴泉碰面。
+die Fußgängerzone|die|行人徒步區|歩行者専用区域|pedestrian zone|die Fußgängerzonen|Die Fußgängerzone ist belebt.|徒步區很熱鬧。
+die Altstadt|die|老城區|旧市街|old town|die Altstädte|Wir erkunden die Altstadt.|我們探索老城。
+die Sehenswürdigkeit|die|觀光景點|観光名所|sight|die Sehenswürdigkeiten|Wir besuchen viele Sehenswürdigkeiten.|我們參觀許多景點。
+die Öffnungszeit|die|營業時間|営業時間|opening hours|die Öffnungszeiten|Ich prüfe die Öffnungszeiten.|我確認營業時間。
+die Ermäßigung|die|折扣|割引|discount|die Ermäßigungen|Gibt es eine Ermäßigung für Studierende?|有學生優惠嗎？
+der Ausflug|der|短途旅行|遠足|excursion|die Ausflüge|Wir planen einen Ausflug.|我們規劃短途旅行。
+blättern|v|翻閱|ページをめくる|leaf through|blättert, blätterte, hat geblättert|Ich blättere in einem Buch.|我翻閱一本書。
+stöbern|v|隨意翻找|物色する|browse|stöbert, stöberte, hat gestöbert|Ich stöbere im Buchladen.|我在書店隨意逛逛。
+bewundern|v|欣賞、欽佩|感嘆する|admire|bewundert, bewunderte, hat bewundert|Wir bewundern die Architektur.|我們欣賞建築。
+ausstellen|v|展出、開立|展示する、発行する|exhibit, issue|stellt aus, stellte aus, hat ausgestellt|Das Museum stellt Gemälde aus.|博物館展出畫作。
+veranstalten|v|舉辦|開催する|organize|veranstaltet, veranstaltete, hat veranstaltet|Der Verein veranstaltet ein Konzert.|協會舉辦音樂會。
+auftreten|v|演出、出現|出演する、発生する|perform, occur|tritt auf, trat auf, ist aufgetreten|Die Band tritt heute auf.|樂團今天演出。
+auflegen|v|播放唱片|レコードをかける|DJ, put on|legt auf, legte auf, hat aufgelegt|Der DJ legt heute auf.|DJ 今天打碟。
+abschalten|v|關閉、放鬆|電源を切る、気分転換する|switch off, unwind|schaltet ab, schaltete ab, hat abgeschaltet|Beim Lesen kann ich abschalten.|閱讀時我能放鬆。
+verweilen|v|停留|滞在する|linger|verweilt, verweilte, hat verweilt|Wir verweilen im Park.|我們在公園停留。
+erkunden|v|探索|探索する|explore|erkundet, erkundete, hat erkundet|Wir erkunden die Stadt.|我們探索城市。
+ausverkauft|adj|售罄的|売り切れの|sold out|不比較|Das Konzert ist ausverkauft.|音樂會門票售罄。
+alkoholfrei|adj|無酒精的|ノンアルコールの|alcohol-free|不比較|Ich möchte ein alkoholfreies Getränk.|我想要無酒精飲料。
+beeindruckend|adj|令人印象深刻的|印象的な|impressive|beeindruckender, am beeindruckendsten|Die Architektur ist beeindruckend.|建築令人印象深刻。
+belebt|adj|熱鬧的|にぎやかな|lively|belebter, am belebtesten|Die Straße ist belebt.|街道很熱鬧。
+abwechslungsreich|adj|多樣化的|変化に富んだ|varied|abwechslungsreicher, am abwechslungsreichsten|Das Programm ist abwechslungsreich.|節目內容很多樣。
+die Abhängigkeit|die|依賴|依存|dependence|die Abhängigkeiten||
+die Abwechslung|die|變化|変化|variety|die Abwechslungen||
+die Anerkennung|die|認可|承認|recognition|die Anerkennungen||
+die Anforderung|die|要求|要求|requirement|die Anforderungen||
+die Angelegenheit|die|事務|用件|matter|die Angelegenheiten||
+die Anleitung|die|指南|説明書|instructions|die Anleitungen||
+die Anstrengung|die|努力|努力|effort|die Anstrengungen||
+die Anzahl|die|數量|数量|number|die Anzahlen||
+die Ausnahme|die|例外|例外|exception|die Ausnahmen||
+die Aussage|die|陳述|発言|statement|die Aussagen||
+die Bedeutung|die|意義|意味|meaning|die Bedeutungen||
+die Begegnung|die|相遇|出会い|encounter|die Begegnungen||
+die Begründung|die|理由說明|理由説明|justification|die Begründungen||
+die Belastung|die|負擔|負担|burden|die Belastungen||
+die Bemerkung|die|評論|発言|remark|die Bemerkungen||
+die Benachrichtigung|die|通知|通知|notification|die Benachrichtigungen||
+die Beobachtung|die|觀察|観察|observation|die Beobachtungen||
+die Berechnung|die|計算|計算|calculation|die Berechnungen||
+die Beschreibung|die|描述|記述|description|die Beschreibungen||
+die Beschwerde|die|抱怨|苦情|complaint|die Beschwerden||
+die Bestätigung|die|確認|確認|confirmation|die Bestätigungen||
+die Beteiligung|die|參與|参加|participation|die Beteiligungen||
+die Bevölkerung|die|人口|人口|population|die Bevölkerungen||
+die Beziehung|die|關係|関係|relationship|die Beziehungen||
+die Darstellung|die|呈現|表現|representation|die Darstellungen||
+die Einrichtung|die|設施|施設|facility|die Einrichtungen||
+die Entfernung|die|距離|距離|distance|die Entfernungen||
+die Enttäuschung|die|失望|失望|disappointment|die Enttäuschungen||
+die Erklärung|die|解釋|説明|explanation|die Erklärungen||
+die Erlaubnis|die|許可|許可|permission|die Erlaubnisse||
+die Erwartung|die|期待|期待|expectation|die Erwartungen||
+die Erziehung|die|教育|教育|upbringing|die Erziehungen||
+die Forderung|die|要求|要求|demand|die Forderungen||
+die Forschung|die|研究|研究|research|die Forschungen||
+die Gefahr|die|危險|危険|danger|die Gefahren||
+die Gemeinschaft|die|社群|共同体|community|die Gemeinschaften||
+die Genehmigung|die|批准|許可|approval|die Genehmigungen||
+die Gerechtigkeit|die|正義|正義|justice|通常無複數||
+die Gewohnheit|die|習慣|習慣|habit|die Gewohnheiten||
+die Grundlage|die|基礎|基礎|foundation|die Grundlagen||
+die Herkunft|die|出身、來源|出身、由来|origin|die Herkünfte||
+die Hoffnung|die|希望|希望|hope|die Hoffnungen||
+die Nachricht|die|消息|知らせ|message|die Nachrichten||
+die Neugier|die|好奇心|好奇心|curiosity|通常無複數||
+die Pflicht|die|義務|義務|duty|die Pflichten||
+die Quelle|die|來源|情報源|source|die Quellen||
+die Reaktion|die|反應|反応|reaction|die Reaktionen||
+die Regelung|die|規定|規定|regulation|die Regelungen||
+die Richtung|die|方向|方向|direction|die Richtungen||
+die Rücksicht|die|顧慮|配慮|consideration|通常無複數||
+die Schwierigkeit|die|困難|困難|difficulty|die Schwierigkeiten||
+die Sicherheit|die|安全|安全|safety|die Sicherheiten||
+die Stimmung|die|氣氛、心情|雰囲気、気分|mood|die Stimmungen||
+die Tätigkeit|die|活動、工作|活動|activity|die Tätigkeiten||
+die Überzeugung|die|信念|信念|conviction|die Überzeugungen||
+die Umfrage|die|問卷調查|アンケート|survey|die Umfragen||
+die Umstellung|die|調整|切り替え|adjustment|die Umstellungen||
+die Unterstützung|die|支持|支援|support|die Unterstützungen||
+die Veränderung|die|變化|変化|change|die Veränderungen||
+die Verbesserung|die|改善|改善|improvement|die Verbesserungen||
+die Verpflichtung|die|義務|義務|obligation|die Verpflichtungen||
+die Verwaltung|die|行政管理|行政|administration|die Verwaltungen||
+die Wahrnehmung|die|感知|知覚|perception|die Wahrnehmungen||
+die Wirkung|die|效果|効果|effect|die Wirkungen||
+die Zufriedenheit|die|滿意|満足|satisfaction|通常無複數||
+der Zweifel|der|懷疑|疑い|doubt|die Zweifel||
+der Anlass|der|契機|きっかけ|occasion|die Anlässe||
+der Anteil|der|比例、份額|割合|share|die Anteile||
+der Anstieg|der|上升|上昇|increase|die Anstiege||
+der Auftrag|der|委託|依頼|assignment|die Aufträge||
+der Ausdruck|der|表達|表現|expression|die Ausdrücke||
+der Ausgleich|der|平衡|均衡|balance|die Ausgleiche||
+der Begriff|der|概念|概念|concept|die Begriffe||
+der Bericht|der|報告|報告|report|die Berichte||
+der Besitz|der|財產、持有|所有|possession|通常無複數||
+der Beweis|der|證據|証拠|proof|die Beweise||
+der Blick|der|目光|視線|glance|die Blicke||
+der Druck|der|壓力|圧力|pressure|die Drücke||
+der Einsatz|der|投入、使用|投入、使用|deployment, effort|die Einsätze||
+der Empfang|der|接待、接收|受付、受信|reception|die Empfänge||
+der Entwurf|der|草案|草案|draft|die Entwürfe||
+der Erfolg|der|成功|成功|success|die Erfolge||
+der Ertrag|der|收益|収益|yield|die Erträge||
+der Fehler|der|錯誤|誤り|error|die Fehler||
+der Gegensatz|der|對比|対照|contrast|die Gegensätze||
+der Gegenstand|der|物品、主題|物、対象|object, subject|die Gegenstände||
+der Gewinn|der|利潤|利益|profit|die Gewinne||
+der Grundsatz|der|原則|原則|principle|die Grundsätze||
+der Inhalt|der|內容|内容|content|die Inhalte||
+der Mangel|der|缺乏、缺陷|不足、欠陥|lack, defect|die Mängel||
+der Nutzen|der|效益|効用|benefit|通常無複數||
+der Rahmen|der|框架|枠組み|framework|die Rahmen||
+der Reichtum|der|財富|富|wealth|die Reichtümer||
+der Rückgang|der|下降|減少|decline|die Rückgänge||
+der Schaden|der|損害|損害|damage|die Schäden||
+der Schutz|der|保護|保護|protection|通常無複數||
+der Standpunkt|der|立場|立場|viewpoint|die Standpunkte||
+der Umfang|der|範圍|範囲|scope|die Umfänge||
+der Umstand|der|情況|事情|circumstance|die Umstände||
+der Verbrauch|der|消耗|消費|consumption|die Verbräuche||
+der Verdacht|der|懷疑|疑い|suspicion|通常無複數||
+der Verlauf|der|過程|経過|course|die Verläufe||
+der Verlust|der|損失|損失|loss|die Verluste||
+der Versuch|der|嘗試|試み|attempt|die Versuche||
+der Wandel|der|轉變|変化|change|通常無複數||
+der Wert|der|價值|価値|value|die Werte||
+der Widerspruch|der|矛盾、異議|矛盾、異議|contradiction|die Widersprüche||
+der Zustand|der|狀態|状態|condition|die Zustände||
+das Abkommen|das|協議|協定|agreement|die Abkommen||
+das Bedürfnis|das|需求|欲求|need|die Bedürfnisse||
+das Bekenntnis|das|表明、信仰告白|告白|avowal|die Bekenntnisse||
+das Eigentum|das|所有權、財產|所有権|property|通常無複數||
+das Fazit|das|結論|結論|conclusion|die Fazits||
+das Gebiet|das|區域、領域|地域、分野|area|die Gebiete||
+das Gedächtnis|das|記憶力|記憶力|memory|die Gedächtnisse||
+das Geheimnis|das|秘密|秘密|secret|die Geheimnisse||
+das Gerücht|das|傳聞|噂|rumor|die Gerüchte||
+das Gewicht|das|重量|重量|weight|die Gewichte||
+das Gleichgewicht|das|平衡|均衡|balance|die Gleichgewichte||
+das Interesse|das|興趣|興味|interest|die Interessen||
+das Muster|das|樣式|模様、見本|pattern|die Muster||
+das Niveau|das|水準|水準|level|die Niveaus||
+das Risiko|das|風險|リスク|risk|die Risiken||
+das Schicksal|das|命運|運命|fate|die Schicksale||
+das Verbot|das|禁令|禁止|ban|die Verbote||
+das Verständnis|das|理解|理解|understanding|通常無複數||
+das Vorbild|das|榜樣|手本|role model|die Vorbilder||
+das Vorurteil|das|偏見|偏見|prejudice|die Vorurteile||
+das Wachstum|das|成長|成長|growth|通常無複數||
+das Zeichen|das|符號、跡象|記号、兆候|sign|die Zeichen||
+das Ziel|das|目標|目標|goal|die Ziele||
+das Zitat|das|引文|引用|quotation|die Zitate||
+absichtlich|adj|故意的|意図的な|intentional|||
+allgemein|adj|一般的|一般的な|general|||
+auffällig|adj|顯眼的|目立つ|noticeable|||
+aufgeregt|adj|興奮、緊張的|興奮した|excited|||
+ausführlich|adj|詳細的|詳しい|detailed|||
+ausgezeichnet|adj|優秀的|優れた|excellent|||
+bedeutend|adj|重要的|重要な|significant|||
+befriedigend|adj|令人滿意的|満足できる|satisfactory|||
+begeistert|adj|熱衷的|熱中した|enthusiastic|||
+bekannt|adj|知名的|有名な|well-known|||
+beliebt|adj|受歡迎的|人気のある|popular|||
+bemerkenswert|adj|值得注意的|注目すべき|remarkable|||
+beruflich|adj|職業相關的|職業上の|professional|||
+bescheiden|adj|謙虛的|控えめな|modest|||
+besorgt|adj|擔憂的|心配した|worried|||
+beständig|adj|持續穩定的|安定した|constant|||
+bewusst|adj|有意識的|意識的な|conscious|||
+bisherig|adj|迄今的|これまでの|previous|||
+breit|adj|寬廣的|幅広い|broad|||
+deutlich|adj|清楚的|明確な|clear|||
+dringend|adj|緊急的|緊急の|urgent|||
+durchschnittlich|adj|平均的|平均的な|average|||
+effektiv|adj|有效的|効果的な|effective|||
+effizient|adj|有效率的|効率的な|efficient|||
+ehemalig|adj|以前的|以前の|former|||
+ehrgeizig|adj|有企圖心的|野心的な|ambitious|||
+eindeutig|adj|明確無疑的|明白な|unambiguous|||
+einheitlich|adj|統一的|統一された|uniform|||
+einsam|adj|孤獨的|孤独な|lonely|||
+einzigartig|adj|獨特的|独特な|unique|||
+empfindlich|adj|敏感的|敏感な|sensitive|||
+endgültig|adj|最終的|最終的な|final|||
+eng|adj|狹窄、緊密的|狭い、密接な|narrow, close|||
+entscheidend|adj|關鍵的|決定的な|decisive|||
+entspannt|adj|放鬆的|リラックスした|relaxed|||
+erfolgreich|adj|成功的|成功した|successful|||
+ernst|adj|嚴肅的|真剣な|serious|||
+erstaunlich|adj|令人驚訝的|驚くべき|astonishing|||
+fähig|adj|有能力的|有能な|capable|||
+fair|adj|公平的|公平な|fair|||
+fällig|adj|到期的|期限が来た|due|||
+fest|adj|堅固的|固い|firm|||
+flüssig|adj|流暢、液態的|流暢な、液体の|fluent, liquid|||
+friedlich|adj|和平的|平和な|peaceful|||
+fröhlich|adj|快樂的|陽気な|cheerful|||
+gegenseitig|adj|相互的|相互の|mutual|||
+geheim|adj|秘密的|秘密の|secret|||
+gerecht|adj|公正的|公正な|just|||
+gering|adj|少量的|わずかな|slight|||
+geschickt|adj|熟練的|器用な|skillful|||
+gespannt|adj|期待、緊張的|期待した、緊張した|eager, tense|||
+glaubwürdig|adj|可信的|信頼できる|credible|||
+gleichgültig|adj|漠不關心的|無関心な|indifferent|||
+gleichzeitig|adj|同時的|同時の|simultaneous|||
+großzügig|adj|慷慨的|寛大な|generous|||
+gründlich|adj|徹底的|徹底的な|thorough|||
+häufig|adj|頻繁的|頻繁な|frequent|||
+heftig|adj|激烈的|激しい|intense|||
+herzlich|adj|親切熱情的|心のこもった|cordial|||
+hilfreich|adj|有幫助的|役立つ|helpful|||
+innerlich|adj|內心的|内面的な|inner|||
+intensiv|adj|密集、強烈的|集中的な|intensive|||
+jährlich|adj|每年的|毎年の|annual|||
+kompliziert|adj|複雜的|複雑な|complicated|||
+konkret|adj|具體的|具体的な|concrete|||
+kreativ|adj|有創意的|創造的な|creative|||
+kritisch|adj|批判、關鍵的|批判的な|critical|||
+langfristig|adj|長期的|長期的な|long-term|||
+lebendig|adj|生動的|生き生きした|lively|||
+leistungsfähig|adj|效能高的|能力の高い|efficient|||
+locker|adj|放鬆、鬆散的|ゆるい|relaxed, loose|||
+mangelhaft|adj|有缺陷的|不十分な|deficient|||
+maßgeblich|adj|具決定性的|重要な|decisive|||
+merkwürdig|adj|奇怪的|奇妙な|strange|||
+mild|adj|溫和的|穏やかな|mild|||
+misstrauisch|adj|不信任的|疑い深い|distrustful|||
+mutig|adj|勇敢的|勇敢な|brave|||
+nachhaltig|adj|永續的|持続可能な|sustainable|||
+nachlässig|adj|疏忽的|不注意な|careless|||
+neutral|adj|中立的|中立的な|neutral|||
+nützlich|adj|有用的|役立つ|useful|||
+oberflächlich|adj|表面的|表面的な|superficial|||
+offenbar|adj|明顯的|明らかな|apparent|||
+ordentlich|adj|整齊的|きちんとした|tidy|||
+persönlich|adj|個人的|個人的な|personal|||
+plötzlich|adj|突然的|突然の|sudden|||
+praktisch|adj|實用的|実用的な|practical|||
+realistisch|adj|現實的|現実的な|realistic|||
+regelmäßig|adj|規律的|規則的な|regular|||
+relevant|adj|相關的|関連する|relevant|||
+rücksichtsvoll|adj|體貼的|思いやりのある|considerate|||
+sachlich|adj|客觀的|客観的な|objective|||
+schädlich|adj|有害的|有害な|harmful|||
+schuldig|adj|有罪的|有罪の|guilty|||
+selbstverständlich|adj|理所當然的|当然の|self-evident|||
+seltsam|adj|奇怪的|奇妙な|odd|||
+sinnvoll|adj|有意義的|意味のある|meaningful|||
+sorgfältig|adj|仔細的|注意深い|careful|||
+sparsam|adj|節省的|倹約的な|thrifty|||
+ständig|adj|持續的|絶え間ない|constant|||
+stolz|adj|自豪的|誇りに思う|proud|||
+teilweise|adj|部分的|部分的な|partial|||
+typisch|adj|典型的|典型的な|typical|||
+umfangreich|adj|廣泛的|広範な|extensive|||
+unbedingt|adj|絕對必要的|絶対的な|unconditional|||
+unfair|adj|不公平的|不公平な|unfair|||
+ungewöhnlich|adj|不尋常的|珍しい|unusual|||
+ungeduldig|adj|不耐煩的|せっかちな|impatient|||
+unklar|adj|不清楚的|不明確な|unclear|||
+unzufrieden|adj|不滿意的|不満な|dissatisfied|||
+vergeblich|adj|徒勞的|無駄な|vain|||
+vernünftig|adj|合理的|理性的な|reasonable|||
+vorsichtig|adj|謹慎的|慎重な|careful|||
+vorübergehend|adj|暫時的|一時的な|temporary|||
+wertvoll|adj|有價值的|価値のある|valuable|||
+widersprüchlich|adj|矛盾的|矛盾した|contradictory|||
+wirksam|adj|有效的|有効な|effective|||
+wirtschaftlich|adj|經濟的|経済的な|economic|||
+zahlreich|adj|眾多的|多数の|numerous|||
+zeitgemäß|adj|符合時代的|時代に合った|contemporary|||
+zufällig|adj|偶然的|偶然の|accidental|||
+zweifelhaft|adj|可疑的|疑わしい|doubtful|||
+abnehmen|v|減少、減重|減る、痩せる|decrease, lose weight|nimmt ab, nahm ab, hat abgenommen||
+anerkennen|v|認可|認める|recognize|erkennt an, erkannte an, hat anerkannt||
+anfordern|v|要求提供|要求する|request|fordert an, forderte an, hat angefordert||
+angeben|v|指出、填寫|記載する|specify|gibt an, gab an, hat angegeben||
+angehen|v|涉及|関係する|concern|geht an, ging an, ist angegangen||
+anschaffen|v|購置|購入する|acquire|schafft an, schaffte an, hat angeschafft||
+ansehen|v|觀看|見る|look at|sieht an, sah an, hat angesehen||
+anwenden|v|應用|適用する|apply|wendet an, wandte an, hat angewandt||
+aufheben|v|撿起、取消|拾う、取り消す|pick up, abolish|hebt auf, hob auf, hat aufgehoben||
+aufweisen|v|具有、呈現|示す|exhibit|weist auf, wies auf, hat aufgewiesen||
+ausdrücken|v|表達|表現する|express|drückt aus, drückte aus, hat ausgedrückt||
+ausführen|v|執行|実行する|carry out|führt aus, führte aus, hat ausgeführt||
+ausgehen|v|外出、假定|外出する、前提とする|go out, assume|geht aus, ging aus, ist ausgegangen||
+ausgleichen|v|平衡、補償|埋め合わせる|balance, compensate|gleicht aus, glich aus, hat ausgeglichen||
+auslösen|v|引發|引き起こす|trigger|löst aus, löste aus, hat ausgelöst||
+ausschließen|v|排除|排除する|exclude|schließt aus, schloss aus, hat ausgeschlossen||
+auswerten|v|評估分析|分析する|evaluate|wertet aus, wertete aus, hat ausgewertet||
+beantworten|v|回答|回答する|answer|beantwortet, beantwortete, hat beantwortet||
+bearbeiten|v|處理、編輯|処理する、編集する|process, edit|bearbeitet, bearbeitete, hat bearbeitet||
+bedauern|v|遺憾|残念に思う|regret|bedauert, bedauerte, hat bedauert||
+bedeuten|v|意味著|意味する|mean|bedeutet, bedeutete, hat bedeutet||
+bedrohen|v|威脅|脅かす|threaten|bedroht, bedrohte, hat bedroht||
+beenden|v|結束|終える|end|beendet, beendete, hat beendet||
+begleiten|v|陪伴|同行する|accompany|begleitet, begleitete, hat begleitet||
+behalten|v|保留|保持する|keep|behält, behielt, hat behalten||
+beheben|v|排除問題|解消する|resolve|behebt, behob, hat behoben||
+bekämpfen|v|對抗|対抗する|combat|bekämpft, bekämpfte, hat bekämpft||
+belasten|v|造成負擔|負担をかける|burden|belastet, belastete, hat belastet||
+bemerken|v|察覺|気づく|notice|bemerkt, bemerkte, hat bemerkt||
+benachrichtigen|v|通知|通知する|notify|benachrichtigt, benachrichtigte, hat benachrichtigt||
+beraten|v|提供建議|助言する|advise|berät, beriet, hat beraten||
+berechnen|v|計算|計算する|calculate|berechnet, berechnete, hat berechnet||
+berichten|v|報告|報告する|report|berichtet, berichtete, hat berichtet||
+beschaffen|v|取得|調達する|procure|beschafft, beschaffte, hat beschafft||
+beschränken|v|限制|制限する|restrict|beschränkt, beschränkte, hat beschränkt||
+bestimmen|v|決定|決定する|determine|bestimmt, bestimmte, hat bestimmt||
+betreffen|v|涉及|関係する|concern|betrifft, betraf, hat betroffen||
+betreten|v|進入|立ち入る|enter|betritt, betrat, hat betreten||
+bevorzugen|v|偏好|好む|prefer|bevorzugt, bevorzugte, hat bevorzugt||
+bewahren|v|保存|保つ|preserve|bewahrt, bewahrte, hat bewahrt||
+bewerten|v|評估|評価する|evaluate|bewertet, bewertete, hat bewertet||
+bewirken|v|促成|もたらす|bring about|bewirkt, bewirkte, hat bewirkt||
+bezeichnen|v|稱呼、標示|称する、示す|designate|bezeichnet, bezeichnete, hat bezeichnet||
+darstellen|v|呈現|表現する|represent|stellt dar, stellte dar, hat dargestellt||
+einrichten|v|設置|設置する|set up|richtet ein, richtete ein, hat eingerichtet||
+einstellen|v|聘用、設定|雇う、設定する|hire, adjust|stellt ein, stellte ein, hat eingestellt||
+eintreten|v|進入、發生|入る、起こる|enter, occur|tritt ein, trat ein, ist eingetreten||
+erfahren|v|得知、經歷|知る、経験する|learn, experience|erfährt, erfuhr, hat erfahren||
+erfassen|v|掌握、記錄|把握する、記録する|capture|erfasst, erfasste, hat erfasst||
+erfinden|v|發明|発明する|invent|erfindet, erfand, hat erfunden||
+erfüllen|v|滿足、履行|満たす、果たす|fulfill|erfüllt, erfüllte, hat erfüllt||
+ergänzen|v|補充|補足する|supplement|ergänzt, ergänzte, hat ergänzt||
+erhalten|v|收到、維持|受け取る、維持する|receive, maintain|erhält, erhielt, hat erhalten||
+erhöhen|v|提高|高める|increase|erhöht, erhöhte, hat erhöht||
+erleichtern|v|使容易|容易にする|facilitate|erleichtert, erleichterte, hat erleichtert||
+ersetzen|v|替代|置き換える|replace|ersetzt, ersetzte, hat ersetzt||
+erscheinen|v|出現、出版|現れる、出版される|appear|erscheint, erschien, ist erschienen||
+erweitern|v|擴大|拡大する|expand|erweitert, erweiterte, hat erweitert||
+fortsetzen|v|繼續|続ける|continue|setzt fort, setzte fort, hat fortgesetzt||
+genügen|v|足夠|足りる|suffice|genügt, genügte, hat genügt||
+gestalten|v|設計、塑造|形作る|shape, design|gestaltet, gestaltete, hat gestaltet||
+greifen|v|抓取|つかむ|grasp|greift, griff, hat gegriffen||
+handeln|v|行動、交易|行動する、取引する|act, trade|handelt, handelte, hat gehandelt||
+herstellen|v|製造|製造する|produce|stellt her, stellte her, hat hergestellt||
+hervorheben|v|突出、強調|強調する|highlight|hebt hervor, hob hervor, hat hervorgehoben||
+hindern|v|阻止|妨げる|prevent|hindert, hinderte, hat gehindert||
+hinweisen|v|指出|指摘する|point out|weist hin, wies hin, hat hingewiesen||
+hinterlassen|v|留下|残す|leave behind|hinterlässt, hinterließ, hat hinterlassen||
+kritisieren|v|批評|批判する|criticize|kritisiert, kritisierte, hat kritisiert||
+leisten|v|提供、完成|果たす|perform|leistet, leistete, hat geleistet||
+liefern|v|交付|届ける|deliver|liefert, lieferte, hat geliefert||
+lösen|v|解決|解決する|solve|löst, löste, hat gelöst||
+meiden|v|避開|避ける|avoid|meidet, mied, hat gemieden||
+nutzen|v|利用|利用する|use|nutzt, nutzte, hat genutzt||
+prüfen|v|檢查|検査する|check|prüft, prüfte, hat geprüft||
+reagieren|v|反應|反応する|react|reagiert, reagierte, hat reagiert||
+reduzieren|v|減少|減らす|reduce|reduziert, reduzierte, hat reduziert||
+regeln|v|規範、處理|規定する、処理する|regulate|regelt, regelte, hat geregelt||
+schätzen|v|估計、珍視|見積もる、評価する|estimate, appreciate|schätzt, schätzte, hat geschätzt||
+schildern|v|敘述|描写する|describe|schildert, schilderte, hat geschildert||
+schützen|v|保護|守る|protect|schützt, schützte, hat geschützt||
+senken|v|降低|下げる|lower|senkt, senkte, hat gesenkt||
+steigern|v|提升|高める|increase|steigert, steigerte, hat gesteigert||
+stören|v|打擾|邪魔する|disturb|stört, störte, hat gestört||
+streben|v|追求|目指す|strive|strebt, strebte, hat gestrebt||
+umsetzen|v|實施|実行する|implement|setzt um, setzte um, hat umgesetzt||
+unterbrechen|v|中斷|中断する|interrupt|unterbricht, unterbrach, hat unterbrochen||
+unterlassen|v|不做、避免|控える|refrain from|unterlässt, unterließ, hat unterlassen||
+unternehmen|v|從事|行う|undertake|unternimmt, unternahm, hat unternommen||
+unterscheiden|v|區分|区別する|distinguish|unterscheidet, unterschied, hat unterschieden||
+untersuchen|v|調查|調査する|investigate|untersucht, untersuchte, hat untersucht||
+veranlassen|v|促使|促す|prompt|veranlasst, veranlasste, hat veranlasst||
+verbergen|v|隱藏|隠す|hide|verbirgt, verbarg, hat verborgen||
+verbieten|v|禁止|禁止する|forbid|verbietet, verbot, hat verboten||
+verbinden|v|連接|つなぐ|connect|verbindet, verband, hat verbunden||
+verbrauchen|v|消耗|消費する|consume|verbraucht, verbrauchte, hat verbraucht||
+verbreiten|v|傳播|広める|spread|verbreitet, verbreitete, hat verbreitet||
+verdienen|v|賺取、值得|稼ぐ、値する|earn, deserve|verdient, verdiente, hat verdient||
+verfolgen|v|追蹤|追跡する|pursue|verfolgt, verfolgte, hat verfolgt||
+verhindern|v|防止|防ぐ|prevent|verhindert, verhinderte, hat verhindert||
+verlassen|v|離開|離れる|leave|verlässt, verließ, hat verlassen||
+verleihen|v|借出、授予|貸す、授与する|lend, award|verleiht, verlieh, hat verliehen||
+vermuten|v|推測|推測する|assume|vermutet, vermutete, hat vermutet||
+verringern|v|減少|減らす|reduce|verringert, verringerte, hat verringert||
+versichern|v|保證、投保|保証する、保険をかける|assure, insure|versichert, versicherte, hat versichert||
+versorgen|v|供應、照顧|供給する、世話する|supply, care for|versorgt, versorgte, hat versorgt||
+versprechen|v|承諾|約束する|promise|verspricht, versprach, hat versprochen||
+verstärken|v|加強|強化する|strengthen|verstärkt, verstärkte, hat verstärkt||
+vertreten|v|代表|代表する|represent|vertritt, vertrat, hat vertreten||
+verwalten|v|管理|管理する|administer|verwaltet, verwaltete, hat verwaltet||
+verweigern|v|拒絕|拒む|refuse|verweigert, verweigerte, hat verweigert||
+vorlegen|v|提交|提出する|submit|legt vor, legte vor, hat vorgelegt||
+vorschlagen|v|建議|提案する|suggest|schlägt vor, schlug vor, hat vorgeschlagen||
+wahrnehmen|v|感知、履行|知覚する、果たす|perceive|nimmt wahr, nahm wahr, hat wahrgenommen||
+warnen|v|警告|警告する|warn|warnt, warnte, hat gewarnt||
+wechseln|v|更換|交換する|change|wechselt, wechselte, hat gewechselt||
+widersprechen|v|反駁|反論する|contradict|widerspricht, widersprach, hat widersprochen||
+wiederholen|v|重複|繰り返す|repeat|wiederholt, wiederholte, hat wiederholt||
+wirken|v|起作用|作用する|have an effect|wirkt, wirkte, hat gewirkt||
+zunehmen|v|增加|増える|increase|nimmt zu, nahm zu, hat zugenommen||
+zurechtkommen|v|應付|うまくやる|cope|kommt zurecht, kam zurecht, ist zurechtgekommen||
+zusammenfassen|v|總結|要約する|summarize|fasst zusammen, fasste zusammen, hat zusammengefasst||
+zustimmen|v|同意|同意する|agree|stimmt zu, stimmte zu, hat zugestimmt||
+das Französisch|das|法語|フランス語|French|無複數||
+der Mann|der|男人、丈夫|男性、夫|man, husband|Männer||
+das Volk|das|人民、民族|国民、民族|people, nation|Völker||
+der Fürst|der|君主、親王|君主、侯爵|prince|Fürsten||
+der Prinz|der|王子|王子|prince|Prinzen||
+der Krieg|der|戰爭|戦争|war|Kriege||
+der Tag|der|日子、白天|日、昼|day|Tage||
+die Weile|die|一會兒|しばらく|while|通常無複數||
+das Ganze|das||全豹|whole, entirety|||
+der Filz|der|旃、氈、毛氈、油毛氈|芋蔓式|felt, tangle||||auto
+das Nichts|das|虛無|無|nothingness|無複數||
+der Don|der||ドン|Don|||
+das Gewebe|das|組織、織物|組織、織物|tissue, fabric|Gewebe||
+die Prinzessin|die|公主|王女|princess|Prinzessinnen||
+die Macht|die|權力、力量|権力、力|power|Mächte||
+der Pater|der|神父|神父|priest|Patres||
+die Elastizität|die|彈性|弾力性|elasticity|通常無複數||
+der Netzball|der||ネットボール|let, net|||
+die Gräfin|die|伯爵夫人、女伯爵|伯爵夫人、女伯爵|countess|Gräfinnen||
+der Amerikaner|der|美國男性|アメリカ人男性|American man|Amerikaner||
+die Amerikanerin|die|美國女性|アメリカ人女性|American woman|Amerikanerinnen||
+die Schlacht|die|戰役|戦闘|battle|Schlachten||
+die Regierung|die|政府|政府|government|Regierungen||
+die Verknüpfung|die|連結、結合|結合、関連付け|connection|Verknüpfungen||
+das Lächeln|das|微笑|微笑み|smile|通常無複數||
+das Geschöpf|das|生物、造物|生き物|creature|Geschöpfe||
+das Wesen|das|本質、生物|本質、生き物|nature, being|Wesen||
+das Sein|das|存在|存在|existence|無複數||
+der Staatsanwalt|der|檢察官|検察官|public prosecutor|Staatsanwälte||
+der Kaiser|der|皇帝|皇帝|emperor|Kaiser||
+das Junges|das||雛鳥|young|||
+das Bein|das|骹|利き足、右足|bone, leg||||auto
+der Knochen|der|骨頭|骨|bone|Knochen||
+das Leiden|das|活罪、苦處、苦難、萊頓|人間苦、七難八苦|disease, suffering||||auto
+die Erkrankung|die|疾、害病|基礎疾患、脳血管疾患|disease, affection||||auto
+der Gott|der|神|神|god|Götter||
+die Welt|die|世俗、世塵、世界、世間|今世界、俗世界|world||||auto
+die Armee|die|兵團、陸戰隊、集團軍|共産軍、日本軍|army||||auto
+das Heer|das|軍旅、陸軍|常備軍、敵軍|army, host||||auto
+der Look|der||ニュールック、アーミールック|look|||
+der Schuhleisten|der||靴型|last|||
+der Sohn|der|兒|次男坊、令息|son||||auto
+der Schweiß|der|汗、津、汗水、汗液|垢膩、スウェット|blood, sweat||||auto
+das Blut|das|血、衁、血液、血統|血液中、静脈血|blood||||auto
+der Vater|der|嫜、父、爸、天父|アボジ、お父さま|father, sire||||auto
+das Geld|das|款、蚨、貨、鈔|上納金、保管金|money||||auto
+die Feige|die|無花果|無花果|fig||||auto
+die Truppe|die||遊撃隊、原隊|troops, forces|||
+der Süden|der||最南|south|||
+die Hälfte|die|一半、半个、半拉|約半分、上半|half||||auto
+das England|das|英倫、英國、大英国、英格蘭|英蘭、エゲレス|England||||auto
+der Schimmel|der|驃、白馬|青カビ、青馬|must, blight||||auto
+das Amerika|das|美洲|米州、亜|America||||auto
+die Stille|die||幽寂味、幽寂|still, silence|||
+der Destillierapparat|der||蒸留器|still|||
+die Minne|die||ミンネ|love|||
+die Liebe|die|情意、情愛、愛心|両思い、大恋愛|love||||auto
+der Tafelberg|der|崮|テーブルさん座|Table||||auto
+die Ballade|die|民謠、敘事曲|譚詩曲、バラッド|lay, ballad||||auto
+der Westen|der|西方、西面|中西部、洋|west, occident||||auto
+der Russe|der|俄國人、俄羅斯人|ロシア人、露助|Russian||||auto
+die Russin|die|俄羅斯人|ロシア人|Russian||||auto
+das Wohlergehen|das|愃、禔|清栄、安危|good, welfare||||auto
+das Gute|das||万福、真善美|good|||
+das Gut|das||上級財、公共財|good, estate|||
+das Sprichwort|das|諺、俗話、古話、老話|古言、諺語|saw, saying||||auto
+die Säge|die|鋸、鋸子|大鋸|saw||||auto
+der Spruch|der|諺語|俗諺、箴言|saw, saying||||auto
+die Tagung|die||コンファレンス|congress, conference|||
+der Kongress|der|國會|五輪会議、コングレス|congress, convention||||auto
+der Raum|der|堂、廎、間、拉削|無響室、貸し席|room, space||||auto
+der Platz|der|所、處、場所、座椅|予約席、招待席|room, place||||auto
+die Stube|die|小室|汚部屋、表座敷|room||||auto
+das Nachdenken|das||三思、千慮|thought, thinking|||
+das Überlegen|das||再思、長考|thought, consideration|||
+der Gedanke|der|念、萌生|存念、憶念|thought, idea||||auto
+der Einfall|der|入侵|入射、偶感|thought, idea||||auto
+das Denken|das|惟|パンセ、垂直思考|thought, thinking||||auto
+die Bewaffnung|die|軍火|武装具、備砲|arms||||auto
+die Hand|die|手|お手手、この手|hand||||auto
+der Zeiger|der||ポインタ、短針|hand, needle|||
+das Blatt|das|篇、葉、葉子|半官報、四つ葉|hand, paper||||auto
+die Nacht|die|夜、宵、宿、夜晚|一昨夜、一昨晩|night||||auto
+der Abend|der|夕、暮、日晚、末期|宵の口、旦暮|night, evening||||auto
+die Zeit|die|候、玆、光陰、早晚|その後、疾っく|times, hours||||auto
+der Patient|der||収容患者、入院患者|patient|||
+der Norden|der|朔、北部、諾爾登|真北、子|north||||auto
+das Jenseits|das|九泉之下、死後的世界|根の国、異世界|beyond, hereafter||||auto
+die Vergangenheit|die|往事、往昔、往時|今古、完了時制|past, history||||auto
+die Aufbereitung|die|再生、預修、預備、預習時間|選鉱|treatment, dressing||||auto
+das Stück|das|一件、一團、一幅、一把|切狂言、残片|chapter, example||||auto
+das Kapitel|das|章節|最終章、第一章|chapter||||auto
+der Offizier|der|尉、軍官、軍長|先任将校、オフィサー|officer, mate||||auto
+der Angestellter|der|僱員|付き馬、付け馬|officer, employee||||auto
+das Haus|das|屋、庭、舍、住宅|カーサ、売り家|house, home||||auto
+das Geschlecht|das|性別|同属、一統|house, gender||||auto
+die Familie|die|庭、戶、家子、家室|多産系、天皇家|family, house||||auto
+die Sprache|die|舌、話、語、吐字|古代語、孤立語|voice, language||||auto
+die Stimmlage|die||上調子、声域|voice|||
+die Stimme|die|喊聲、嗓門、嗓音|きゃっ、だみ声|voice, part||||auto
+der Text|der||翻訳文、戯文|words, text|||
+das Stellenangebot|das|招工、招聘、職位空缺|求人広告|wanted||||auto
+das Englisch|das|英文、英語理解系統|口語英語、現代英語|English||||auto
+der Morgen|der|昕、晨、甲、早晨|今朝方、昨朝|morning, morgen||||auto
+der Vormittag|der|午前、上半晌|午前中、朝間|morning, forenoon||||auto
+das Geschehen|das||発出、継起|events|||
+das Deutsch|das||ドイツ語、ジャーマン|German|||
+die Lymphe|die|淋巴、痘漿|リンパ液|lymph||||auto
+die Seite|die|側、旁、版、葉|反対側、我が方|side, party||||auto
+die Flanke|die|翼|横っ腹、横腹|side, flank||||auto
+der Rand|der|湄|下端、左端|side, lip||||auto
+die Mitte|die|中點|中道派、黄金率|middle, midway||||auto
+der Jahrgang|der||学年度、ヴィンテージ|year, volume|||
+das Jahr|das|玆、年頭|なり年、一年毎|year||||auto
+die Laufzeit|die|法律時效、行駛時間、運行時間|実行時、上映時間|life, term||||auto
+das Leben|das|性命、生命|仮の命、全生涯|life, living||||auto
+die Nutzungsdauer|die||使用率|life|||
+die Gültigkeit|die|效力|全称、特称|life, force||||auto
+die Lebensdauer|die|人命、一生中、使用期、生存期|平均寿命、耐用年数|life, lifetime||||auto
+die Betriebsdauer|die||耐用年数|life|||
+die Gültigkeitsdauer|die||有効期間、通用期間|life, duration|||
+der Lebensweg|der||人生航路、人生行路|life|||
+die Gangway|die|登機臺|昇降口、タラップ|steps, gangway||||auto
+die Kränkung|die|冒犯、凌辱|罵倒、悔しさ|wound, offending||||auto
+die Wunde|die|痍、瘡、瘩、創傷|傷咎め、開放創|wound, sore||||auto
+der Moment|der|矩、時刻、時機|崖っ縁、出端|moment, instant||||auto
+der Zeitpunkt|der|時刻、時機、時間點|往生際、戦機|moment, stage||||auto
+der Augenblick|der|刻、瞬間、眨眼工夫|今が今、ここ一番|moment, instant||||auto
+die Tochter|die|女兒、子核、閨女、女孩兒|総領娘、こいさん|daughter||||auto
+das Fundstück|das||拾得物|find, finding|||
+der Fund|der|拾到、拾物、出土物|拾得物、上場投資信託|find, finding||||auto
+der Gegner|der|魔鬼、反對者、對抗者|勁敵、対敵|enemy, anti||||auto
+der Feind|der|仇、敵、敵手、敵方|エネミー、敵味方|enemy, adversary||||auto
+das Tun|das|吞|やりたい放題、知行|doing, action||||auto
+der Herr|der|氏、男式眼鏡|老紳士、若旦那|sir, Lord||||auto
+die Dame|die|貴夫人、貴婦人、西洋跳棋|貴女、トップレディー|lady, king||||auto
+das Kind|das|囝、孥、孩、孺|いい子、お子様|child, infant||||auto
+der Staatsbürger|der|國民|シビリアン、米国民|national, citizen||||auto
+die Freundin|die|女友、女朋友|今カノ、女友達|friend||||auto
+der Freund|der|友、朋、友人、朋友|ホモ達、男友達|friend||||auto
+die Stadt|die|埠、市、鎭、城市|寺内町、片側町|town, city||||auto
+das Land|das|鄕|乾燥地、参加国|Land, country||||auto
+das Krankheitsbild|das||病症|symptoms|||
+das Knie|das|膝、膝蓋、膝頭|小膝、片膝|knee, elbow||||auto
+die Verfassung|die|憲法、狀態|国憲法、不文憲法|state, constitution||||auto
+der Status|der|身分、重要身分|分限|state, status||||auto
+der Rang|der|排名、身分、階層、評價分類|横列、職位|state, place||||auto
+die Beschaffenheit|die|質感、質素|乾性、性|state, condition||||auto
+der Staat|der|社稷、邦國、州檢察官|主権国家、共産国家|country, state||||auto
+der Mensch|der|人士、無關緊要的人|一徹者、倹約家|human, person||||auto
+die Syphilis|die|梅毒|瘡毒、胎毒|syphilis||||auto
+das Frankreich|das|法國、法蘭西|フラ、日仏|France||||auto
+die Seele|die|魂、精魂、靈魂、魂兒|全霊、心の琴線|soul, bore||||auto
+die Frage|die|問訊、疑問|修辞疑問、国際問題|question, issue||||auto
+die Art|die|方式、行為|何くれ、同種類|kind, way||||auto
+die Möglichkeit|die|可能性、不測的事、可能發生的事|飯の種、確からしさ|way, possibility||||auto
+der Weg|der|阡、路肩|三叉路、上り道|way, path||||auto
+die Manie|die|狂、狂熱|躁病、病癖|way, manner||||auto
+die Wegstrecke|die||ハーフウェー、半途|way, distance|||
+die Bahn|die||最終電車、悪道|way, Railways|||
+die Weise|die|智者、維澤、賢人|申しよう、魚影|way, air||||auto
+die Strecke|die|途、線段、線路、遠近|一走り、廃線|way, course||||auto
+das Dorf|das|墟、莊、鄕、村子|隠れ里、他村|village||||auto
+die Stunde|die|鐘點|一時間、半時間|hour, period||||auto
+der Ort|der|處|候補地、冷暗所|place, locality||||auto
+das Pflaster|das|貼膏、邦迪、人行道、創可貼|石敷、硬膏|place, patch||||auto
+die Platzierung|die||私募、ランクイン|place, placing|||
+die Stätte|die||事迹、旧址|place, ground|||
+die Stelle|die|點點|下級職、封じ目|place, position||||auto
+das Europa|das|歐洲|欧羅巴、全欧|Europe||||auto
+der Muskel|der||随意筋、不随意筋|muscle, myo|||
+die Rolle|die|角色、捲筒|役割、巻き|role, roll|Rollen||
+der Ausschnitt|der|頸、剪報、細部、縮影阿|ネックライン、カット|part, neck||||auto
+das Bauelement|das||積分器、表面実装部品|part, member|||
+der Teil|der|夥伴、片段、零件、合夥人|下線部、地の文|part, portion||||auto
+das Bauteil|das|機件|論理素子、電子素子|part, member||||auto
+der Syphilitiker|der||瘡掻き|syphilitic|||
+das Weib|das||バカ女、毒婦|woman, wife|||
+die Frau|die|氏、女性|下種女、不美人|woman, wife||||auto
+der Punkt|der|端、點、句號、字號|一致点、改良点|count, point||||auto
+die Fläche|die|曲面、開闊空間|中立面、傾斜面|face, surface||||auto
+der Anschein|der|容貌、彷彿、模樣、顯得|仮象、見てくれ|face, appearance||||auto
+die Stirnseite|die|端側|真っ正面|face, front||||auto
+der Gesichtsausdruck|der|神、神色、顏色|キメ顔、声色|face, expression||||auto
+die Miene|die|面色|令色、得意満面|face, expression||||auto
+die Fazies|die||層相|face, surface|||
+das Gesicht|das|臉、面、容貌、臉孔|半べそ、吠え面|face, facies||||auto
+die Oberfläche|die|面、浮面、表面|焦げ目、坑外|face, surface||||auto
+die Vorderseite|die|最前部、前端處理器|表側、表方|face, front||||auto
+der Stoß|der|擠、打水、輕推、往前擠|非弾性衝突、一突き|face, blow||||auto
+der Sinn|der|癇、蠱、意願、瘋狂的想法|奥旨、平衡感覚|terms, wishes||||auto
+die Zeichnung|die|圖|デシネ、用器画|drawn, drawing||||auto
+der König|der|辟、國王、帥統士|先王、玉将|king||||auto
+das Resultat|das||出来すぎ、でき次第|result, conclusion|||
+das Untersuchungsergebnis|das||調査結果|results, result|||
+der Kurzschluss|der|短路|ショートサーキット、漏電|short||||auto
+der Spieß|der|扦|焼き串|black, pike||||auto
+die Mutter|die|毑、娘親、老媽、螺帽|お母様、亡き母|mother, nut||||auto
+die Herstellung|die||搗き立て、私製|make, making|||
+die Bauart|die|結構型式|作り方、構え|make, design||||auto
+die Machart|die|衣服電影等的做法|拵え|make, style||||auto
+die Ausführung|die|履行、結構圖、技術要求、規格品種|即行、熟慮断行|make, type||||auto
+die Marke|die|名牌、烙印、牌兒、牌號|特定銘柄、有名ブランド|make, trademark||||auto
+das Fabrikat|das|造成、養成|工作物|make, manufacture||||auto
+die Aufnahme|die|攝像|テイク、コマ撮り|taking, take||||auto
+die Ansicht|die||一見識、無常感|take, opinion|||
+der Fang|der|房|漁獲物、釣果|take, catch||||auto
+die Anschauung|die|直觀|卓説、了見|take, idea||||auto
+die Beute|die|木桶、獵物、餌食、捕獲物|いい鴨、略奪品|take, prey||||auto
+die Szene|die|圖景|一場面、名場面|take, crowd||||auto
+das Blau|das|布勞河|ブリュー、淡青色|blue||||auto
+das Fräulein|das|少女、閨女、未結婚的少女、單身女人的稱謂|フロイライン、マドモアゼル|mademoiselle, Miss||||auto
+der Bergfried|der||天守|keep|||
+die Einnahme|die|吞服、收入、進賬|内服|taking, use||||auto
+das Einnehmen|das||取り|taking, use|||
+der Präsident|der|總統、主席|大統領、会長|president|Präsidenten||
+die Zahl|die|個數、清償、為數、號數|半整数、完全数|number, figure||||auto
+die Nummer|die|數|月遅れ、欠番|number, act||||auto
+das Sarkom|das||肉腫|sarcoma|||
+die Ansteckung|die|侵染、蔓延|直接伝染、経口感染|infection||||auto
+die Infektion|die|發炎|二次感染、経皮感染|infection||||auto
+die Infektionskrankheit|die||届け出伝染病|infection|||
+das Kleid|das|袍子|ローブデコルテ、粗服|dress, gown||||auto
+die Tafel|die|牌、木板、優質水果、整頁插圖|ホワイトボード、白板|table, platform||||auto
+die Tabelle|die|表格、對照表|付表、早見表|table, index||||auto
+das Fühlen|das||懐抱|feeling|||
+die Empfindung|die||光覚、性感|feeling, sensation|||
+der März|der|3月、三月、三月份|花見月|March||||auto
+die Stellung|die|姿態、炮位、狀況、體位|正眼、自陣|standing, position||||auto
+die Speiche|die|橈、輻、撓骨、車條|輻、橈骨|spoke, radius||||auto
+das Projekt|das||発起|project, plan|||
+der Soldat|der|兵、卒、戰士、軍人|二等兵、端武者|soldier||||auto
+der Sieg|der|凱旋、勝仗、勝利|丸勝ち、総嘗め|victory, triumph||||auto
+das Gesäß|das|腄、臀部|居敷、臀部|behind, bottom||||auto
+der Hintern|der||半ケツ、美尻|behind, bottom|||
+der Popo|der||臀部、穴|behind, bottom|||
+das Hinterteil|das|後片|お尻|behind, bottom||||auto
+der Drall|der|拈度、膛線、來福線|施条|english, spin||||auto
+der Kanon|der|卡農|正典、輪唱|round, canon||||auto
+der Schuss|der|射、槍聲|直滑降|round, shot||||auto
+die Scheibe|die|圓盤、碟片|円板、薄片|round, sheet||||auto
+der Durchgang|der|輪、通路、通道、過道|導通、通り抜け|round, passage||||auto
+die Ladung|die|儎、裝載物|正電荷、負電荷|round, freight||||auto
+die Runde|die|輪、一圈、回合、圈子|一回戦、最終回|round, company||||auto
+die Phantasie|die|幻、空想|空想力|mind, fancy||||auto
+die Fantasie|die||ファンタジア、空事|mind, fancy|||
+der Verstand|der|理智、知性、聽懂、一般智力|人知、悟性|mind, brain||||auto
+die Bezahlung|die|清算、繳款、薪水|仮渡し、能力給|pay, payment||||auto
+die Wartezeit|die|等候時間|待ち時間、順番待ち|wait||||auto
+der Bock|der|博剋、架臺、臺架|硬骨漢、助兵衛|horse, stand||||auto
+das Pferd|das|傌、騑、馬匹|出走馬、引き馬|horse, knight||||auto
+das Ross|das|駿馬|竜馬、逸物|horse, thoroughbred||||auto
+die Antwort|die|答、回應、回覆、回話|不正解、亀レス|answer, reply||||auto
+die Erwiderung|die||応手、二の句|answer, reply|||
+die Zukunft|die|前程、前途|この先、この後|future||||auto
+die Geschichte|die|乗、乘、史、歷史|三題噺、中世史|history, story||||auto
+das Gold|das|鋆、金子、黃金|金無垢、埋蔵金|gold||||auto
+das Buch|das|卷、書本|エロ本、仮綴本|book||||auto
+die Gattung|die||同属、特種|kind, class|||
+der Finger|der|指、手指、護刃器|一指、五指|finger||||auto
+die Bezeichnung|die|名稱、品名|別号、呼び方|name, appellation||||auto
+der Name|der|名、氏、人名、全名|個人名、借り名|name||||auto
+der Abszess|der|潰瘍、膿瘡、膿腫|膿瘍|abscess||||auto
+die Erkältung|die||悪い風邪、夏風邪|cold, chill|||
+die Kälte|die|寒冷、致冷|余寒、凛烈|cold, coldness||||auto
+die Wahl|die|選舉|秘密選挙、累積投票|election, ballot||||auto
+das Russland|das|俄國、俄羅斯|対露、日露|Russia||||auto
+der Einheimischer|der||本国人、土着民|local, townsman|||
+die Kirche|die|教堂|公教会、正教会|church, Church||||auto
+die Erde|die|土、地、壤、人寰|処女地、天と地|Earth, soil||||auto
+das Glas|das|玻璃、玻璃鏡片|ビードロ、強化ガラス|glass, lens||||auto
+das Wahlrecht|das|參政權、選舉權、選擇的權利|被選挙資格、投票権|suffrage||||auto
+die Sache|die|嘢、玩藝|朝飯前、先入|thing, cause||||auto
+das Ding|das|鼎、玩藝|他物、死物|thing, matter||||auto
+die Herde|die|噳|群がり、一群れ|drove, group||||auto
+die Diagnose|die||早期診断|diagnosis|||
+der Senat|der|上院、上議院、元老院、參議院|元老院、大法廷|senate||||auto
+das Reden|das||御託、立て板に水|speaking|||
+die Person|die||のっぽ、キャラ|person, individual|||
+der Fluss|der||暴れ川、古川|river, outflow|||
+die Großstadt|die||大都市、地方都市|city|||
+das Drittel|das||三分の一、三分の二|third|||
+die Terz|die||短三度、長三度|third, tierce|||
+die Jurisprudenz|die||法解釈学、法理学|law, jurisprudence|||
+das Jus|das||法律学|law, jurisprudence|||
+die Rechtswissenschaft|die|法律科學|比較法学、法理学|law, jurisprudence||||auto
+die Tatsache|die|實際情況|逸史、既成の事実|fact, situation||||auto
+der Buchstabe|der|字母|キリル文字、ギリシャ文字|letter, character||||auto
+das Hochdruckgebiet|das|反氣旋|寒冷高気圧|high||||auto
+das Hoch|das||万歳三唱|high|||
+die Antizyklone|die||寒冷高気圧|high|||
+der Brief|der|信、信件|手紙|letter|Briefe||
+der Main|der|美因河|マイン|Main||||auto
+das Geschrei|das|聒、訬、尖叫、閑話|蛙鳴蝉噪、ぎゃあぎゃあ|shouting, screams||||auto
+die Leitung|die|樞軸、經營方式|公衆回線、共営|main, direction||||auto
+die Normale|die||法線、垂直線|normal, perpendicular|||
+das Winkelmaß|das||曲尺、矩差|Normal, square|||
+die Form|die|制型|小判型、異体字|form, shape||||auto
+die Gestalt|die|制定、刻畫、勢子、模樣|優姿、全形|form, figure||||auto
+die Rede|die|話、演講、致辭|長広舌、律語|talk, conversation||||auto
+das Gerede|das|空話、流言蜚語、背後的閑話|出任せ、漫ろ言|talk, whispering||||auto
+die Unterredung|die||内談、面晤|talk|||
+der Zigarettenstummel|der|煙蒂、煙頭、菸蒂|しけもく、もく|end, butt||||auto
+das Aus|das|停止按鈕|ちょん|end, touch||||auto
+die Kippe|die|殘段、殘牙、殘端、煙頭|蹴上がり、もく|end, butt||||auto
+der Schluss|der|末尾|終極、早呑み込み|end, close||||auto
+das Ende|das|暮、端、終、收場|どん尻、ジエンド|end, close||||auto
+das Haar|das|毛、髪、髮、哈爾|乱れ髪、洗い髪|hair||||auto
+die Ebene|die|坦、平原、平地|論理レベル、トップレベル|plain, flat||||auto
+die Illustration|die|彩圖、插畫、彩圖繪畫|挿図、イラストレーション|illustration||||auto
+die Abbildung|die|成像、插畫|位相写像、写像|illustration, figure||||auto
+das Zeichnen|das||透視画法、描画|illustration, drawing|||
+die Veranschaulichung|die||視覚化、ビジュアリゼーション|illustration|||
+der Tee|der|茗|挽き茶、日本茶|tea||||auto
+die Überraschung|die|驚喜|寝耳に水、驚喜|surprise, astonishment||||auto
+die Gegenwart|die||刻下、現今|present, presence|||
+das Präsent|das||頂戴物|present|||
+das Präsens|das|現在式|現在形、史的現在|present||||auto
+das Geschenk|das|禮品、禮物、推薦書、饋贈品|到来物、贈呈品|present, gift||||auto
+die Hilfeleistung|die|援助、經濟援助|輔翼|help, assistance||||auto
+die Hilfe|die|援手、救助|救急法、人道支援|help, aid||||auto
+die Mithilfe|die|輔助品|幇助|help, aid||||auto
+die Heilung|die|療法|癒し、ヒーリング|healing||||auto
+der Friede|der|衹|和睦、安寧|peace, truce||||auto
+die Ankerkette|die|錨鏈|碇綱|rode||||auto
+die Ruhe|die|安寧、寧謐|しんみり、安寧|peace, silence||||auto
+der Ritt|der|騎術、騎馬|乗り馬、長駆|rode, ride||||auto
+der Frieden|der|寧、和平、安寧、佛利登|和戦、平穏無事|peace, truce||||auto
+der Mut|der|絕望|空元気、付け元気|nerve, courage||||auto
+die Unverschämtheit|die||不道、小癪|nerve, lip|||
+die Unverfrorenheit|die||厚顔、厚顔無恥|nerve, audacity|||
+die Frechheit|die|狂妄、麵包皮|小癪、鉄面皮|nerve, cheek||||auto
+der Nerv|der||求心性神経、遠心性神経|nerve|||
+der Dank|der|謝意、謝禮、謝辭|謝恩、万謝|thank||||auto
+die Ehefrau|die|伉、妃、妻、媳|後添い、横恋慕|wife||||auto
+die Gemahlin|die||令夫人、令室|wife|||
+die Gattin|die|妻、弦、絃、夫人|令閨、内室|wife, spouse||||auto
+der Krebs|der|蟹、巨蟹|進行がん、キャンサー|Cancer, cancer||||auto
+die Äußerung|die||爆弾発言、発語|expression, remark|||
+die Kluft|die|岩縫、深淵、鴻溝|デジタルデバイド、コミュニケーションギャップ|things, joint||||auto
+die Ausdrucksform|die||語呂|expression|||
+das Gewand|das|外袍、袍子|アパレル、肩衣|things, garments||||auto
+der Brand|der|火災、火焰|業火、焼成|gangrene, fire||||auto
+der Akut|der||アクサンテギュ|acute|||
+der Wundbrand|der||壊疽|gangrene|||
+das Feuer|das|火、大火、火災、自動開火|とろ火、送り火|fire, lights||||auto
+das Schießen|das||盲撃ち、依託射撃|fire|||
+der Beschuss|der||集中砲火、直接照準射撃|fire, shelling|||
+die Temperatur|die|溫度|極低温、一定温度|temperature, temperament||||auto
+das Unrecht|das|曲、冤屈、不公正、不正當行為|曲直|wrong||||auto
+die Redensart|die|俗語、口頭語、客套話|慣用語句、成句|saying||||auto
+die Majestät|die|至尊者|皇后陛下、聖上|majesty||||auto
+der Real|der||レアル|real|||
+das Sitzen|das||安座、静座|sitting|||
+die Sitzung|die|自會|協議会、一議|sitting, meeting||||auto
+die Fruchtschale|die||果皮|skin|||
+das Leder|das|鞹、熟皮、皮革|藍革、赤革|skin, leather||||auto
+die Schale|die||殻、シャーレ|skin, test|||
+der Schlauch|der|內胎、軟管、橡皮管、圓筒植物|蛇管|skin, tube||||auto
+der Balg|der||悪ガキ、倅|skin, follicle|||
+die Außenhaut|die|內棺、剝莢、外框、船外殼|外板、外皮|skin, shell||||auto
+die Haut|die|皮、膜、皮膚、肌膚|乾燥肌、敏感肌|skin, hide||||auto
+das Fell|das|毛、毛皮、獸皮、皮毛|乾皮、獣皮|skin, shut||||auto
+die Stellungnahme|die||立言、声明書|opinion, statement|||
+die Messe|die|展區、交易會、展覽會|万灯会、講会|Mass, show||||auto
+der Kommandeur|der|司令、指揮、司令員、指揮官|部隊長、指揮官|commander||||auto
+der Feldherr|der|將、帥、將軍|勇将|commander||||auto
+der Führer|der|領導者、嚮導|指導者、案内人|leader, guide|Führer||
+der Befehlshaber|der|艦長、指揮官|将帥、指揮官|commander||||auto
+der Kommandant|der||軍司令官、将帥|commander|||
+die Reede|die||停泊地、泊地|road, roads|||
+das Leid|das||休戚、苦患|pain, suffering|||
+das Ärgernis|das||ニューサンス|pain, annoyance|||
+die Pein|die||悶え、懊悩|pain, torment|||
+der Stich|der|剚、朿|打突、ステッチ|pain, stab||||auto
+der Eisberg|der|冰山|アイスバーグ|berg||||auto
+die Sklaverei|die|奴隸制、奴隸制度|奴隷制、奴隷制度|slavery||||auto
+das Geschwür|das|瘍、癤、潰瘍、膿瘡|腫れ物、糜爛|ulcer, boil||||auto
+der Urlaub|der|休假旅行|有休、有給休暇|leave, furlough||||auto
+die Beurlaubung|die|事假、告假、請假|賜暇|leave, suspension||||auto
+der Abschied|der|分割、告別|お別れ、惜別|leave, leaving||||auto
+das Herz|das|心、內心、心臟|弥猛心、徒し心|heart, hearts||||auto
+der Mittelpunkt|der|樞、中點|中心地、中点|heart, centre||||auto
+der Kern|der|仁、核子、核心、石頭|推進母体、ハードコア|heart, essence||||auto
+die Demokratie|die|民主、民主主義、民主政治|民本主義、直接民主制|democracy||||auto
+der Sake|der|清酒|合成酒、濁り酒|sake||||auto
+das Wort|das|話、詞語|予約語、付属語|word||||auto
+der Grund|der|底、原因、因由|寸土、心因|cause, reason||||auto
+die Veranlassung|die|原因、起因|他動|cause, reason||||auto
+die Zärtlichkeit|die|柔情、溫和、親切、體貼|愛撫、慈しみ|tenderness, fondness||||auto
+das Zuhause|das||スイートホーム、俺んち|home, residence|||
+die Heimat|die|國土|家郷、郷関|home, habitat||||auto
+das Heim|das|家園、居所、故鄉|拙宅|home, residence||||auto
+die Woche|die|周、週、禮拜|先先週、昨週|week||||auto
+die Rückenlehne|die||榻背、背もたれ|back|||
+der Hintergrund|der|底、來頭、本底|氏素性、時代背景|back, ground||||auto
+der Buchrücken|der|書脊|背表紙、タイトバック|back, spine||||auto
+das Heck|das|機艙尾|テイル、尾部|back, stern||||auto
+der Boden|der|土壤、底部|上げ底、二重底|back, sole||||auto
+die Rückseite|die|後方、背部、顛倒、在背上|背側、背部|back, rear||||auto
+der Rücken|der|後背、脊背|二重腰、蝦腰|back, spine||||auto
+der Verteidiger|der|守軍、捍衛、保護者、防守者|庇い手、後衛|back, defender||||auto
+das Rückgrat|das|脊椎|土性骨、骨っ節|back, solid||||auto
+der Abwehrspieler|der|防衛者|ディフェンダー|back, defender||||auto
+die Kanone|die|炮|石火矢、カノン砲|cannon||||auto
+die Garde|die|看守、警衛|近衛師団、紅衛兵|guards||||auto
+die Entzündung|die|炎、引燃、發炎|糜爛|inflammation||||auto
+die Ankathete|die||隣接辺|adjacent|||
+das Exemplar|das||一冊|example, instance|||
+das Rosarot|das||ローズピンク|rose|||
+die Rose|die|玫、玫瑰、薔薇、月季花|野ばら、丹毒|rose||||auto
+die Rosette|die|薔薇結、薔薇花飾、裝飾圓窗|ロゼット、ローゼット|rose||||auto
+die Hauptsache|die|樞、要害|主物、切要|essential, merits||||auto
+der Vorsteher|der|牧師、首長、主監督、憲兵司令|刀禰、主宰者|chief, head||||auto
+der Chef|der|魁、上司、為首、統領|御大、胴元|chief||||auto
+die Spitze|die|鎞、顛、前端、尖峰|先っぽ、最北端|front, head||||auto
+die Front|die|前敵、前線、前部、前額|停滞前線、共同戦線|front||||auto
+das Oberhaupt|das|正統、頭子、首腦|頭分、頭目|chief, head||||auto
+die Schnauze|die||鼻面、口吻|front, lip|||
+der Boss|der|上司、老闆|お山の大将、御大|chief||||auto
+das System|das|係、制、系統、體系|代数系、共学制|system, staff||||auto
+die Methode|die|方式|文章法、メソッド|system, method||||auto
+die Anordnung|die|編序、排列方式、組合排列、連載長篇|順不同、厳達|system, order||||auto
+die Anlage|die|建築、設備、設施|リスク資産、原子力施設|system, conception||||auto
+der Streifblick|der||瞥見|glance|||
+die Sekunde|die|秒、秒鐘|セコンド|second||||auto
+der Sekundant|der||介錯人、セコンド|second|||
+die Niederschrift|die||起稿、書き物|minutes, record|||
+das Protokoll|das|日誌、證書、外交禮儀|プロトコル、外交文書|minutes, protocol||||auto
+das Auflösungszeichen|das|本位號|本位記号|natural||||auto
+das Naturtalent|das||才分|natural|||
+der Stress|der|應激、精神壓力|精神的ストレス|pressure, stress||||auto
+das Drängen|das||促迫、切言|pressure, solicitation|||
+die Narbe|die|疤、痕、傷疤、傷痕|古創、残痕|scar, cicatrix||||auto
+die Lüge|die|詐欺、謊話、謠言、鬼話|嘘の皮、嘘偽り|lie, falsehood||||auto
+das Gesinde|das||僕婢、奴婢|servants|||
+die Unbekannte|die|未詳、新來者、未知元、未知數|元|unknown||||auto
+der Angreifer|der|侵略者、攻擊者、進攻者|アタッカー、寄せ手|forward, aggressor||||auto
+der Stürmer|der||センターフォワード|forward, attacker|||
+das Wasser|das|糖水|とぎ汁、冷や水|water, eau||||auto
+die Welle|die|冠、冠子、大浪、巨浪|弾性波、女波|water, shaft||||auto
+die Herrschaft|die|觚、統治、領地、貴族身份|仁政、御宇|power, reign||||auto
+die Leistung|die|功、績、功率、效能|工率、大手柄|power, showing||||auto
+die Kraft|die|力、強、德、力量|力任せ、精神力|power, effect||||auto
+die Stärke|die|膂|軍事力、フル回転|power, force||||auto
+die Potenz|die|勢力、強權|べき乗、ポテンツ|power||||auto
+der Strom|der|浜、水流|急な流れ、大川|power, current||||auto
+das Vermögen|das|產業|全財産、巨財|power, wealth||||auto
+die Gewalt|die|上級、暴力、樞軸|性暴力、ゲバ|power, force||||auto
+die Befugnis|die|權限|権能|power, authority||||auto
+der Schnee|der|泥濘、玉屑、白雪、融雪|人工雪、粗目雪|snow, cocaine||||auto
+das Material|das|材料、素材|材料、素材|material|Materialien||
+die Materie|die|實質、物質|星間物質、質料|matter||||auto
+der Brillant|der|鑽石|金剛石、ブリリアント|brilliant, diamond||||auto
+das Sterben|das||尊厳死、犬死に|death, dying|||
+das Lebensende|das|終生|終|death||||auto
+der Todesfall|der|死亡、死亡病例、造成死亡的不幸|死亡例|death||||auto
+der Tod|der|穸、死亡、死去|お隠れ、即死亡|death||||auto
+die Dunkelheit|die|塊壘、幽暗、黑暗|夕闇、常闇|dark, darkness||||auto
+die Finsternis|die|昏暗、黑暗|陰陰滅滅、真っ暗闇|dark, darkness||||auto
+die Sonne|die|太陽、日頭|お日様、平均太陽|sun||||auto
+der Gebieter|der|君、君子、疆土、疆域|覇王|lord||||auto
+das Aneurysma|das||動脈瘤|aneurysm|||
+die Bewegungsfreiheit|die||足掻き|movement|||
+der Satz|der|句、句子、樂章、語句|倒置文、右寄せ|movement, set||||auto
+die Bewegung|die|感動|水平動、加速運動|movement, moving||||auto
+das Gewerbe|das|行業、手工業|愛嬌商売、浮き草稼業|business, trade||||auto
+das Geschäft|das|支店、業務、議價、商業活動|優良店、当店|business, trade||||auto
+das Geschäftsgebaren|das||霊感商法|business|||
+der Betrieb|der||単線運転、間引き運転|business, operations|||
+die Sehne|die|弦、筋、腱鞘|筋、腱|tendon, chord||||auto
+die Osteomyelitis|die||骨髄炎|osteomyelitis|||
+die Theorie|die|哲理、學說、理論、經濟理論|地動説、教育論|theory||||auto
+der Pazifik|der|太平洋|北太平洋|Pacific||||auto
+die Gefolgschaft|die|跟班|侍立、同行者|following, followers||||auto
+die Nachfolge|die|接替、跟隨|蹈襲、使徒承伝|following, imitation||||auto
+der Anhang|der|續頁、附載|瘤付き、後付け|following, followers||||auto
+die Anhängerschaft|die|弟子的身份|取り巻き連|following, supporters||||auto
+das Silber|das|銀、銀子|燻し銀、黄白|silver||||auto
+der Bub|der||坊|boy, jack|||
+die Nation|die||全国民、友好国|nation|||
+der Knabe|der|僮、童、尌子、小子|童男、坊|boy||||auto
+der Junge|der|男孩、男童|生息子、モボ|boy||||auto
+die Freiheit|die|自由、遊離、不謹慎、無禮貌|詩的破格、消極的自由|liberty, freedom||||auto
+die Gewerkschaft|die|工會、职業組合、貿易聯盟、軄業組合|黄色組合、トレードユニオン|union||||auto
+die Vereinigung|die|統一、聯盟|マージ、渾然一体|union, join||||auto
+die Union|die||欧州連合、ヨーロッパ連合|union|||
+die Vereinigungsmenge|die|併、統一|和集合、合併集合|union, join||||auto
+der Verein|der|交往、團體、聯合會|営利法人、愛国団体|union, society||||auto
+der Cent|der|仙、歐分|仙|cent||||auto
+die Gerade|die|平直|垂直線、矩|straight, line||||auto
+das Haupt|das|魁|頭株、頭|head, root||||auto
+das Kap|das|岬角、海岬、海角|海角|head, cape||||auto
+das Vorgebirge|das||端山、外山|head, cape|||
+die Ähre|die|穗、穗子|垂り穂、穂状花序|head, ear||||auto
+die Landspitze|die||海角|head, tongue|||
+die Mündung|die|口鼻、嘴臉、槍口、江口|落ち口、砲門|head, mouth||||auto
+der Kopf|der|主任、為首、頭部、腦瓜子|才槌頭、毬栗頭|head, mouth||||auto
+der Fuß|der|腳、足、腳丫子|フート、手脚|foot, head||||auto
+der Gipfel|der|巓、巔、上頭、極致|危峰、峰峰|head, height||||auto
+der Leiter|der|主任、導體、階梯、領導人|伝導体、導電体|head, wire||||auto
+die Höhe|die|高度、高矮|超高層、高高度|highness, head||||auto
+die Uniform|die|制服、軍服|揃い、礼装|uniform||||auto
+der Auftritt|der|腳鐙|初登場、新登場|act, appearance||||auto
+der Aufzug|der|提升机|昇降機|act, parade||||auto
+der Akt|der|幕、戲、行動、行為|アクト、裸体画|act, record||||auto
+die Darbietung|die||殿様芸|act, show|||
+die Tat|die|績、行動、行為、違法的事|仁術、大逆無道|act, deed||||auto
+die Kondition|die|狀、狀況|弱り目、強健|condition||||auto
+die Bedingung|die||十分条件、必要十分条件|condition, requirement|||
+die Vorgabe|die||頬被り、偽悪|condition, aim|||
+die Auflage|die|槧、版、球檯、翻板|増訂版、限定版|condition, rest||||auto
+das Spanien|das|日国、西班牙、日斯巴尼亞|イスパニア|Spain||||auto
+das Genie|das|奇才|ジーニアス、麒麟児|genius, wizard||||auto
+die Konstante|die|一貫、不變、常數、絕對項|恒数、常数|constant||||auto
+das Einlochen|das||チップイン、ホールアウト|putting|||
+das Schiff|das|舶、艦船、船舶用|入り船、内航船|ship, vessel||||auto
+die Bahnlinie|die||既設線、複複線|railway, line|||
+die Beachtung|die|湮沒、禮儀、遵守、遺忘|遵奉、嘱目|attention, heed||||auto
+das Augenmerk|das||着眼、付け所|attention|||
+die Aufmerksamkeit|die|警覺、注意力|気は心、注意力|attention, interest||||auto
+die Berücksichtigung|die||参酌、振り合い|attention, consideration|||
+der Freundeskreis|der||内面|friends, set|||
+der Arbeitnehmer|der|僱員、勞動者、工薪階層|被傭者、労務者|employed, worker||||auto
+die Clique|die|閥、宗派、幫派、私黨|朋党、私党|friends, set||||auto
+die Bosheit|die|惡德、幸災樂禍|魔性、悪行|spite, malice||||auto
+die Masse|die|質量|臨界量、群盲|earth, mass||||auto
+der Bau|der|修建、建築、建造、新建筑|仮普請、工事中|earth, building||||auto
+die Boshaftigkeit|die|狠毒、黑心|面当て、悪辣|spite, malignancy||||auto
+die Wichtigkeit|die|涉、眷、關照、重要性|最重要、重要性|importance, significance||||auto
+das Extrem|das|極致|極|extreme||||auto
+die Unschuld|die|無害、無瑕|娘心、お惚け|innocent, innocence||||auto
+der Teufel|der|獝、魔、凶神、怪物|デビル、小鬼|devil, dickens||||auto
+die Aktion|die||振り逃げ、単独行動|campaign, action|||
+die Kampagne|die|征戰、戰役、競選活動、政治宣傳活動|撲滅運動|campaign, drive||||auto
+der Feldzug|der|征戰|征戦、戦役|campaign||||auto
+die Wasseroberfläche|die|水面|水の面、水鏡|surface||||auto
+die Unterlage|die||箸置き、箸枕|surface, rest|||
+die Membran|die|膈、膜、紙盆、膜片|半透膜、振動板|membrane, diaphragm||||auto
+das Häutchen|das||皮膜|membrane|||
+die Grenze|die|堮、畛、疆、疆界|幽邃境、南限|frontier, bound||||auto
+die Schuld|die|罪疚、罪責、虧空、責任|累積債務、無利息債務|blame, debt||||auto
+der Kompromiss|der|妥協、妥協性的協議|折衷案、互譲|compromise||||auto
+das Reiten|das||騎行、馬乗り|riding|||
+das Braun|das|勃勞恩|小豆色、黄褐色|brown||||auto
+die Wahrheit|die|實話、真理、真話、真實性|俗諦、真箇|truth||||auto
+die Erteilung|die||賦与|giving, issuing|||
+die Gewährung|die||下付|giving, grant|||
+die Bewilligung|die|實行|下付|giving, grant||||auto
+die Kasse|die|收款機、收款檯、收銀檯、訂票處|切符売り場、金銭登録機|till, cash||||auto
+der Geldkasten|der||千両箱、金箱|till|||
+der Himmel|der|天空、天堂|空、天国|sky, heaven|Himmel||
+der August|der|8月、八月、八月份、奧古斯塔|二八、笑い草|August||||auto
+der Schlaf|der|睡、覺、睡眠|嘘寝、楽寝|sleep||||auto
+die Nervosität|die||緊張感、癇|nerves, tension|||
+die Bangigkeit|die||恟恟、胸騒ぎ|nerves, nervousness|||
+das Mexiko|das|墨|墨|Mexico||||auto
+das Verlagsrecht|das||出版権|copyright|||
+das Deutschland|das|德國、德意志|日独、独国|Germany||||auto
+der Fehlschuss|der|失火、遺漏、打扁了|打ち損ない、空発|miss||||auto
+die Vereiterung|die||化膿|suppuration|||
+die Konversation|die|交談、會話|カンバセーション|conversation||||auto
+die Unterhaltung|die|嬉、消閑、遊藝、閑聊|大衆娯楽、内緒話|conversation, amusement||||auto
+die Gründung|die|基、柢|開基、開闢|constitution, foundation||||auto
+die Bildung|die|素養|公教育、和魂漢才|constitution, formation||||auto
+die Satzung|die||仮定款、規則書|constitution, ordinance|||
+die Konstitution|die|體質|虚弱体質、多病|constitution||||auto
+der Bazillus|der||バチルス、桿菌|bacillus|||
+die Rückkehr|die|歸來|帰参、帰社|returning, return||||auto
+die Außenseite|die|外邊|局外、外辺|outside, periphery||||auto
+die Parade|die|閱兵式、列隊行進|分列式、分列行進|save, parade||||auto
+die Beschwerlichkeit|die||億劫、険難|difficulty|||
+der Arm|der|手臂、胳膊|太い腕、利き手|arm, limb||||auto
+die Armlehne|die||肘掛け、アームレスト|arm|||
+die Abzweigung|die|岔路口、交叉路口|二道、枝道|arm, turning||||auto
+die Waffe|die||得物、戦略兵器|arm, weapon|||
+die Zyste|die|囊腫|嚢胞|cyst||||auto
+der Rauch|der|煙|煙|smoke|通常無複數||
+der Ruß|der|炱、油煙、炭黑、碳黑|煤、煤煙|smoke, soot||||auto
+das Bußgeld|das|罰金|過料|fine||||auto
+die Geldbuße|die||過料|fine|||
+die Geldstrafe|die|賧|科料|fine||||auto
+die Verlegung|die|延期、改變位置|移駐、転院|moving, dislocation||||auto
+der Ausruf|der|叫喊、大聲說|弓矢八幡|cry, exclamation||||auto
+der Ruf|der|喊、盛譽、聲闻、口碑阿|悪名、人聞き|cry, call||||auto
+das Bewegen|das||身じろぎ|moving|||
+der Schrei|der|咋、呼喊|大流行、クライ|cry, shout||||auto
+das Opfer|das|受害者、犧牲|犠牲者、犠牲|victim, sacrifice|Opfer||
+der Spielraum|der|遊隙、間隙、活動余地|クリアランス、間隙|freedom, play||||auto
+die Ungebundenheit|die||円転、恬淡|freedom|||
+das Grundstück|das|立前提|隣接地、借り地|land, property||||auto
+das Anwesen|das||御料地、家屋敷|land, estate|||
+das Festland|das|陸|中国大陸、海陸|land, continent||||auto
+das Gelände|das||広原|land, area|||
+der Aufschlag|der|強打、拓襟、託襟、加成率|別料金、折り襟|serve, percussion||||auto
+der Gemahl|der|伉、外子|ご主人様、愚夫|husband||||auto
+der Ehemann|der|老公、良人|入り婿、コキュ|husband||||auto
+der Gatte|der||ハズ、ハズバンド|husband, spouse|||
+der Wolf|der|狼|山犬、狼座|wolf, Lupus||||auto
+die Französin|die||フランス人|Frenchman, Frenchwoman|||
+der Franzose|der|法國人|フランス人、自在スパナ|Frenchman, Frenchwoman||||auto
+der Onkel|der|伯、叔、舅、伯伯|伯父さん、伯父ちゃん|uncle||||auto
+die Mark|die|髓、髓質|ドイツマルク|march, mark||||auto
+der Prozess|der|進程|乾式、処理過程|process, proceedings||||auto
+die Wäsche|die|洗衣、洗滌的衣物|干し物、洗い濯ぎ|clothes, linen||||auto
+die Zarge|die||横板、側板|wall, case|||
+die Mauer|die|垣、牆、銅牆鐵壁|万里の長城、ベルリンの壁|wall||||auto
+die Flüssigkeit|die|水質、液體、變移性|毒液、上澄み|fluid, liquid||||auto
+der Griff|der|嗛、攥、句柄、執手|一獲、ウエスタングリップ|feel, stop||||auto
+der Wein|der||古酒、葷酒|wine|||
+die Säure|die||亜硝酸、亜硫酸|acid|||
+der Europäer|der||お雇い外国人、ヨーロッパ人|European|||
+die Reihenfolge|die|秩、依序|年代順、順繰り|order, turn||||auto
+der Stand|der|展臺、狀況|仁王立ち、小身|order, trade||||auto
+die Ordnung|die|目、秩、章、秩序|新体制、編年体|order, adjustment||||auto
+die Bestellung|die||官選、推戴|order, ordering|||
+der Orden|der||大勲位|order, decoration|||
+das Grad|das|度|百度|order, degree||||auto
+das Kommando|das|命令、指揮權、突擊隊|指揮権、一隊|order, command||||auto
+die Order|die|活頁夾|命令書、誂え|order||||auto
+der Befehl|der|命令、指揮、號令、訓令|依命、創氏改名|order, command||||auto
+die Rangstufe|die||職階|order, rank|||
+die Bedürftigkeit|die|窮困|貧窮、窮迫|need||||auto
+die Notwendigkeit|die|必然、必要性、不可缺少|必要事、絶対必要|need, necessity||||auto
+der Osten|der||中近東、イースタン|East, orient|||
+das Lämpchen|das||洋灯|light, lamp|||
+die Lampe|die||終夜灯、灯光|light, lamp|||
+das Licht|das|光、光線|単色光、無灯火|light, lamp||||auto
+die Öffentlichkeit|die|公家、公眾、輿論界、公共領域|余所目、公共性|light, audiences||||auto
+der Schein|der||仮相、仮象|light, appearances|||
+das Tageslicht|das|昐、天光、太陽光|夕明り、昼光|light, daylight||||auto
+die Gruppe|die|夥、派、群、人群|可換群、官能基|party, group||||auto
+der Beteiligter|der||出場者、対話者|party|||
+die Party|die|晚會、聚會|ボストン茶会事件、オープンハウス|party||||auto
+die Feier|die|慶典、慶祝會、慶祝活動、紀念活動|奉祝、盛儀|party, ceremony||||auto
+die Partei|die|黨、當事人|佐幕派、小会派|party||||auto
+der Trupp|der|班、一組、一隊|同勢、隊|party, band||||auto
+die Arbeit|die|功、做事|軽労働、ただ働き|position, work||||auto
+die Funktion|die|作用、函數、功能、機能|偶関数、多機能|position, function||||auto
+die Position|die|位子、品目|独擅場、上の地位|position, function||||auto
+die Aufgabe|die|作務|大仕事、先務|position, work||||auto
+die Lage|die|區位、拉格、陣勢|一等地、懐具合|position, coat||||auto
+der Standort|der||自生地、視座|position, site|||
+die Anstellung|die|雇用、投入生產|定詰、永久雇用|position, post||||auto
+die Haltung|die|態、勢子、身姿、體態|上目線、受け腰|position, carriage||||auto
+der Arbeitsplatz|der|職場、就業崗位、工作崗位|勤務先、就業地|position, post||||auto
+der Posten|der|條|転任先、兼摂|position, post||||auto
+die Arbeitsstelle|die|工位|仕事口、勤め口|position, post||||auto
+das Warten|das|瞭望台、瞭望塔、瞭望臺、觀測點|待ち惚け、鶴首|waiting||||auto
+der Doktor|der|博士|薬師|doctor, physician||||auto
+die Tatform|die||能動態、能相|active|||
+das Aktiv|das||能動態、能相|active|||
+das Vielfaches|das||最小公倍数、倍数|multiple|||
+die Hütte|die|寮、廬、茅屋、茅舍|仮屋、ヒュッテ|hut||||auto
+das Original|das|原作、原物|原物、真物|raw, original||||auto
+der Umlauf|der|瘭、循環、流轉、流通|回覧板、ひょう疽|revolution, currency||||auto
+die Revolution|die|革命|名誉革命、市民革命|revolution||||auto
+die Umdrehung|die|公轉|旋転、輪転|revolution, turn||||auto
+die Auflehnung|die|叛亂、悖逆、起義|不軌|revolution||||auto
+der Kreislauf|der|循環|循環系、循環系統|revolution, circulation||||auto
+die Verbindungsstelle|die|粘接|継ぎ手、つなぎ目|joint, join||||auto
+die Spalte|die|位、欄、裂|上欄、カラム|joint, column||||auto
+der Spalt|der|隙、填坑、填洞、磨平|石榴口、シナプス間隙|joint, gap||||auto
+die Fuge|die||遁走曲、フューグ|joint, fugue|||
+der Laden|der||行列店、貸店舗|joint|||
+das Gelenk|das|活節、聯通、鉸接、鏈結|番い|joint, waist||||auto
+der Übergang|der|躍遷、轉變、過渡性、人行橫道|遷移|joint, passage||||auto
+der Mönch|der|僧、僧侶、比丘、莫希峰|モンク、修道僧|brother, monk||||auto
+der Bruder|der|同業、同胞、哥兒、弟兄|ブラザー、亡兄|brother, brethren||||auto
+die Urschrift|die|原稿|神代文字、正本|original||||auto
+das Jahrhundert|das|世紀|今世紀、半世紀|century||||auto
+die Eigenständigkeit|die|獨立性|主体性、独立心|independence||||auto
+die Unabhängigkeit|die|自主|線形独立、宗教的独立性|independence||||auto
+die Selbständigkeit|die|自治、自營|親離れ、一国一城|independence, autonomy||||auto
+die Selbstständigkeit|die||スタンドアローン|independence, autonomy|||
+das Tier|das|動物看護者|丸焼き、卵生動物|animal, creature||||auto
+die Methodik|die||研究方法|methods, methodology|||
+das Detail|das|細節、細節部分|毛筋、微|particular, detail||||auto
+der Schlusspunkt|der||ちょん|close, conclusion|||
+die Kadenz|die||カデンツァ|close|||
+der Zar|der|沙皇|ツァーリ|tsar, czar||||auto
+die Republik|die|共和、共和制、共和國|第二共和政、自治共和国|republic||||auto
+der Zwang|der|威迫、強制、強迫、脅迫|強迫、無理往生|force, enforcement||||auto
+der Verkehr|der|交往、交通、往來|片側通行、都市交通|commerce, contact||||auto
+der Handel|der|貿、商務、商業、經貿|裏取引、一括売買|commerce, trade||||auto
+die Vernunft|die|理性|実践理性、純粋理性|reason, sense||||auto
+der Wildwestfilm|der|牛仔片、美國西部片|西部劇|Western||||auto
+der Western|der|牛仔片、西部片、美國牛仔片、美國西部片|西部劇、カントリーアンドウェスタン|Western||||auto
+das Glück|das|祉、祺、禠、幸運|棚ぼた、青い鳥|happiness, luck||||auto
+die Heiterkeit|die|戲弄、滑稽、心情喜悅|哄笑、晴朗|happiness, merriment||||auto
+die Fröhlichkeit|die|歡笑、酒宴|根明、明るさ|happiness, merriment||||auto
+das Georgien|das|喬治亞、格魯吉亞|グルジア|Georgia||||auto
+die Obrigkeit|die|當權者|有司、御上|authorities||||auto
+die Befürchtung|die|疑懼、顧慮|危懼|fear, anxiety||||auto
+die Sorge|die|提心、照料|御苦労、介意|fear, care||||auto
+die Angst|die|悒、擔懮、焦急、恐怖症|恐怖心、危な気|fear, anxiety||||auto
+das Erschrecken|das||威喝、喝|fear, terror|||
+die Furcht|die|畏忌|畏服、怯え|fear||||auto
+die Politologie|die||政治学|politics|||
+die Politikwissenschaft|die|政治學|政治学|politics||||auto
+die Politik|die|政治|攘夷論、総花政策|politics, policy||||auto
+die Abnutzung|die||損耗、摩滅|wearing, wear|||
+der Verschleiß|der|磨損|損耗、摩滅|wearing, wear||||auto
+die Rechtskraft|die||既判力、確定力|effect|||
+die Einwirkung|die||化学作用|effect, influence|||
+der Effekt|der|效、效應|着やせ、着太り|effect||||auto
+das Lied|das|曲、歌、歌兒|愛国歌、挿入歌|air, song||||auto
+das Aussehen|das|皃、外表、形貌、眺望|見目形、人待ち顔|air, appearance||||auto
+die Luft|die|氣、空氣、空降|液体空気、涼気|air, play||||auto
+das Österreich|das|奧、奧國|墺|Austria||||auto
+die Brust|die|臆、奶子、胸脯、胸膛|左胸、胸糞|breast, chest||||auto
+das Gesamtwerk|das|全部工作|全作品|work, works||||auto
+das Schaffen|das|事業心|多作|work, works||||auto
+die Obliegenheit|die|現任、職責|本務|work, task||||auto
+das Werkstück|das|構件、組件|仕掛品、工作物|work, piece||||auto
+die Tante|die|妗、姨、伯母、叔母|伯母さん、小母さん|aunt||||auto
+der Winter|der|冬|核の冬、今冬|winter||||auto
+die Erhöhung|die|垯、騫|嵩上げ、スケールアップ|raise, rise||||auto
+die Erhebung|die||サーベイ、電話調査|rising, rise|||
+der Aufstand|der|暴搭、起義、武裝反抗、武裝起事|武装蜂起、擾乱|rising, rebellion||||auto
+das Kanapee|das||カナッペ、長椅子|sofa|||
+das Sofa|das|梳化、沙發、長沙發|長椅子|sofa||||auto
+der Verzug|der|來臨、加捻、延誤費|出し遅れ、日延べ|drawing, delay||||auto
+das Tiefziehen|das||深絞り|drawing|||
+das Verziehen|das||スポイル|drawing, draft|||
+das Abbrennen|das||丸焼け、燼滅|burning|||
+die Verbrennung|die|燃、燒傷、燃燒中|大やけど、完全燃焼|burning, burn||||auto
+die Minute|die||一分、寸隙|minute|||
+der Vermerk|der||心覚え、別記|minute, note|||
+der Daumen|der|寸、拇、擘、拇指|拇指、三つ指|thumb||||auto
+der Zucker|der|飴、含糖、糖果、糖水|三盆白、上白糖|sugar||||auto
+die Pistole|die|手槍|自動拳銃、フリーピストル|pistol||||auto
+die Eisenbahn|die|鐵路、鐵道|陸蒸気、レールウェー|railways, rail||||auto
+die Eisenbahngesellschaft|die||電鉄会社|railways, rail|||
+die Bahngesellschaft|die||鉄道会社|railways, rail|||
+die Anwesenheit|die|考勤|無欠席、列座|presence, attendance||||auto
+das Vorkommen|das|蘊藏|頻出|presence, occurrence||||auto
+das Benehmen|das||善い行い、坐作進退|presence, conduct|||
+die Präsenz|die||存在感、臨在|presence|||
+die Hülse|die|鞘、外皮、穀殼、牡蠣殼|コレット、外殻|former, case||||auto
+das Meer|das||南シナ海、東シナ海|sea, ocean|||
+die Körnung|die|格令、粒狀、成粒狀、有粒的表面|粒度分布、木目|granulation, blending||||auto
+die See|die|湖|風波、三角波|sea, ocean||||auto
+der Gleichgestellter|der||類い|equal|||
+die Entsprechung|die|相等物|該当なし、照応|equal, equivalent||||auto
+der Schrankkoffer|der||ポートマントー|trunks, trunk|||
+der Flügel|der|扇、翼、翅膀、葉片|急進派、ウィングス|grand, section||||auto
+die Persönlichkeit|die|人格、個性、私人|大人物、幅利き|character, personage||||auto
+der Charakter|der|人品、性格、本性、體氣|ど根性、軍国色|character, nature||||auto
+die Einwohnerschaft|die||戸口|inhabitants, residents|||
+die Baumwolle|die|棉、棉毛、棉花屬|晒木綿、印棉|cotton||||auto
+das Baumwollgewebe|das||綿織り物|cotton|||
+die Klage|die|悔恨、痛哭、耶利米哀歌|愁訴、訴人|action, sorrow||||auto
+das Schloss|das|鎖、宮殿|金殿玉楼、殿宇|action, palace||||auto
+das Vorgehen|das|行動、採取行動|良策、鉄槌|action, course||||auto
+das Grab|das|墳、穴、墓穴、墳墓|御陵、塚穴|grave, tomb||||auto
+die Nähe|die|週圍、鄰接、鄰近|近場、膝元|vicinity, proximity||||auto
+die Kavallerie|die|鐵馬、鐵騎、騎兵、騎兵隊|乗馬隊、軽騎兵|cavalry||||auto
+die Reiterei|die||騎兵隊、重騎兵|cavalry|||
+der Kulturkreis|der|文化圈|文化圏、文明世界|society||||auto
+die Tiergesellschaft|die||動物社会|society|||
+das Knorpelgewebe|das||軟骨組織|cartilage|||
+der Knorpel|der|腱、脆骨、軟骨、肉里的軟骨|筋骨|cartilage||||auto
+die Nutzung|die||シェアード、不正使用|use, exploitation|||
+die Handhabung|die|操作|使いよう、弁理|use, operating||||auto
+die Benutzung|die||間の宿、使用前|use|||
+die Anwendung|die|應用程序、應用程式|内用、実用向き|use, application||||auto
+der Gebrauch|der||医療用、工業用|use, application|||
+die Verwendung|die|脾氣|民生用、不正使用|use, disposition||||auto
+die Bedienung|die|役、小費、侍應生、招待員|奉侍、オペレーティング|use, service||||auto
+das Viertel|das||四半分、三業地|fourth, quarter|||
+der Nordwesten|der|西北、西北方|戌亥|northwest||||auto
+die Provinz|die||下国、辺陬|province, clan|||
+der Berater|der|謀士、咨詢者|商議員、技術顧問|aide, adviser||||auto
+der Lakai|der|走狗|従僕|footman, lackey||||auto
+das Ansteigen|das||天井知らず、揚げ足|rise, increase|||
+der Aufstieg|der|優越、攀高、晉級、登山道|勃興、昇段|rise, promotion||||auto
+die Gehaltszulage|die||加俸|rise|||
+die Anhöhe|die||円丘、小高い丘|rise, hill|||
+das Fortschreiten|das||とんとん拍子、円転|progress, advance|||
+das Vorwärtskommen|das||立身、栄進|progress, advance|||
+der Zins|der|稅點|法定利息、表面利率|interest||||auto
+die Verzinsung|die|投資回報|利付き、ハイリターン|interest||||auto
+die Tuberkulose|die|結核、結核病|開放性結核、結核症|tuberculosis, consumption||||auto
+die Schwindsucht|die||労咳、肺患|tuberculosis, consumption|||
+die Anweisung|die|匯票|御声掛かり、懇命|direction, command||||auto
+die Schädigung|die||手込め、加害|lesion, impairment|||
+der Festschmaus|der||ジャンケット|dinner, banquet|||
+das Essen|das|埃森|店屋物、甘露煮|dinner, food||||auto
+das Mahl|das|進餐|供御、薬膳|dinner, meal||||auto
+das Festessen|das||正餐、会席料理|dinner, banquet|||
+das Abendessen|das|晚餐|夕食|dinner|Abendessen||
+die Latte|die|木板、木條、板條、板筋|貫、帆柱|pale, picket||||auto
+der Pfahl|der|樁、樴|棒杙、パイル|pale, post||||auto
+der Regulator|der||レギュレーター|governor|||
+der Gouverneur|der|太守、州長、知事|州知事、国守|governor||||auto
+der Regler|der|穩定器|制御器、制御装置|governor, control||||auto
+der Direktor|der|主任、司長、局長、廳長|本部長、監督者|governor, director||||auto
+die Knochenhaut|die||骨膜|periosteum|||
+die Nonne|die|修女、修道女|修道女、尼法師|sister, nun||||auto
+die Schwester|die||妹さん、亡姉|sister|||
+die Ordensschwester|die||白衣の天使、修道尼|sister, nun|||
+das Besteck|das|整套餐具|カトラリー|set, instruments||||auto
+die Garnitur|die|針布|揃い|set, suite||||auto
+die Dekoration|die|獎章、裝飾|島台|set, scene||||auto
+die Kulisse|die|月牙板、喂入刻度盤、清潔小毛刷傳動凸輪|舞台背景、書割|set, scene||||auto
+die Reihe|die|俳、排、級數、行列|幾何級数、無限級数|set, course||||auto
+die Menge|die|甡、公眾、多少、總會|一定量、使用量|amount, set||||auto
+die Zusammenstellung|die|清單、合作地、合起來|にわか作り、好配|set, account||||auto
+der Ausfall|der|垮臺、突圍、遺失|一突き、劣化故障|loss, fault||||auto
+der Beginn|der|初|のっけ、幕開き|beginning, start||||auto
+der Start|der|啟動|再発足、延発|beginning, starting||||auto
+der Antritt|der|突然沖刺|上がり口|beginning, footstep||||auto
+der Anfang|der|朔、肈、第一步|初っ端、のっけ|beginning, start||||auto
+der Auftakt|der|前奏、序幕、開頭|弱拍、弱起|beginning, start||||auto
+die Einbuße|die||引け|loss, forfeit|||
+die Ableitung|die|導數、引申、微商、滲漏|偏導関数、導出|loss, derive||||auto
+die Population|die|全域、種群|個体群|population||||auto
+die Portion|die||一丁前、半人前|portion, helping|||
+das Mitleid|das|怛那、憐憫、陁那|惻隠、惻隠の情|pity, mercy||||auto
+die Paralyse|die||不随、全身不随|paralysis, palsy|||
+die Insel|die|島、洲、島嶼|人工島、無人島|island, isle||||auto
+der Schleimbeutel|der|滑液囊|滑液包|bursa||||auto
+die Lähmung|die|痺、麻痹|中風、ベル麻痺|paralysis, palsy||||auto
+der Sack|der|橐、麻袋|一俵、涙堂|bursa, sac||||auto
+das Erbarmen|das||憐憫|pity, compassion|||
+der Herbst|der|秋、秋季、衰落期、葡萄採摘|オータム、来秋|autumn||||auto
+das Polnisch|das||ポーランド語|Polish|||
+der Herzog|der|公爵、赫爾楚格|デューク|duke||||auto
+das Unterholz|das|冥、樹叢、灌叢、矮樹|下生え|underwood, covert||||auto
+das Adressieren|das||所書き|addressing|||
+der Besucher|der|住客、遊客、來訪者、參觀者|入館者、参観人|visitor||||auto
+das Feld|das|空各、空地、領域|焼け野、電磁場|field, pad||||auto
+der Körper|der|域、體、身子、軀幹|健康体、帯電体|field, body||||auto
+der Acker|der||圃場、田地|field, acre|||
+das Eingabefeld|das|輸入區、輸入場|入力フィールド|field||||auto
+der Monsieur|der||ムッシュー|monsieur|||
+der Traum|der|夢、夢境、夢寐、夢幻|予知夢、凶夢|dream, blur||||auto
+die Waage|die|磅、秤、衡器、天秤座|直示天秤、衡器|Scale, scales||||auto
+der Angriff|der|侵略者|乱撃、人身攻撃|attack, offensive||||auto
+der Schub|der||スラスト|attack, thrust|||
+der Anschlag|der|叩擊、拍擊、擋塊、擋板|キーストローク、制札|attack, notice||||auto
+die Attacke|die||猛襲|attack, seizure|||
+der Anfall|der|瞬間衝動|癲癇、激発|attack, turn||||auto
+die Beeinflussung|die|感染、宣傳活動|徳化、薫染|influence, impact||||auto
+die Brücke|die|橋、橋梁、津梁、津橋|一本橋、丸木橋|bridge, jigger||||auto
+die Wahrscheinlichkeit|die|幾率、概率、機率、象真|有り気、蓋然性|chance, probability||||auto
+der Naturstein|der|天然寶石|野面石、自然石|stone||||auto
+der Kanal|der|漕、信道、波道、海峽|明渠、用水路|canal, channel||||auto
+der Stein|der|乭|焼き石、ストーン|stone, piece||||auto
+das Gericht|das||葛掛け、釜飯|court, dish|||
+der Hof|der|庭、廷、庭院、暈圈|内庭、坪庭|court, farm||||auto
+der Gerichtshof|der|庭|公判廷、大審院|court||||auto
+die Freundschaft|die|誼、交誼、友情、友誼|友達がい、国際親善|friendship, amity||||auto
+die Bewölkung|die||曇りがち、雨曇|clouds|||
+die Miliz|die|民警、民兵組織|市民軍|militia||||auto
+die Tageszeitung|die|日報|日刊紙、日刊新聞|daily||||auto
+der Waldbestand|der||保安林|forests|||
+der Kammerdiener|der||側仕え、お付き|valet|||
+das Positiv|das|形容詞原形|ポジ|positive||||auto
+der Absatz|der|平臺、段落、滯銷、銷售|形式段落、意味段落|shoulder, step||||auto
+die Achsel|die|肩、肩膀、用肩推、肩槍姿勢|脇の下|shoulder, axilla||||auto
+die Stufe|die|梯級、臺階|亜高山帯、最大級|shoulder, step||||auto
+die Schulter|die|肩、肩膀|右肩、片肌|shoulder||||auto
+der Hals|der|脰|首っ玉、広口|neck, throat||||auto
+der Halsausschnitt|der|領口、領圈|襟ぐり、丸首|neck||||auto
+die Gaze|die|羅、紗布|ゴース、薄紗|gauze||||auto
+der Flor|der||パイル|gauze, pile|||
+die Geltung|die|權重、有效性、重要性|貫禄、名望|worth, account||||auto
+der Brauch|der|世俗、世風、禮儀|佳例、古俗|convention, custom||||auto
+die Konvention|die|公約、會議|仕来たり、御定まり|convention||||auto
+die Sitte|die|習俗|反閇、美俗|convention, practice||||auto
+der Oberarmknochen|der|肱部|上腕骨|humerus||||auto
+das China|das|中、中華、唐山、拆納|和漢、唐土|China||||auto
+das Porzellan|das|瓷、瓷器|白磁、赤絵|china, chinaware||||auto
+die Gesinnung|die|態|侠骨、奴隷根性|spirit, attitude||||auto
+der Geist|der|霊、心靈、疊影、精靈|憑き物、生き霊|spirit, brandy||||auto
+das Gespenst|das|鬼、亡靈、幽靈、飄飄|化生、物の怪|spirit, ghost||||auto
+die Summe|die|之和、和數、總額、知識大全|収納額、請求額|amount, sum||||auto
+das Mädel|das|丫頭|小娘、尼っ子|girl||||auto
+das Mädchen|das|丫、女孩、女童、女孩子|あんこ、乙女子|girl||||auto
+das Dirndl|das|緊身連衣裙|ディアンドル|girl||||auto
+die Reise|die|旅、遊、觀光、休假旅行|珍道中、光来|journey, travel||||auto
+die Wolle|die|絨線|純毛、梳毛|wool||||auto
+die Kommunikation|die|交往、通訊系統|非言語的コミュニケーション、パーソナルコミュニケーション|communication, communicating||||auto
+das Heu|das|乾草|乾芻、干し草|hay||||auto
+die Bank|die|席、長椅、莊家的股本|涼み台、当行|settle, bank||||auto
+die Abwicklung|die|展開、清理、滾壓、滾筒滾壓|残務整理、展開図|organization, conduct||||auto
+der Baum|der|楟、樋、樹|亜高木、常磐木|tree, boom||||auto
+der Hausgarten|der|庭園|家庭菜園|garden||||auto
+der Garten|der|畹、園圃、花園|内苑、園庭|garden||||auto
+das Handgelenk|das|腕、手腕子、腕關節|腕首|wrist, carpus||||auto
+das Auge|das|目、眼、眼目、眼睛|お目目、タレ目|eye, boss||||auto
+das Öhr|das||針孔|eye|||
+die Knospe|die|苞、蓓蕾|嫩芽、若芽|eye, bud||||auto
+der Einschlag|der||直撃弾、至近弾|fell, impaction|||
+das Papier|das|紙、紙張|ざら紙、凸凹紙|paper, security||||auto
+das Schlagen|das||横殴り、ホイップ|fell, capture|||
+das Fällen|das||析出|fell, cutting|||
+der Schlag|der|擂、擊敗、敲打|ぴしっ、一拍|bent, fell||||auto
+die Zeitung|die|新報、售報亭、新聞紙、雜誌攤|全国紙、古新聞|paper, newspaper||||auto
+das Fett|das|膆、滑脂、脂肪、潤滑油|ヘット、水太り|fat, grease||||auto
+das Vergnügen|das|謔、喜樂、宴饗、應酬|怡怡、愉悦|joy, pleasure||||auto
+die Wonne|die||喜悦|joy, delight|||
+die Freude|die|興、快感|ぬか喜び、哀楽|joy, pleasure||||auto
+das Körperfett|das|體內脂肪|体脂肪|fat||||auto
+der Intelligenzler|der||知識階級|intellectual|||
+die Brille|die|眼鏡、老花鏡、玻璃鏡片、看書用的眼鏡|黒眼鏡、靉靆|spectacles, glasses||||auto
+der Wald|der|林、森、森林、樹林|保管林、寒帯林|wood, forest||||auto
+das Holz|das|木料、木材、木頭、小樹林|乾燥材、割り材|wood, woods||||auto
+der Sonderzug|der|專列|臨時列車|special||||auto
+der Sonderdruck|der|特種印件、特種印刷|抜き刷り|special||||auto
+der Plan|der|籌謀、設計圖|具体案、最終案|plan, map||||auto
+die Aufsicht|die|監督|官営、主管機関|plan, control||||auto
+die Sondersendung|die||特別番組、特番|special|||
+die Sonderausgabe|die|特刊|特大号、臨時増刊|special||||auto
+der Extrazug|der||臨時列車|special|||
+die Sondernummer|die|特輯|特集号、増刊号|special||||auto
+die Extremität|die|端、肢、極端性|上肢|limb, extremity||||auto
+die Gliedmaße|die||上肢、義肢|limb, extremity|||
+das Glied|das|會員|環節、失われた環|limb, term||||auto
+der Stiel|der|抦、錘柄|花梗、地下茎|limb, shaft||||auto
+der Ast|der|大枝|枝、楚|limb, branch||||auto
+die Dienstmagd|die|婐|仲働き、婢|maid||||auto
+das Dienstmädchen|das|甬、侍女、僕役、女仆|上女中、御釜|maid||||auto
+das Hausmädchen|das||雑役婦、小間使|maid, domestic|||
+der Ball|der||牽制球、悪球|ball, orb|||
+der Ballen|der|捆包|肉球、梱|ball, roll||||auto
+die Kugel|die|彈、球、圓球、槍彈|それ弾、鉄砲弾|ball, bullet||||auto
+der Mantel|der|襖、機套、護套|ハーフコート、外套膜|coat, sheath||||auto
+der Film|der|影片、膠片、菲林、感光膠片|パンクロ、オールトーキー|coat, picture||||auto
+die Decke|die|彌補、掩護、片兒、蓋上|ケット、夏掛け|coat, roof||||auto
+der Überzug|der||トッピング、ブルーム|coat, cover|||
+der Belag|der|披覆、鑲邊、飾面、薄衣料|ガルニ、トッピング|coat, facing||||auto
+die Hülle|die|膜、外套、緣膜、菌膜|スリーヴ、シース|coat, jacket||||auto
+die Schicht|die||支配層、貧困層|coat, bed|||
+das Hinterschiff|das||後尾、クォータ|stern, rear|||
+der Einkaufspreis|der|批發價|仕入れ値、仲間値段|cost||||auto
+der Preis|der|价、值、代價、低價|二等賞、低物価|cost, price||||auto
+das Gremium|das|委員會、陪審團、座談小組|合議体|body, forum||||auto
+der Rumpf|der|機身、軀幹|身頃、体幹|body, trunk||||auto
+der Leib|der|身軀、軀幹、胃部區域|聖体、胴中|body, belly||||auto
+das Organ|das|器官|人工臓器、決議機関|body, organ||||auto
+das Gehäuse|das|外殼、機殼、機箱、殼體|金側、銀側|body, case||||auto
+der Leichnam|der|尸身、屍體、遺體|コープス、生ける屍|body, corpse||||auto
+die Leiche|die|屍首、屍骸、死屍|死屍、腐乱死体|body, corpse||||auto
+die Körperschaft|die|團體、法人團體|公法人、公共組合|body, corporation||||auto
+der Torso|der||トルソー、胴部|body, trunk|||
+die Leber|die|肝、肝臟|生き胆、度肝|liver||||auto
+die Versammlung|die|會議、糾合、集會|観月会、不法集会|Assembly, meeting||||auto
+das Peripheriegerät|das|外設|周辺機器|peripheral||||auto
+die Küste|die|灘、瀕海、沿海地區|コースト、曲浦|coast, seaboard||||auto
+der Holunder|der|接骨木|接骨木|elder||||auto
+das Laufen|das||歩き、潤滑|running, operation|||
+das Rennen|das||中央競馬、出来レース|running, heat|||
+der Lauf|der||セカンドラン、ウイニングラン|running, current|||
+der Gang|der|踐、排檔、李堈、步態|徐歩、摺足|running, course||||auto
+der Bär|der|熊|大熊座、小熊座|bear, monkey||||auto
+die Mütze|die|弁、羽冠、西瓜皮、蘇格蘭帽|角帽、帽|hat, cap||||auto
+der Hut|der|冠、護衛|高帽子、花笠|hat||||auto
+die Haube|die||第二胃、蜂の巣|hat, hood|||
+die Kappe|die||シース、赤帽|hat, cap|||
+die Verwandtschaft|die|葛、同宗、同族、親屬|縁戚、近縁|relation||||auto
+der Bezug|der|床套、涉及、薪水、被罩|関連性、関わり|relation, reference||||auto
+die Gemütsart|die||資性、心立て|nature, temper|||
+der Sitzplatz|der|坐位、座位、硬坐、空座位|下座、座所|seat, pew||||auto
+die Eigenart|die||声質、特殊性|nature|||
+der Sitz|der|席、席位|尻当て、セミタイト|seat, fit||||auto
+die Natur|die|自然、本質|自然、本質|nature|Naturen||
+das Naturell|das||天賦、資性|nature, temper|||
+das Mandat|das|委托|初当選|seat, brief||||auto
+die Schar|die|一堆、一幫、一隊、聚集|群がり、同勢|crowd, band||||auto
+die Menschenmenge|die|人群、群眾|人山、多衆|crowd, crush||||auto
+die Volksmenge|die||愚民|crowd|||
+der Monat|der|月份|一ヶ月、先々月|month||||auto
+der Glaube|der||ヒイデス、信憑|faith, belief|||
+das Lager|das|陣營|収蔵庫、有力筋|camp, bed||||auto
+das Zeltlager|das|野營地|幕営、幕舎|camp||||auto
+das Camp|das|臨時住所|露営|camp||||auto
+der Behälter|der|槽箱、鍋子、儲藏器|物入れ、密閉容器|vessel, tidy||||auto
+die Denkweise|die|思維方式|発想法、唯物|thinking, reasoning||||auto
+die Periode|die|句號、時代、歷時、課時|周産期、末法|age, period||||auto
+die Auffassung|die||社会通念、パーセプション|thinking, idea|||
+das Fahrzeug|das|車、器物、車輛、交通方式|盗難車、軽車両|vessel, wheeler||||auto
+das Gefäß|das|壺、器皿|火消し壷、脳血管|vessel, jar||||auto
+die Epoche|die|出現時間|新時代、新紀元|age, period||||auto
+die Sichtweise|die||平等観、井の中の蛙|thinking, view|||
+das Zeitalter|das|歷史時期|現時代、地質年代|age, period||||auto
+die Ära|die||新紀元、エージ|age, period|||
+das Behältnis|das||空き殻|vessel, box|||
+die Unterbrechung|die|中斷、斷續性、間斷性、間歇性|サスペンド、途切れ|rest, break||||auto
+das Ausruhen|das||一張一弛|rest|||
+die Pause|die|逗、停頓、暫停、課間|二分休符、休み時間|rest, pause||||auto
+die Stütze|die|榰、橕、後盾、挨靠|下支え、添え木|rest, support||||auto
+die Erholung|die|休養|命の洗濯、経済回復|rest, convalescence||||auto
+der Schlitten|der|雪橇|そり|sled|Schlitten||
+das Preußen|das|普魯士|プロイセン|Prussia||||auto
+der Organismus|der|機體、肌體、有機體|有機体、組織体|organism, structure||||auto
+die Überlegenheit|die||優越性、勝勢|advantages, supremacy|||
+das Stoßen|das|挺舉|突出し、揉み合い|pushing||||auto
+der Regen|der|雨、雷根、雷根河|人工雨、照り雨|rain, rainfall||||auto
+das Anschwellen|das||怒張|swelling, swell|||
+das Quellen|das||膨潤|swelling, ooze|||
+die Anschwellung|die||腫大|swelling, swell|||
+die Schwellung|die|臃、脹起、腫脹、腫起|青膨れ、腫れ|swelling, engorgement||||auto
+die Infanterie|die|步兵團、步兵部隊|普通科部隊|infantry||||auto
+die Spitzkehre|die||キックターン|turning|||
+das Schwenken|das||流し撮り|turning|||
+das Abdrehen|das||閉栓|turning|||
+das Schweigen|das||黙然、無沙汰|silence|||
+die Schweigsamkeit|die||口重、寡言|silence, taciturnity|||
+das Stillschweigen|das||黙止、不言不語|silence|||
+die Geräuschlosigkeit|die||無音|silence|||
+der Kurs|der|講座|普通科、大圏航路|price, course||||auto
+der Ablauf|der|疏水、過程、期限屆滿|明け、形|course, operation||||auto
+die Fahrstrecke|die|行車路徑、行車路線、行駛路程|航程|course, distance||||auto
+die Piste|die|採場|ピスト|course, strip||||auto
+die Rennstrecke|die|賽道、跑道|バーン、競走場|course, track||||auto
+die Skipiste|die||アイスバーン|course|||
+der Lehrgang|der|課程、講座、研討會、講習會|講習会、全科|course||||auto
+die Route|die|徑路、旅程、路徑|国際線、通い路|course, line||||auto
+das Streichen|das||塗り立て、スプレッド|course, strike|||
+die Vorgehensweise|die||やり口、振り方|course, policy|||
+die Rennbahn|die|跑馬塲|バックストレッチ、競走場|course, track||||auto
+der Gerichtsfall|der||立件|case|||
+der Fall|der|情況、案例、墜落|場合、事例、落下|case, fall|Fälle||
+die Kiste|die|方盒|一箱|case, chest||||auto
+das Futteral|das|套子、罩子|サック|case, sheath||||auto
+der Kriminalfall|der|劫持事件、犯罪案件、犯罪現象|立件|case||||auto
+der Schrein|der|廟、神龍、神龕、聖壇|国幣社、お宮|case, chest||||auto
+der Einband|der|精裝書|ソフトカバー、厚表紙|case, binding||||auto
+der Deckel|der||綴じ蓋、落としぶた|case, cup|||
+der Kasus|der|格、名詞的格、形式變化、詞尾變化|名詞の格、斜格|case||||auto
+die Umhüllung|die||上包み|case, sheath|||
+das Etui|das|盒子、眼鏡盒|筆箱、筆入れ|case||||auto
+die Scheide|die||膣、マンコ|case, sheath|||
+der Unterhalt|der|扶養、生計|給養、扶助料|living, livelihood||||auto
+der Sessel|der|沙發椅、單人沙發|座椅子、肘掛け椅子|chair, armchair||||auto
+der Broterwerb|der||方便|living|||
+der Lebensunterhalt|der|生計、產業、贍養|口過ぎ、身過ぎ|living, livelihood||||auto
+die Lebensweise|die||生活法、食養生|living, lifestyle|||
+das Maul|das||鼻面、口吻|mouth, jaws|||
+der Mund|der|嘴、嘴巴|口元、口付き|mouth||||auto
+die Aufregung|die|興奮的、大驚小怪|高ぶり、激昂|excitement, fever||||auto
+der Weizen|der|小麥、麥子|精麦、玄麦|wheat||||auto
+der Alkohol|der|醇|酒精、一価アルコール|alcohol||||auto
+das Schienbein|das|脛部、脛骨、脛骨腳|向こう脛、脛骨|tibia||||auto
+die Tibia|die||脛骨|tibia|||
+der Gentleman|der|紳士、正人君子|士君子、殿原|gentleman||||auto
+das Maß|das|幅度|超凡、測度|extent, measure||||auto
+der Kavalier|der||カバリエ、丹前|gentleman, squire|||
+die Ausdehnung|die|寬闊|伸展、広漠|extent, enlargement||||auto
+der Ehrenmann|der|正人君子、有聲望的人|オネトーム|gentleman||||auto
+die Vorführung|die|上映、展示、放映|内覧会、発表会|show, demonstration||||auto
+die Vorstellung|die|交往、概念|想定外、顔繋ぎ|showing, show||||auto
+die Unterhaltungssendung|die||バラエティ番組|show|||
+die Produktion|die|製片|内国産、外国産|show, production||||auto
+das Neoplasma|das||新生物|growth, neoplasm|||
+der Zuwachs|der|增長幅度|逓増、加増|growth, addition||||auto
+der Wuchs|der||短躯、小作り|growth, build|||
+der Auswuchs|der||贅肉|growth, excesses|||
+die Geschwulst|die|新生物|奇形腫、良性腫瘍|growth, neoplasm||||auto
+die Erzeugung|die|一代|モノ作り|growth, generation||||auto
+der Tumor|der|腫塊|嚢腫、腫瘤|growth, neoplasm||||auto
+die Wucherung|die|瘤、增生、贅生物、腺狀腫大|アデノイド|growth, proliferation||||auto
+der Durchschuss|der|插入的空白紙|貫通銃創|leading||||auto
+die Vorbestimmung|die||悪縁|fate|||
+das Los|das|鬮|宿運、巡り合わせ|fate, destiny||||auto
+die Neigung|die|傾斜、癖性、傾斜度|傾差、性的嗜好|bent, leaning||||auto
+die Begabung|die|天分、天資、才能|歌唱力、良知良能|bent, talent||||auto
+die Veranlagung|die|氣質、特質|気稟、泥棒根性|bent, temper||||auto
+das Geschick|das|埶、蓺|ステーツマンシップ、外交術|fate, fortune||||auto
+das Gegenteil|das|相反、反義字、相反地|それ処か、真逆|opposite, converse||||auto
+der Frost|der|霜|別れ霜、忘れ霜|frost, freeze||||auto
+das Archiv|das|卷宗|史料館、文書館|archive||||auto
+das Staatsgebiet|das||版図、邦土|territory|||
+das Territorium|das|域、疆土、疆域、領土|領国、国表|territory||||auto
+der Fingernagel|der|指甲、手指甲、手指蓋、指甲蓋|小爪|nail||||auto
+der Triumph|der|凱旋、勝利、偉大的成就|誇らしげ|triumph||||auto
+die Wissenschaft|die|智、吠陀、科學、科學上|実験科学、曲学|science, scholarship||||auto
+der Nagel|der|釘|五寸釘、隠し釘|nail, spike||||auto
+die Naturwissenschaft|die|理科、自然科學|ナチュラルサイエンス、疑似科学|science||||auto
+der Ursprung|der|肈、源泉|成因、始原|source, origin||||auto
+der Gewährsmann|der||請け人、インフォーマント|source|||
+das Format|das|幅面、樣式、體式、大小式樣|小振り、リッチテキストフォーマット|size, format||||auto
+die Größe|die|大、碼、謷、量|並み型、大きめ|greatness, size||||auto
+das Gelächter|das|大笑、笑料、笑聲|豪傑笑い、高笑い|laughter||||auto
+das Lachen|das||あはは、空笑い|laughter|||
+das Kreuz|das|使交錯|緑十字、赤十字|cross, sharp||||auto
+der Ton|der|上色、粘土、語調、音調|キイキイ、上声|sound, clay||||auto
+der Sprachlaut|der||言語音、語音|sound|||
+die Sonde|die|宇宙探測器|探査機、消息子|sound, bore||||auto
+der Meeresarm|der||入り海、入り江|sound|||
+der Klang|der|丁東、名譽、聲響、音調|かちん、合成音|sound, tone||||auto
+die Spielerei|die|小事、玩耍、小玩意、鬧著玩|小刀細工、遊び事|playing, gambling||||auto
+das Spielen|das||弾奏、博奕|playing, play|||
+der Akku|der||充電池、アキュムレータ|battery|||
+die Batterie|die||一次電池、充電池|battery|||
+das Tal|das|峪、谷、山谷、谷地|空谷、谷懐|valley, vale||||auto
+die Kehle|die|咽、咽喉、狹路|咽喉、喉元|valley, throat||||auto
+der Akkumulator|der|電瓶、積聚者、累加器、蓄力器|アキュムレータ|battery||||auto
+die Kerze|die|燭、蠟、火咀、火嘴|裸蝋燭、燭光|candle||||auto
+das Dutzend|das|打、一打、十二個|十数、グロス|dozen||||auto
+die Besteuerung|die|徵稅、租稅、課稅|累進課税、賦税|taxation||||auto
+der Hase|der|天兔星座|練達の士、脱兎|Hare||||auto
+das Quecksilber|das|汞、水銀|雷汞、雷酸水銀|mercury||||auto
+die Vertilgung|die||殲滅、征伐|destruction, extermination|||
+die Vernichtung|die|殲滅、消滅、銷毀|覆滅、滅却|destruction, obliteration||||auto
+die Verwüstung|die||荒涼、惨害|destruction, havoc|||
+die Zerstörung|die|滅亡|相互確証破壊、丸つぶれ|destruction, sack||||auto
+das Ensemble|das|劇團、劇組、總共、合唱曲|合奏団、重唱|company, formation||||auto
+die Begleitung|die|儕、護送|合い方、お供|company, attendance||||auto
+die Firma|die|商行、廠商、企業單位|わが社、大会社|company||||auto
+der Schatten|der|影、蔭、影儿、影子|形影、斜影|shadow, tail||||auto
+die Stimmabgabe|die|投票|入れ札|vote, voting||||auto
+die Abstimmung|die|投票、調律、協調一致|指名投票、票決|vote, ballot||||auto
+der Genuss|der|享用|享有、享楽|pleasure, indulgence||||auto
+die Vergnügung|die|娛樂活動|宴楽、法楽|pleasure, amusement||||auto
+der Zoll|der|吋、上稅、海關、一吋寬|一寸、吋|tariff, duty||||auto
+die Abgabe|die|納貢、貢物、貢賦、分份兒|貢進、賦|tariff, tax||||auto
+der Biss|der|咬人咬傷|咬傷|teeth, bite||||auto
+das Gebiss|das|位元|轡|teeth, bit||||auto
+der Rat|der|勸告、參贊、商議、忠告|顧問官、作戦会議|council, advice||||auto
+das Konzil|das||公会議|council|||
+die Schlagkraft|die|戰鬥力、打擊力度|攻撃力、撃力|teeth, punch||||auto
+die Beherrschung|die||経略、統御|command, governing|||
+das Gebot|das|信條|付け値、戒|command, bid||||auto
+die Befehlsgewalt|die||指揮権、兵馬の権|command, authority|||
+der Aspekt|der|體|資金面、アスペクト|point, aspect||||auto
+das Argument|das|幅角、論證、邏輯論證|書生論、引数|point, argument||||auto
+die Siedlung|die|小鎮、村落、殖民、租界|集村、入植地|colony, settlement||||auto
+die Jagdbeute|die||山の幸、大猟|kill, quarry|||
+das Beutetier|das||被食者|kill, prey|||
+die Kolonie|die|殖民、菌落、居民區、殖民地|移民団、在留邦人|colony, dependency||||auto
+die Zielsetzung|die|目標|目標設定|aim, goal||||auto
+die Wildnis|die|埜、曠野、荒野|未墾、枯れ野|wild, wilderness||||auto
+die Passion|die|情欲|受難曲、荊冠|Passion, zest||||auto
+die Zertrümmerung|die||撃砕|destroying, crushing|||
+das Fliegen|das||航続、飛揚|flying, aviation|||
+die Chemikalie|die|化學品、化學材料、化學藥劑、化學藥品|化学剤、化学品|chemical||||auto
+die Diplomatie|die||公開外交、武力外交|diplomacy|||
+die Bodenschicht|die||底土|bed, formation|||
+die Gesteinsschicht|die|岩層|カンブリア系、岩床|bed, formation||||auto
+die Erdschicht|die||心土、帯水層|bed, formation|||
+die Sortierung|die||ソート、ソーティング|sort, sorting|||
+die Güte|die|姤、寬大|親切心、人徳|sort, goodness||||auto
+die Windstille|die|無風|無風|calm|通常無複數||
+die Qualität|die|檔、質素、質量、音質|中通り、低品質|sort, quality||||auto
+die Vertrautheit|die|親昵|別懇、通暁|acquaintance, intimacy||||auto
+die Bekanntschaft|die||相識、見知り越し|acquaintance, dalliance|||
+das Erzeugnis|das|作品、物產|火工品、生産物|produce, product||||auto
+die Uhr|die|更、鐘、時計、時鐘|六つ時、腹時計|clock, watch||||auto
+das Taktsignal|das||タイミング信号|clock|||
+der Zwickel|der||襠|clock|||
+die Ausbeute|die|成品率|収率、産出高|produce, yield||||auto
+das Produkt|das|之積、出品、積數|主産物、改良品|produce, product||||auto
+der Taktgeber|der|格律、鐘表、韻律|外部クロック|clock||||auto
+die Branche|die|分科、業界、行業|営業種目|trade, line||||auto
+der Transfer|der||トランスファ|trade, transmission|||
+das Handwerk|das|伎、技、手藝|手工芸、手工業|trade, craft||||auto
+der Term|der|項、詞語|項|term||||auto
+der Terminus|der||仏語、名辞|term|||
+die Öffnung|die|口|半開き、口径比|opening, throat||||auto
+das Öffnen|das||開栓|opening|||
+die Eröffnung|die|開幕、開業|開幕、開店|opening|Eröffnungen||
+die Einweihung|die|下線儀式、剪彩儀式|手ほどき、蓋開け|opening, inauguration||||auto
+die Marktlücke|die|市場空白|隙間市場|opening||||auto
+die Einweihungsfeier|die|喬遷儀式、就職儀式、就職典禮、落成典禮|竣工式|opening||||auto
+das Salz|das|鹵、鹽|呼び塩、天日塩|salt||||auto
+die Kritik|die|批評、評論|批判、批評|criticism|Kritiken||
+der Schotte|der||スコットランド人|Scotch, Scot|||
+das Metall|das|钃、金屬、金屬礦|アモルファス金属、卑金属|metal||||auto
+das Böse|das||善と悪、正邪|evil|||
+das Übel|das|壞事|必要悪、社会悪|evil, malady||||auto
+die Tasche|die|包包|アウトポケット、隠し|sac, pocket||||auto
+der Beutel|der|嗛、氣囊、液囊、袋子|嚢中、頭陀袋|sac, bag||||auto
+das Abschneiden|das||せん断|showing, trimming|||
+das Anzeichen|das|徵象、預兆|予兆、閃き|showing, sign||||auto
+die Ader|die|阿德爾|羽状脈、詩魂|artery, vein||||auto
+die Hauptverkehrsstraße|die|要道|幹線道路|artery||||auto
+die Verkehrsader|die|幹線、要道、通衢、主動脈|要路|artery||||auto
+die Bewirtung|die|好客|アテンド、饗|service, feeding||||auto
+die Zustellung|die|投遞、送遞|誤配、再配達|service, delivery||||auto
+der Dienst|der|援助、職責|勤務中、執務中|service, duty||||auto
+die Dienstleistung|die|役、照料|付加価値サービス、接客態度|service||||auto
+das Service|das||フルセット、客扱い|service|||
+der Kundendienst|der|售後服務、客戶服務、顧客服務|テクニカルサポート、顧客サービス|service||||auto
+der Gottesdienst|der|禮拜、崇拜儀式|勤行、礼拝式|service||||auto
+das Objekt|das|公正、物件、目標、賓語|目的物、目的語|object, property||||auto
+die Region|die|地域性、地方性、地區區域|東洋区、自治区|region, area||||auto
+die Gegend|die|域、一帶、地帶|全地方、寒冷地|region, quarter||||auto
+die Unternehmung|die|企業|大行、雄図|enterprise, venture||||auto
+der Wagen|der|乗、乘、俥、車|冷房車、諸車|tender, carriage||||auto
+der Tender|der||テンダー、ホッパー|tender|||
+die Annahme|die|假說、稱締|忖度、擬制|receiving, assumption||||auto
+die Verhandlung|die|審理|口頭審理、外交交渉|negotiations, trial||||auto
+die Krise|die|危機、難關、危險期、緊急關頭|政治危機、政治的危機|crisis, emergency||||auto
+das Vaterland|das|祖國|国許、邦家|fatherland||||auto
+der April|der|4月、四月、四月份|万愚節、四月馬鹿|April||||auto
+die Schanze|die||堡塁、シャンツェ|redoubt, hill|||
+der Schnellzug|der|動車組、快速列車|快速列車、快速電車|express||||auto
+der Eilzug|der|特快列車|快速電車、急行列車|express||||auto
+die Strömung|die|大流、水流、流派、浪潮|回流、乱流|current, line||||auto
+die Idee|die||イデア、イデー|idea, conception|||
+die Unmenge|die||億兆、巨万|mass|||
+das Gemisch|das|毛滌、混雜、雜錄、雜集|混和物、混合物|mass, mixture||||auto
+die Paste|die|泥、膏、模型用泥|パスタ剤、ペースト|mass, paste||||auto
+der Anruf|der|電話鈴聲|怪電話、フリーダイヤル|call, challenge||||auto
+der Aufruf|der|喊、召喚、敬告|勧降|call, calling||||auto
+die Option|die|選項、供用戶選購|選択権、別売|call, choice||||auto
+der Telefonanruf|der|電話會晤|迷惑電話、お電話|call||||auto
+die Kündigung|die|解決通知、解約通知|整理解雇、解雇通知|call, notice||||auto
+die Kaufoption|die||コールオプション|call|||
+die Ansage|die|報告節目、電視廣播機|アナウンスメント|call, announcement||||auto
+die Führungskraft|die|管理人員|指導力、事業部長|executive, leader||||auto
+der Vorstand|der||幹事会、役員会|executive|||
+der Maschinenarbeiter|der||機械工|operative|||
+der Kapitän|der|機長、艦長、領隊|一佐、艇長|captain, skipper||||auto
+der Behelf|der||当座凌ぎ、その場しのぎ|aid, expedient|||
+das Einverständnis|das||了解事項、共同一致|consent, approval|||
+der Sekretär|der|幹事、書記、寫字檯、書記官|公設秘書、ライティングビューロー|secretary, bureau||||auto
+die Würde|die||有り難み、栄位|dignity, elevation|||
+die Erhabenheit|die|嶔|至高、荘厳|dignity, solemnity||||auto
+die Sicherung|die|保護手段、保護措施、保險裝置|可溶片、ジッヘル|securing, protection||||auto
+das Passiv|das||受動態、所相|passive|||
+die Gans|die|雁、獃頭鵝|鵞鳥|goose||||auto
+die Meile|die|哩|海里|mile||||auto
+die Achselhöhle|die|胳、腋、褃、腋窩|脇の下、腋窩|axillary, axilla||||auto
+der Priester|der|巫師、神父、神甫、祭司|供奉僧、名僧|priest||||auto
+die Steuer|die|稅、稅務、稅負、稅收情況|方向舵、税抜き|tax||||auto
+der Durchschnitt|der|均值、平均、一般水平|月平均、均し|mean, average||||auto
+der Effektivwert|der||実効値|mean|||
+der Durchschnittswert|der|均值、百分位數|平均値|mean, average||||auto
+der Mittelwert|der|均值、中間值、平均值、平均數|相加平均、実効値|mean, average||||auto
+die Unvermeidlichkeit|die|不可逃避、無法逃避之事|必定|inevitability||||auto
+die Nekrose|die|壞死|壊疽|necrosis, mortification||||auto
+die Flucht|die||とんずら、拐帯|escape, flight|||
+die Opposition|die|衝、野黨、在野黨|反対派、対日照|opposition||||auto
+der Kampf|der|搏、爭、征戰、搏鬥|白熱戦、内部闘争|fighting, fight||||auto
+das Entlaufen|das||出奔|escape|||
+der Widerstand|der|抗日、阻抗、電阻|猛反対、蟷螂の斧|opposition, stand||||auto
+der Einspruch|der|抗議、警告、停止支付的通知|オブジェクション、弁駁|opposition, appeal||||auto
+der Ausbruch|der|組塊化、多級組塊|特発、アウトブレイク|escape, eruption||||auto
+die Schlägerei|die||腕力沙汰|fight|||
+der Überlauf|der|涔|溢れ、桁あふれ|escape, overrun||||auto
+die Auflösung|die|結論、解法、分辨率、清晰度|高精細、ハイレゾ|solution, dissolution||||auto
+die Problemlösung|die||問題解決|solution|||
+der Lösungsweg|der|解決方向|解決法、解法|solution||||auto
+die Ansprache|die|演說、演講、祝詞、致辭|所信表明演説|speech, address||||auto
+die Jugend|die|幼年、青年、年輕一代|弱齢、青春時代|youth, boyhood||||auto
+der Jüngling|der|十多歲、年幼者|若衆、若輩|youth, teenager||||auto
+die Jugendzeit|die|少年時代|青年時代、グリーンエージ|youth, adolescence||||auto
+das Karbol|das||石炭酸|carbolic|||
+der Anwendungszweck|der|應用目|使用目的|purpose||||auto
+die Zielstrebigkeit|die|針對性、雄心壯志|一筋道|purpose, determination||||auto
+die Entschlusskraft|die||決断力|purpose, initiative|||
+die Spannung|die|應力、懸唸、懸疑、敵對關係|付勢、印加電圧|tone, tension||||auto
+der Träger|der|介體、媒介、挑夫、雜工|担体、保持者|tone, support||||auto
+der Farbton|der|濃淡、色相|色目|tone, hue||||auto
+der Tonfall|der|語調|五音、語調|tone, intonation||||auto
+die Tonart|die|樂音|イオニア旋法、エオリア旋法|tone, key||||auto
+die Tönung|die|輕染|無着色|tone, hue||||auto
+das Kapitell|das||柱頭|capital|||
+das Kapital|das|價本、資本|不変資本、不良資産|capital, mileage||||auto
+das Studierzimmer|das||自習室、明窓浄机|study|||
+die Majuskel|die||頭字|capital, cap|||
+die Untersuchung|die|化驗、測試、試金、尋找信息|代診、体格検査|study, examination||||auto
+die Analyse|die|分析、測試|分析試験、動的解析|study, review||||auto
+das Studieren|das||学修|study|||
+das Arbeitszimmer|das|書房|仕事部屋、勉強部屋|study||||auto
+der Großbuchstabe|der||キャピタルレター、親文字|capital, cap|||
+das Studium|das|隨筆、大學學習、科學研究|猛勉強、研学|Studies, study||||auto
+die Studie|die|草圖、調研、隨筆、大學學習|臨床研究、臨床試験|study, review||||auto
+die Hauptstadt|die|京、都、國都、首都|お膝元、京師|capital, metropolis||||auto
+die Trennungslinie|die|隔離線|分け目|bound, boundary||||auto
+der Sprung|der|桶、主將、分枝、略過|スキップ、飛び越し|bound, throw||||auto
+die Schranke|die|倪、競技場地|開閉機、下界|bound, gate||||auto
+der Geruch|der|味、氣、氣味|余臭、異香|smell, smack||||auto
+das Hemd|das|衫|開襟シャツ、オープンシャツ|shirt||||auto
+das Verlagshaus|das||出版屋|press, publisher|||
+die Presse|die|書社、壓制機|報道関係者、言論界|press||||auto
+der Vorderkopf|der||前頭部|forehead, melon|||
+der Oberschenkel|der|髀、大腿|上腿|femur, thigh||||auto
+der Femur|der||腿節|femur|||
+die Einwanderung|die|移民、遷居|不法移民|immigration||||auto
+der Oberschenkelknochen|der|股骨|大腿骨|femur||||auto
+die Stirn|die|顙、前額、腦門、額頭|前額部、前額|forehead||||auto
+die Immigration|die|移入、遷入、遷居|イミグレーション|immigration||||auto
+die Melone|die|厚皮甜瓜、圓頂硬禮帽|山高帽、山高帽子|forehead, melon||||auto
+das Geschwader|das|中隊、聯隊、分遣隊、空軍大隊|戦隊|squadron, wing||||auto
+die Aktivität|die|活度、活性、行為、活動性|アサート、人間活動|activity||||auto
+die Betätigung|die||韻事|activity|||
+die Regsamkeit|die||敏活|activity|||
+der Zeitraum|der|時光流逝|一定期間、賞味期間|period, space||||auto
+die Zeitspanne|die|時期|中長期、短日月|period, interval||||auto
+der Zeitabschnitt|der||一期|period|||
+die Regel|die|規、榘尺、規章、通則|黄金律、例規|rule, period||||auto
+der Menstruationszyklus|der|月經|月経周期、発情周期|period||||auto
+die Grundfläche|die||坪数、建築面積|area|||
+die Zone|die|區、物流園區|亜温帯、南極帯|area, zone||||auto
+die Bemühung|die|力圖|企及、余計なお世話|effort, endeavour||||auto
+das Bemühen|das||勉励|effort, bid|||
+die Mühe|die|困難、艱難|ごね得、無駄骨|effort, trouble||||auto
+der Meister|der|工長、工頭、師傅、領班|老大家、範士|master, professional||||auto
+der Lehrmeister|der||師範代|master, teacher|||
+die Epidermis|die|表皮|渋皮、キューティクル|epidermis||||auto
+der Gesang|der|曲調、歌唱、歌手、歌謠|連吟、春歌|singing, song||||auto
+die Oberhaut|die|角質層|キューティクル、上っ皮|epidermis||||auto
+das Singen|das|辛根|奉唱、放歌|singing||||auto
+das Grün|das|綠葉、綠色植被|利休色、若草色|green||||auto
+der Grasplatz|der||グラスコート|green, lawn|||
+das Parlament|das|國會、議會|議会|parliament|Parlamente||
+die Abgeordnetenkammer|die|議會|下院議|parliament||||auto
+das Abgeordnetenhaus|das|眾議員、眾議院|当院|parliament||||auto
+das Becken|das|池、鈸、銅鈸、蓄水池|シンバル|pelvis, basin||||auto
+die Anatomie|die|解剖學|人体解剖学、比較解剖学|anatomy||||auto
+das Kinn|das|頦、頷、下巴|チン、ケツ顎|chin||||auto
+der Bekanntenkreis|der|熟人、朋友圈子|交際範囲、交友関係|connections, acquaintances||||auto
+das Gefolge|das|人從、侍從、扈從、行列|供回り、兵仗|suite, retinue||||auto
+die Serie|die|系序、連續劇|第一輯、帯ドラマ|series, run||||auto
+die Unternehmensgruppe|die||事業団|group|||
+die Gruppierung|die||右翼団体|group, array|||
+die Schule|die|校、黌、學派、杏壇|学び舎、志望校|group, school||||auto
+der Konzern|der|團體、集團、康採恩、聯合企業|コンツェルン|group||||auto
+der Erdboden|der||地べた、耕土|soil, ground|||
+der Untergrund|der|底土、下層土|地下組織、底土|ground, foundation||||auto
+der Ausblick|der|圖景、預示|一望千里、見渡し|view, outlook||||auto
+die Betrachtungsweise|die||化学上|view|||
+das Bild|das|像、圖像、畫兒、畫軸|活人画、あぶな絵|figure, view||||auto
+die Sicht|die|目光、視界、能見度|一面観、統一見解|view, sight||||auto
+der Bruch|der|隙、決裂、裂隙、布魯赫|仮分数、帯分数|fracture, fall||||auto
+die Gereiztheit|die|性急、鬧氣、神經質、神經過敏|癇性、隔靴掻痒|irritation, temper||||auto
+die Irritation|die|惱怒、惹人生氣的東西|苛立ち|irritation, confusion||||auto
+das Bügeleisen|das|熨斗|電気アイロン、鏝|iron||||auto
+das Eisen|das|鐵、含鐵|亜鉛鉄、溶銑|iron||||auto
+das Plätteisen|das||火のし|iron|||
+der Unterarm|der|前臂、腋下|下膊、前膊|forearm||||auto
+das Autofahren|das|汽車運輸、汽車駕駛|酔っ払い運転|driving||||auto
+die Verurteilung|die||断獄|conviction, condemnation|||
+der Vorderarm|der||前腕|forearm|||
+die Eigenschaft|die|形狀、性狀|移行性、獲得形質|property, quality||||auto
+die Besitzung|die||御料、所領|property, possession|||
+der Grundbesitz|der||所有地、地|property|||
+die Länge|die|延續、長度|可変長、固定長|length, len||||auto
+die Fülle|die||充塞|wealth, plenty|||
+der Wohlstand|der|小康、興旺|福徳円満、富有|wealth, prosperity||||auto
+das Vertragswerk|das||約定書|conventions, treaties|||
+der Reibach|der||大儲け|profits|||
+der Purpur|der|紫紅色|紫紅色|purple|通常無複數||
+die Erscheinung|die|儀、吉斯、姿容、派頭|珍現象、心霊現象|appearance, occurrence||||auto
+die Optik|die|光學、光學系統|補償光学、幾何光学|appearance||||auto
+die Doppelseite|die|雙頁跨欄|センタースプレッド|spread||||auto
+die Streuung|die||散り散り、ばらつき|spread, dissemination|||
+die Spannweite|die|振幅、極差、跨度|径間、翼スパン|spread, range||||auto
+die Ausbreitung|die|蔓延|弥漫、伸張|spread, spreading||||auto
+die Verbreitung|die|散佈、散播、分佈情況|普及率、喧伝|spread, spreading||||auto
+das Spektrum|das|譜、頻譜|スペクトラム、連続スペクトル|spread, spectrum||||auto
+die Flügelspannweite|die|翼展|翼スパン、翼幅|spread, span||||auto
+die Spanne|die||径間|spread, span|||
+der Aufstrich|der|上弓、散佈、蔓延|上げ弓|spread, paste||||auto
+die Verteilung|die|分佈、分佈狀況|垂直分布、水平分布|spread, spreading||||auto
+die Dispersion|die|分散、彌散、消散、色散作用|ばらつき|spread, scatter||||auto
+die Schnelligkeit|die|快速|勁捷、敏捷|rapidity, speed||||auto
+die Kunst|die|埶、美術、藝術、藝術品|アルス、アール|art, craft||||auto
+die Karambolage|die|猛撞|キャノン|kiss, collision||||auto
+die Krankheit|die|瘓|先天病、医原病|illness, sickness||||auto
+der Kuss|der|吻、接吻、親吻|ベーゼ、口付け|kiss||||auto
+die Wiederholung|die|再取、重做、重述、再說一遍|アゲーン、復唱|repeating, repeat||||auto
+die Hüfte|die|髖骨|柳腰、細腰|hip, coxa||||auto
+die Zügigkeit|die||神速|rapidity, swiftness|||
+die Wertigkeit|die|价、價值|原子価、高品位|significance||||auto
+die Fassung|die|作品、文本、文稿、鎮定|修正版、ソケット|cut, edition||||auto
+der Einschnitt|der|休止、凹口、暫停|刻み目、切り目|cut, incision||||auto
+der Schnitt|der|階、剪輯、截痕、鋸齒狀|サンクチュール、イタリアンカット|cut, incision||||auto
+der Hieb|der|夾、割紋|一打ち|cut, blow||||auto
+der Durchstich|der||切通し、開削|cut|||
+die Reduzierung|die||逓減、リデュース|cut, reduction|||
+das Einschneiden|das||鏤刻|cut, incision|||
+die Schnittwunde|die|刀傷|切創|cut||||auto
+das Teilstück|das||付属物|cut, section|||
+die Körperhaltung|die|體態|前傾姿勢、半身|carriage, posture||||auto
+die Pose|die|身段|大見得|carriage, pose||||auto
+die Kutsche|die|輿、走車|箱馬車|carriage||||auto
+der Pfad|der|小徑、小路、小道、路徑|クリティカルパス、フルパス|path, trail||||auto
+der Verband|der|格、社團、繃帶|仮繃帯、講|dressing, formation||||auto
+das Zusammenstellen|das||一まとめ、キュレーション|formation, forming|||
+die Entstehung|die|興起、起源|自然発生、創生|formation, genesis||||auto
+die Aufstellung|die|布陣、推舉、提名、立起|奉安、隊形|formation, nomination||||auto
+die Gestaltung|die||リリシズム、アーバンデザイン|formation, arrangement|||
+die Formation|die|要素的結構|群系、網様体|formation||||auto
+die Gliederung|die||分節|formation, structure|||
+das Fieber|das|觱、熱病|出血熱、リウマチ熱|fever, pyrexia||||auto
+die Erwähnung|die|提到、提起、敘述、談到|前掲、後述|mention||||auto
+das Fläschchen|das|小瓶、長頸瓶、任何瓶狀容器|小瓶|bottle, flask||||auto
+die Flasche|die|瓶子|角瓶、ライデン瓶|bottle, flask||||auto
+der Sommer|der|夏、夏季|昨夏、来夏|summer||||auto
+die Verengung|die||狭窄、括れ|narrow, throat|||
+die Einschnürung|die||括れ|narrow, pinch|||
+die Gesetzgebung|die|三讀、立法|律法|legislation||||auto
+der Maßstab|der|比例、碼尺、規章、比例標準|国際規模、大仕掛け|rule, standard||||auto
+die Vorschrift|die|戒律、準則、誡命|条規、戒|rule, regulation||||auto
+die Bestimmung|die|子句、條例、用意、達摩|準則、充用|rule, regulation||||auto
+der Rapport|der||復命|report|||
+der Knall|der||ガツン、ずどん|report, bang|||
+der Zeitungsbericht|der|新聞報道|捏造記事、新聞報道|report||||auto
+der Minister|der|卿、大臣、宰輔、尙傳|主務大臣、丞相|minister||||auto
+der Pfarrer|der|牧人|師|minister, pastor||||auto
+die Stoffart|die||ブロードクロス|material|||
+der Stoff|der|填塞、布料、衣料、題材|動物質、古切れ|material, substance||||auto
+das Myelom|das||骨髄腫、ミエローマ|myeloma|||
+das Gros|das||グロス|gross, majority|||
+das Kanada|das|加拿大|日加|Canada||||auto
+die Mitternacht|die|午夜、半夜、夜半、子夜|夜々中、半夜|midnight||||auto
+die Massage|die|揉、折枝、按摩|揉み療治|massage||||auto
+die Abwesenheit|die||不参、公欠|absence|||
+das Nichtvorhandensein|das||無き|absence|||
+die Geistesabwesenheit|die|走神、精神不集中|上の空、放心状態|absence||||auto
+der Notstand|der|應急狀態|緊急避難、非常事態|necessity||||auto
+die Not|die|危、艱、困苦、急迫|貧苦、困苦|necessity, misery||||auto
+das Gesuch|das|懇求、申請書、書面申請|禀請|prayer, motion||||auto
+die Geste|die|勢子、姿態、手勢|ゼスチュア、手真似|gesture||||auto
+die Gebärde|die||手真似、思い入れ|gesture|||
+die Treppe|die|樓梯、樓梯間|階、梯子段|step, stairs||||auto
+der Schritt|der|履、武、襠、步調|半歩、大股|pas, step||||auto
+das Trittbrett|das|走板、腳踏板|踏み段、上がり段|step, footboard||||auto
+das Schlafzimmer|das|寢、眠、睡、睡房|寝間、居間兼寝室|bedroom||||auto
+die Tatkraft|die||実行力、行動力|energy, push|||
+das Pärchen|das|兩口兒|対子、バカップル|couple, pair||||auto
+der Rohentwurf|der||クロッキー|rough|||
+das Tanzen|das||手踊り|dancing|||
+das Paar|das|雙|好一対、ワーキングカップル|couple, pair||||auto
+die Energie|die|精力、能量|活動力、代替エネルギー|energy||||auto
+die Sensation|die|感覺能力、知覺作用|特ダネ|sensation||||auto
+die Routine|die|熟練、日常習慣|御定まり、お決まり|practice, experience||||auto
+die Praxis|die|實証、實踐、診所、診療室|整骨院、手慣らし|practice, experience||||auto
+der Hang|der|杭、汻、癮、上癮|急斜面、急な坂|leaning, tendency||||auto
+die Tendenz|die|傾向、勢頭、趨勢|復古調、インフレ傾向|leaning, tendency||||auto
+der Trend|der|傾向、潮流、走向、趨勢|気運、じり高|tendency, trend||||auto
+der Zwischenraum|der|空隙、間隔、間隙|空き間、相中|distance, play||||auto
+die Ferne|die|遙遠、遠國、遙遠的過去將來|悠遠、宏遠|distance||||auto
+der Abstand|der|差距、間距、巨大差異、時間差異|技術格差、途切れ途切れ|distance, interval||||auto
+die Distanz|die|距|飛距離、咫尺|distance, detachment||||auto
+die Resonanz|die|共振、共鳴、諧振、共振態|レゾナンス、共振|reaction, response||||auto
+der Rückstoß|der||反跳、後座|reaction, recoil|||
+das Ansprechen|das||声かけ|reaction, response|||
+die Wut|die|憤怒、怒火|怒り|anger|通常無複數||
+der Ärger|der|惱火|後腐れ、勃然|vexation, anger||||auto
+der Zorn|der|奭、忿怒|公憤、余憤|anger, wrath||||auto
+die Reform|die|改革、維新|政治改革、統廃合|reform, reformation||||auto
+das Kaiserreich|das||ローマ帝国、大日本帝国|empire|||
+das Kaisertum|das||ラテン帝国、エンパイア|empire|||
+das Imperium|das|統治權|エンパイア|empire||||auto
+das Reich|das|境界、太業、王國、賴希|第三帝国、オスマン帝国|empire, realm||||auto
+der Lehm|der|堇、壚、壤土、粘土|ローム層|clay, loam||||auto
+die Wirtschaft|die|經濟區、經濟體系|商経、地域経済|industry, economy||||auto
+die Industrie|die||加工業、製造業|industry, manufacture|||
+die Emsigkeit|die|勤勉|汲々|industry||||auto
+die Betriebszeit|die|順時、作業時間、開機時間、可使用時間|動作時間|duty||||auto
+der Fleiß|der|刻苦、勤勉|刻苦、刻苦勉励|industry||||auto
+die Strebsamkeit|die||黽勉|industry|||
+die Gepflogenheit|die|慣例|例|practice, habit||||auto
+die Übung|die|演練、練習|反復練習、練習不足|practice, exercise||||auto
+der Streckenabschnitt|der||保線区|leg, stage|||
+die Kathete|die|直角邊|隣辺|leg||||auto
+der Schlegel|der|鼓槌、雞大腿|髀肉|leg, hammer||||auto
+die Teilstrecke|die||線分、一区|leg, stage|||
+die Etappe|die|階段、單足跳、時間段、空間段|兵站、兵站部|leg, stage||||auto
+die Keule|die|木棍、棍棒|棍棒、メイス|leg, club||||auto
+die Affäre|die|縡|醜行、アバンチュール|affair||||auto
+der Skandal|der|醜聞|醜行、醜名|affair, scandal||||auto
+die Liebesaffäre|die|外遇、情事、緋聞、談情說愛|艶種、ラブアフェア|affair||||auto
+die Liaison|die|聯誦|リエゾン、連音|affair||||auto
+die Liebschaft|die|戀情、風流韻事|恋愛関係|love affair|Liebschaften||
+das Liebesverhältnis|das||朝雲暮雨、道ならぬ恋|affair|||
+das Weinen|das|哭|嘘泣き、夜泣き|crying, weeping||||auto
+der Hunger|der|飢餓|空き腹、腹ペコ|hunger, craving||||auto
+die Vergiftung|die|中毒|薬殺|poisoning, intoxication||||auto
+das Lumen|das|流明|内腔|lumen||||auto
+die Kaiserin|die|后、皇、帝后、皇后|皇后宮、中宮|empress||||auto
+das Heilmittel|das||即効薬、治療薬|cure, remedy|||
+der Schädel|der|顱、髑、頭蓋、頭骨|頭の鉢、頭蓋|skull, cranium||||auto
+der Totenkopf|der||髑髏、人頭|skull|||
+die Hirnschale|die|腦殻|頭の鉢、頭蓋骨|skull||||auto
+der Totenschädel|der||髑髏、人頭|skull|||
+die Schauspielerei|die||芝居気、アクティング|acting, pretence|||
+das Schauspiel|das|戲、公開展示|演技派、緞帳芝居|acting, spectacle||||auto
+das Laster|das||悪行、悪癖|vice|||
+die Untugend|die||不徳義、弊習|vice|||
+die Rezeption|die|接待區、旅館接待處、旅館服務臺|インフォ|reception, adoption||||auto
+der Sturz|der|下臺、過梁|キャンバー、落ち込み|fall, drop||||auto
+der Abfluss|der|渠、竇、外流、流出物|排液、捌け|fall, discharge||||auto
+der Absturz|der|墜毀、摔災|墜死、がた落ち|fall, drop||||auto
+das Einfallen|das||面窶れ、想到|fall, incline|||
+das Dossier|das|卷宗、案卷卷宗|一件書類|account, file||||auto
+die Schilderung|die||心理描写、描出|account, description|||
+das Depot|das||保管場所、デポー|account, portfolio|||
+der Herrscher|der|君主|支配者、仁君|sovereign, ruler||||auto
+der Landesherr|der||国主、国守|sovereign|||
+der Monarch|der|辟、元首、君主、大王蝶|人君、大君|sovereign, monarch||||auto
+der Souverän|der|統治者|主権者、統治者|sovereign, voters||||auto
+der Landesfürst|der||一国一城の主|sovereign|||
+die Scholle|die|魚鰨、歐蝶魚、比目魚類|鰈|soil, raft||||auto
+das Ohr|das|耳、耳朵|口耳、イヤ|hearing, ear||||auto
+die Anhörung|die|旁聽、聽力、聽取、聽證|広聴、審尋|hearing||||auto
+das Gehör|das|听官、聽力|早耳、絶対音感|hearing, ear||||auto
+das Hearing|das||公開ヒアリング、広聴|hearing|||
+der Fußboden|der|地板|高床、フリーアクセスフロア|sole, floor||||auto
+die Schuhsohle|die||靴底|sole|||
+die Sohle|die|足底、鞋底|底革、どん底|sole, floor||||auto
+das Atmen|das||息の下、片息|breathing, respiration|||
+der Spielplan|der|儲備、曲目、演奏名單、演奏目錄|演奏曲目|program, repertoire||||auto
+die Vermietung|die||賃貸し|letting, hiring|||
+der Magen|der|胃|胃の腑、すきっ腹|stomach||||auto
+das Programm|das||予定表、次第書き|program|||
+die Innenseite|die|內側、內頁、心紙、里邊|庫内|inside||||auto
+die Atmung|die||無気呼吸、内呼吸|breathing, respiration|||
+der Dummkopf|der|痴、傻冒、傻瓜、傻蛋|頓痴気、フール|stupid, fool||||auto
+der Blödmann|der|壞家伙|能無し|stupid, spastic||||auto
+die Ziffer|die|位數|算用数字、ローマ数字|figure, digit||||auto
+die Figur|die|角色、身材、體型|やせ型、八頭身|figure, frame||||auto
+der Eingriff|der|插手鬥|外科手術、侵襲|operation, surgery||||auto
+der Arbeitsablauf|der|工作流|作業手順、ワークフロー|operation||||auto
+die Operation|die|事項、交易、手術|単項演算、施術|operation, surgery||||auto
+die Courage|die||肝っ魂|strength, courage|||
+die Festigkeit|die|毅力、堅固性、耐墨水性|不壊、牢乎|strength, resistance||||auto
+der Schneid|der||勇気凛々、胆力|strength, courage|||
+die Heftigkeit|die||熾烈、奮迅|strength, violence|||
+die Standfestigkeit|die||粘り腰、不撓不屈|strength, stability|||
+die Zähigkeit|die|韌性、黏稠度|靱性、タフネス|strength, stiffness||||auto
+die Feldstärke|die|作戰能力|磁界強度|strength||||auto
+die Besichtigung|die|巡回、視察、正式檢查|内検、内覧|visit, review||||auto
+der Besuch|der|上門、來訪、探訪、旅居|お越し、入館|visit, visitation||||auto
+die Quote|die|限額|クォウト、クウォート|share, proportion||||auto
+das Mobiliar|das||家什、家具調度|furniture|||
+der Liebhaber|der|控、情郎、傾慕者、求愛者|二枚目半、芸の虫|lover, fan||||auto
+die Ironie|die|反諷、諷刺、反語法|アイロニー、反語|irony||||auto
+die Gleichgültigkeit|die|漠視、不重視、不感興趣、漫不經心|平気の平左、無頓着|indifference, apathy||||auto
+die Huld|die||愛玩|favour|||
+das Königreich|das|界別|連合王国、大英帝国|kingdom, realm||||auto
+der Thron|der|位、阼、丹陛、大寳|御座所、玉座|throne||||auto
+das Italien|das|意大利、義大利|日伊、伊|Italy||||auto
+der Becher|der|不倒翁、大口杯、貝歇爾、馬克杯|組み杯、コップ座|Cup, cup||||auto
+die Einzelhaft|die||独房監禁、独居房|solitary|||
+der Neffe|der|侄、甥、阮、侄子|甥っ子、甥御|nephew||||auto
+die Armut|die||素寒貧、金欠病|poverty, privation|||
+der Schimmer|der||微光、一縷|glances, ray|||
+das Indien|das|印度、天竺、西天、身毒|唐天竺、天竺|India||||auto
+die Mehrheit|die|大多數、大部份|安定多数、賛成多数|majority, plurality||||auto
+die Majorität|die|大部份|マジョリティー、多数派|majority||||auto
+der Hohlraum|der|窿、凹洞|内腔、鬆|sinus, cavity||||auto
+das Prinzip|das|原理|大原則、総花主義|principle||||auto
+der Sinus|der|竇、正弦|正弦、静脈洞|sinus||||auto
+die Noten|die||曲譜、音譜|music, score|||
+die Musik|die|樂、籟、頀、曲子|古典音楽、唐楽|music||||auto
+die Höhle|die|坈、堀、屇、岫|海食洞、岩窟|sinus, cavity||||auto
+das Wetter|das|氣、魯爾河畔韋特|上天気、好天気|weather||||auto
+der Wundstarrkrampf|der||破傷風|tetanus|||
+der Engel|der|琪、仙女、天使、安琪兒|堕天使、アンジョ|angel||||auto
+der Tetanus|der||破傷風|tetanus|||
+das Unheil|das|浩劫、不幸和罪惡之源|大厄、厄難|harm, calamity||||auto
+das Gebet|das|禱、祈禱|勅願、発願|prayer, supplication||||auto
+die Schwärze|die|黑暗|黒み|darkness||||auto
+die Marinade|die|滷味、鹵汁、調味蔣、醃泡汁|マリネ、マリネード|dressing||||auto
+die Salatsoße|die|沙律醬|サラドレ、サラダドレッシング|dressing||||auto
+das Salatdressing|das||サラダドレッシング|dressing|||
+die Ausrüstung|die|備、設備|重装備、付属品|dressing, finish||||auto
+das Vordach|das||小屋根、庇|porch, canopy|||
+die Vorhalle|die|前庭、前廳、門廳|車寄せ|porch, vestibule||||auto
+das Beweismaterial|das|證明材料|事迹、証拠品|evidence||||auto
+das Beweismittel|das|證據|罪証、証拠品|evidence||||auto
+der Held|der|英雄、豪俠、豪傑|老雄、快男児|hero||||auto
+die Perspektive|die|視角、透視、遠景、先見之明|パースペクティブ、一生面|aspect, angle||||auto
+der Gesichtspunkt|der|見地|立脚地、立脚点|aspect, viewpoint||||auto
+der Haushalt|der|用、家人、家務、家政|女所帯、貧乏所帯|household, budget||||auto
+die Versprechung|die||空約束|promise|||
+der Diener|der|价、佣、使、俑|供待ち、奉仕者|slave, servant||||auto
+der Kuli|der|下僚、奴隸、苦力、原子筆|人夫、役夫|slave, pen||||auto
+der Januar|der|1月、一月、正月、一月份|一月、元三|January||||auto
+die Kindheit|die|幼時、童年、童年期|幼児期、小さい頃|childhood, infancy||||auto
+die Überlegung|die|審議、熟思、深思熟慮|一分別、凝議|reasoning, observation||||auto
+der Jänner|der|一月|太郎月|January||||auto
+die Verursachung|die||誘起、招来|causing, causation|||
+die Vergrößerung|die|倍率、擴編、放大倍數|倍旧、エンラージメント|enlargement, augment||||auto
+die Erweiterung|die|延期、擴張|拡張子、散大|enlargement, expansion||||auto
+das Stanzen|das||打ち抜き|pressing|||
+die Zugehörigkeit|die|歸屬、成員資格、會員資格|属|belonging, allegiance||||auto
+die Geldwirtschaft|die||貨幣経済|finance|||
+der Kadett|der||候補生、練習生|cadet|||
+die Grausamkeit|die|冷酷、刻毒、酷刑、殘酷行為|残忍性、惨烈|cruelty, ferocity||||auto
+das Lymphgefäß|das|淋巴系統|リンパ管|lymphatic||||auto
+die Embolie|die|閏、加閏日|塞栓症、塞栓|embolism||||auto
+die Rachitis|die|佝、疳、佝偻病症|佝僂病、佝僂|rickets||||auto
+der Komplex|der|情結、建築群、複合體|複素、錯体|complex, compound||||auto
+der Hass|der|仇、忿、恨、冤仇|恩讐、憎さ|hatred, hate||||auto
+der Wasserfall|der|瀑、懸泉、瀑布|女滝、瀑布|Falls||||auto
+das Gewissen|das|人心、良心|善心、誠心誠意|conscience||||auto
+das Nagetier|das||齧歯目、齧歯類|rodent|||
+die Umwandlung|die|轉化|急転換、コンヴァート|change, alteration||||auto
+das Kleingeld|das|零的、零錢、零用金、零票兒|バラ銭、銭ころ|change||||auto
+der Wechsel|der|交替、更迭|千変万化、短期手形|change, transition||||auto
+die Änderung|die|變乾|再変、台替わり|change, amendment||||auto
+das Wechselgeld|das|零錢|返し|change||||auto
+die Achtung|die|不敬、失禮、要注意|敬い、名望|regard, respect||||auto
+die Wertschätzung|die||審美、崇敬|regard, esteem|||
+die Hochachtung|die|敬意|崇敬、敬慕|regard, respect||||auto
+die Situation|die|事態、局勢、情勢、情境|ばつ、国際情勢|situation||||auto
+der Sachverhalt|der|真相、實施情況|調査結果、所記|situation||||auto
+der Bach|der|川、浜、涓、淶|遣り水、いささ川|stream, brook||||auto
+der Wasserlauf|der|水道|曲水|stream||||auto
+die Problemstellung|die||問題提起|problem|||
+die Peitsche|die|鞭、鞭子|飴と鞭、鞭|whip||||auto
+der Dezember|der|12月、十二月|旧臘|December||||auto
+das Gras|das|蕘|緑草、干し草|grass||||auto
+der Juli|der|7月、七月、七月份|パリ祭|July||||auto
+der Strahl|der|噴射、光亮度|輻射線、異常光線|ray, jet||||auto
+die Tierhaut|die||粗皮|hide|||
+die Zellulitis|die||蜂窩織炎、セルライト|cellulitis|||
+die Überlappung|die||オーバラップ、ラップジョイント|shut, lap|||
+der Wunsch|der|願忘、願望|思うまま、本懐|desire, request||||auto
+der Drang|der|驅使|創作欲、疾風怒濤|desire, drive||||auto
+die Sehnsucht|die|留戀|哀慕、イッチ|desire, longing||||auto
+die Begierde|die|性慾、慾火、欲念、淫慾|渇愛、肉欲|desire, lust||||auto
+das Begehren|das||所望、欲心|desire, longing|||
+die Missbildung|die|殘廢、畸形、不成形、殘廢者|不具|deformity, freak||||auto
+das Serum|das|漿液|漿液|serum||||auto
+die Fürsorge|die||生活保護、面倒見|welfare, care|||
+die Wohlfahrt|die|康樂、福祉、慈善機構、社會經濟|民福、公共の福祉|welfare, charity||||auto
+die Deformation|die||塑性変形|deformity, strain|||
+das Immunserum|das||免疫血清|serum|||
+die Loge|die|廂、廂座|升席、特等席|lodge, box||||auto
+das Häuschen|das|寮、茅屋|草庵|lodge||||auto
+die Jagdhütte|die||狩り小屋|lodge|||
+der Zwiespalt|der|隙、內心衝突、心理矛盾|齟齬|conflict, dichotomy||||auto
+der Streit|der|碴、舋|大喧嘩、刃傷沙汰|conflict, dispute||||auto
+der Konflikt|der|衝突|武力戦、国際紛争|conflict||||auto
+der Zusammenstoß|der|觸碰事故|コリジョン、撞着|conflict, clash||||auto
+der Bestand|der|存量、股票、資產清單|永続性、海星|existence, holding||||auto
+das Dasein|das|實存、此在、存在物|現存在、自存|existence||||auto
+das Band|das|系、絃、襻、捲軸|風帯、じん帯|bonds, ties||||auto
+der Proviant|der||折り詰め、麪包|provisions|||
+die Bindung|die|捆綁、黏合|袋綴じ、不飽和結合|bonds, ties||||auto
+der Revolutionär|der|革命家|革命家|revolutionary||||auto
+die Verbundenheit|die|團結一致|不離|bonds, ties||||auto
+der Anblick|der||はた目、奇観|sight|||
+das Sehen|das|目力|明視、照覧|sight, vision||||auto
+das Visier|das|帽舌、後視、取景器|照尺、アイシェード|sight||||auto
+die Einsicht|die||後知恵、遅知恵|sense, examination|||
+das Mineralöl|das|礦物油|鉱物油、鉱油|oil||||auto
+der Affekt|der||押っ取り刀|affect|||
+die Kohle|die|炭、煤、煤炭|有煙炭、黒ダイヤ|coal, carbon||||auto
+die Fliege|die|蠅、烏蠅、領花|はえ座、小バエ|Fly, fly||||auto
+der Mexikaner|der|墨西哥人|メキシコ人|Mexican||||auto
+das Komitee|das|委員會|コミッティー、小委員会|committee, caucus||||auto
+das Fasten|das||絶食、物忌み|fast, fasting|||
+die Steinkohle|die|煙煤、石炭、石煤、石碳|無煙炭、玉石|coal||||auto
+die Geringschätzung|die|輕視、看不起|爾汝、没却|contempt, scorn||||auto
+die Verachtung|die|恨惡|侮り、蔑み|contempt, despise||||auto
+der Fly|der||犠牲フライ|Fly|||
+die Maschine|die|機|一台、仮想機械|machine, engine||||auto
+der Ausschuss|der|委員會、理事會、調解委員會|常置委員会、横綱審議委員会|committee, reject||||auto
+die Mexikanerin|die||メキシコ人|Mexican|||
+das Afrika|das|非、非洲、阿非利加洲|阿弗利加、暗黒大陸|Africa||||auto
+die Mechanik|die|力學、機械學、機械系統、機械部件|原子力学、古典力学|mechanics||||auto
+die Zehenspitze|die|腳尖、腳趾頭|指頭、足先|tiptoe||||auto
+das Verstecken|das||雲隠れ、ひた隠し|hiding|||
+das Chinesisch|das||支那語、白話|Chinese|||
+der Darm|der|腸|腸内|intestine, gut||||auto
+der Panamahut|der||パナマ帽|panama|||
+das Adenom|das||腺腫|adenoma|||
+der Kaffee|der|咖|ホットコーヒー、ウインナコーヒー|coffee||||auto
+das Schaf|das||シープ、亡羊|sheep|||
+die Kurve|die|凸輪|閉曲線、二次曲線|turn, bending||||auto
+der Schwung|der|搖動、搖晃、氣勢|クリスチャニア、闌|turn, enthusiasm||||auto
+die Wendung|die|翻轉、轉彎|一転機、反様|turn, phrase||||auto
+die Drehung|die|旋回、旋轉、迴旋|一捻り、急転回|turn, rotation||||auto
+die Windung|die|捲旋|コンヴォリューション、回旋|turn, thread||||auto
+die Biegung|die||撓み、屈曲|turn, bending|||
+die Holding|die|控投公司|持株会社|holding||||auto
+die Abhaltung|die||牽制|holding|||
+der Stab|der|人員、杆件|属僚、采|staff, stick||||auto
+das Liniensystem|das|五線譜|譜表|staff||||auto
+der Fahnenmast|der|旗竿、國旗杆|メインポール|staff, flagstaff||||auto
+die Dachgesellschaft|die||持株会社|holding|||
+das Personal|das|人事、人馬|制服組、余剰人員|staff, employees||||auto
+die Durchführung|die|交易、執行、實施、實行|ブッシング、励行|holding, development||||auto
+das Festhalten|das||ホールディング、ホールド|holding, arrest|||
+die Fahnenstange|die|旗杆、旗桿|旗竿、メインポール|staff, flagstaff||||auto
+die Holdinggesellschaft|die|持股公司、控股公司|持株会社|holding||||auto
+das Eck|das|角|隅っこ|corner||||auto
+der Eckball|der||コーナーキック|corner|||
+der Winkel|der|角、夾角、角度|一般角、同位角|corner, elbow||||auto
+der Ring|der|環、輪、圓環、小環|可換環、鐶|corner, ring||||auto
+der Eckstoß|der||コーナーキック|corner|||
+die Ecke|die|楞、陬、角點|稜角、隅っこ|corner, angle||||auto
+das Monopol|das|壟斷、專賣|専有権、壟断|corner, monopoly||||auto
+die Zuneigung|die|愛慕、親愛、感情歸屬|深い愛情、恋慕|affection, liking||||auto
+das Seufzen|das||青息|sigh|||
+der Seufzer|der|唶、嗟、嗟嘆、嘆息|長大息、嘆声|sigh||||auto
+die Tugend|die|德|俊徳、学徳|goodness, virtue||||auto
+das Laub|das|綠樹|グリーンリーフ、広葉|leaves, foliage||||auto
+die Regentschaft|die|攝政、攝政權、攝政統治、攝政統治區|大御代、摂政|reign, regency||||auto
+das Kraut|das|葒|草本、香草|leaves, herb||||auto
+der Kesselstein|der|水垢|湯垢、水垢|fur, scale||||auto
+die Verwaltungsabteilung|die||経理課、経理部|administration|||
+die Applikation|die|申請書、應用程式、油漆塗布、邏輯演算|アップリケ、アプリケーションプログラム|administration, application||||auto
+das Überbleibsel|das||後口、端物|leaving, survival|||
+das Ausscheiden|das||希望退職|leaving, departure|||
+der Rest|der|剩餘、遺物、餘式、餘數|余、余り物|leaving, tail||||auto
+der Überrest|der||余り物、残り物|leaving, relic|||
+der Abfall|der|廢、叛教、廢料、背教|放射性廃棄物、高レベル廃棄物|leaving, refuse||||auto
+der Seidenstoff|der||節織り、平絹|silk|||
+der Bauernhof|der|飼養場|中農|farm||||auto
+die Seide|die|絲、絲綢、綢段|八丈、本絹|silk||||auto
+die Währung|die|通貨、流通貨幣|仮想通貨、現地通貨|currency||||auto
+die Landwirtschaft|die|農事、農業、小農場、小農莊|有機農業、粗放農業|farm, agriculture||||auto
+die Schwankung|die|上下、漲落、不穩定|ばらつき、揺動|shaking, swaying||||auto
+die Erschütterung|die|戰慄、震動|ギョッ、振盪|shaking, agitation||||auto
+der Beschluss|der|裁定|衆議一決、断案|decision, ruling||||auto
+der Schacht|der|井筒、豎井、傾斜室、煤礦礦井|立坑、竪穴|shaft, trunk||||auto
+die Erkenntnis|die|審理、理解力、理性認識|ナレッジ、エピステーメー|knowledge, finding||||auto
+der Helm|der|兜、兜盔、兜鍪、頭盔|ノーヘル、メット|shaft, handle||||auto
+die Deichsel|die|轅、牽引杆|轅、梶棒|shaft||||auto
+der Fuchs|der|狐狸|狸親父、九尾の狐|fox, Fox||||auto
+das Stirnrunzeln|das||一顰一笑、顰蹙|frown|||
+die Erinnerung|die|回憶、記憶、識記、追思|拳々服膺、うろ覚え|recollection, memory||||auto
+der Reis|der|米、稻屬|お焦げ、タイ米|rice||||auto
+das Opium|das|煙、大煙、阿片、鴉片|オピウム、阿片|opium||||auto
+der Beugemuskel|der|屈肌|屈筋|flexor||||auto
+der Hügel|der|小山、山岡|急坂、耳塚|hill, barrow||||auto
+die Sprungschanze|die||シャンツェ|hill|||
+die Vermehrung|die|增殖|加増|increase, aggrandizement||||auto
+die Verwunderung|die||驚倒、一驚|wonder, astonishment|||
+die Sutur|die||縫合|suture|||
+die Kultur|die|文化、細菌培養基|異文化、物質文化|culture||||auto
+die Urkunde|die|券、契據、文契、証件|認定証、ディプロマ|deed, instrument||||auto
+das Wunder|das|奇事、奇景、奇聞、奇觀|神変、霊異|wonder, miracle||||auto
+die Achse|die|樞、軸、數軸、樞軸|斜交軸、一軸|axis||||auto
+das Schlachtfeld|das|戰地、疆場|古戦場、軍の庭|battlefield, battleground||||auto
+der Häftling|der|囚、囚犯、被捕者|女囚、縄付き|prisoner||||auto
+der Gefangener|der||俘囚、抑留者|prisoner, captive|||
+der Betreff|der|主題|件名|subject||||auto
+die Versuchsperson|die||試験台、実験台|subject|||
+der Untertan|der|主詞、議題|乱臣、功臣|subject||||auto
+das Subjekt|das|主旨、主語|主辞、主部|subject||||auto
+der Bäcker|der|面點師、麵包師、麵包工人、麵包師傅|パン屋|baker||||auto
+die Substanz|die||混入物、灰白質|substance|||
+der Witz|der|笑話|落とし話、駄洒落|laugh, joke||||auto
+die Schönheit|die|姿、俊俏、天仙、美人|内容美、女性美|beauty, belle||||auto
+der Spaß|der||嘘っこ、戯け口|laugh, fun|||
+der Bursche|der|家伙|タフガイ、兄い|lad, guy||||auto
+der Page|der||小姓、茶坊主|page|||
+die Ausbesserung|die||切り貼り、弥縫|repair|||
+der Ausgangspunkt|der|起點、出發點|同源、始点|origin, base||||auto
+die Reparatur|die|帄、維修|修理中、修補|repair||||auto
+die Nacherfüllung|die||追完|repair|||
+der Vorraum|der|前廳、門廳|前室|anteroom, hall||||auto
+der Blinker|der|閃光燈|信号手、方向指示器|spoon, indicator||||auto
+der Federball|der|毽|羽子、シャトルコック|bird, birdie||||auto
+die Leiste|die|條、導板條|鼠径部、鼠蹊|groin, band||||auto
+der Vogel|der|禽、鳥、鳥兒|バード、浮寝鳥|bird||||auto
+das Vorzimmer|das||次の間、秘書室|anteroom, hall|||
+der Löffel|der|匕、匙、鍉、一匙|散り蓮華|spoon, bucket||||auto
+die Blume|die|花兒|水中花、野の花|nose, flower||||auto
+der Bug|der|艏、艗、機頭、船頭|バウ、艦首|nose, bows||||auto
+der Sporn|der|馬刺|蹴爪、距|nose, spur||||auto
+die Nase|die|鼻、端面、鼻子|あぐら鼻、鼻づまり|nose||||auto
+das Wachs|das|蠟|白蝋、木蝋|wax||||auto
+der Trab|der||だく足、軽速歩|trot|||
+die Ermittlung|die|偵探、偵訊、弄清、決斷力|詮索、捜査線|establishing, inquiry||||auto
+der Keller|der|窌、窖、地下室、地窨子|穴蔵、室|cellar||||auto
+das Kinderzimmer|das|兒童間|子供部屋|nursery||||auto
+die Diphtherie|die|白喉|ジフテリア|diphtheria||||auto
+die Vorsehung|die|大鈞、天機、氣數|天意、配剤|providence||||auto
+die Lenkung|die|駕駛、轉向器、轉向機構|ステアリング|leadership, control||||auto
+die Führerschaft|die||嚮導|leadership|||
+die Aufklärung|die|破案|啓蒙主義、索敵|explanation, education||||auto
+das Anheben|das||吊り上げ|raising, emphasis|||
+die Reichweite|die|蔇、作用半徑、有效距離、續航裡程|手回り、航続力|reach, range||||auto
+der Einflussbereich|der|作用範圍、影響範圍|影響圏|reach||||auto
+die Gewandtheit|die|敏捷|滑脱、至妙|readiness, address||||auto
+die Adresse|die|地址|住所氏名、実アドレス|address||||auto
+die Anschrift|die||名宛、上書き|address|||
+die Auseinandersetzung|die|矛盾、解說、深入研究、激烈爭論|争訟、法廷闘争|struggle, controversy||||auto
+die Schleppe|die|拖裙|お引き摺り、トレイン|train||||auto
+die Karawane|die|旅行隊|隊商|train, caravan||||auto
+der Korridor|der||渡殿、歩廊|corridor, passage|||
+die Landpomeranze|die||山出し、田舎っ兵衛|provincial, rustic|||
+die Leidenschaft|die|用情|多情多感、情火|passion, zest||||auto
+das Nahrungsmittel|das||保存食、塩干し|food, nourishment|||
+das Fressen|das||捕食、摂食|food|||
+das Lebensmittel|das|口實、副食品|射込み、滋養物|food||||auto
+die Nahrung|die|營養品|精進物、自然食|food, nourishment||||auto
+die Lasche|die|連接板|襠|tongue, flap||||auto
+die Zunge|die|舌|舌鋒、三寸の舌|tongue, reed||||auto
+die Landzunge|die|岬、海角|砂嘴|tongue, spit||||auto
+die Niederlage|die|敗|再敗、敗亡|defeat, beating||||auto
+der Unbekannter|der||無名氏、失名氏|stranger|||
+der Ortsfremder|der||旅がらす|stranger|||
+der Fremder|der||異国人、路傍の人|stranger, alien|||
+die Ablehnung|die|下傾|断捨離、峻拒|defeat, refusal||||auto
+der Kandidat|der|候選、候選人、競技者、畢業考生|候補者、及第者|candidate, prospect||||auto
+der Vorzug|der|優點、優越性|特恵、一得|virtue, benefit||||auto
+die Wirksamkeit|die|效、靈驗|即効性、実効性|virtue, efficacy||||auto
+der Innenraum|der||房中|interior|||
+der Bewerber|der|應聘者、求婚者、求職者、申請人|なり手、志望者|candidate, applicant||||auto
+der Anwärter|der||有力候補|candidate, hopeful|||
+die Papula|die||丘疹|tubercle, nodule|||
+die Papel|die||丘疹|tubercle, mole|||
+das Knötchen|das|疣、小瘤、小結節|毛玉|tubercle, mole||||auto
+die Bahnstrecke|die|鐵軌、鐵道|赤字路線|line||||auto
+die Grenzlinie|die|界線|分界線、国境線|line, boundary||||auto
+die Richtschnur|die|正鵠、準繩|カノン、キャノン|line, guide||||auto
+die Runzel|die|皺紋|皺くちゃ|line, wrinkle||||auto
+die Linie|die|線、路線、特征線|上昇線、共同線|line, curve||||auto
+die Schnur|die|細繩、繩子、較細的繩|細引き、組み糸|line, cord||||auto
+der Strich|der|劃、線|条痕、筆太|line, stroke||||auto
+die Furche|die|畼|畝間|line, groove||||auto
+die Schlange|die|蛇、龍|蛇座、白蛇|snake, line||||auto
+die Falte|die|縐、褶|折り山、畳みじわ|line, fold||||auto
+die Zeile|die|區、紋、行列|前行、同行|line, row||||auto
+die Menschenschlange|die||長蛇|line, file|||
+die Nichte|die|倩、姪、姪女、甥女|姪っ子、令姪|niece||||auto
+die Phalanx|die|方陣|方陣、趾骨|phalanx, array||||auto
+der Sonnenschein|der|陽光|日光菩薩、朝日影|sunshine||||auto
+die Fastenzeit|die|四旬期、大齋期、封齋期|受難節、レント|Lent||||auto
+der Wurf|der||悪送球、健投|shy, throw|||
+die Niere|die|腎、腎臟、腰子|腎|kidney||||auto
+die Charis|die||カリス|Grace|||
+das Paraffin|das|石蠟|石蝋、パラフィン|paraffin||||auto
+das Achtel|das||八分目|eighth|||
+die Monarchie|die|王國、君主制、君主國、君主政治|君主制、君主政体|monarchy||||auto
+das Museum|das|博劇院、博物院、博物館|自然史博物館、歴史博物館|museum||||auto
+das Maximum|das|峰|極大、マキシマム|maximum, crest||||auto
+der Samowar|der||サモワール|samovar|||
+der Stiefvater|der|繼父|異父、継父|stepfather||||auto
+der Typhus|der|傷寒|腸チフス|typhoid, typhus||||auto
+die Muskete|die||マスケット銃、種子島|musketry, musket|||
+das Dekret|das|旨意|御沙汰|decree, fiat||||auto
+das Japan|das|倭國、日本、東洋、日本國|日の本、日本国|Japan||||auto
+das Gebäck|das|糒|甘食、焼き菓子|bread, cakes||||auto
+das Brot|das|生計、麵包|日々の糧、食い扶持|bread||||auto
+die Seelenpein|die||煩悶|despair, anguish|||
+die Verzweiflung|die|慾絕、煩悶、絕望|捨て鉢、自棄糞|despair, desperation||||auto
+die Bekanntmachung|die|啟示|お触れ、触れ|proclamation, notice||||auto
+die Proklamation|die|公佈|宣言書、布令|proclamation||||auto
+die Verkündigung|die|傳講|受胎告知、聖告|proclamation||||auto
+das Getränk|das|飲、飲品、飲料|薬用酒、炭酸飲料|drink||||auto
+der Umtrunk|der||飲み会、お座敷|drink|||
+der Trank|der||飲食物、薬|drink|||
+der Jahrmarkt|der|墟、廟會|年の市|fair||||auto
+das Geschlechtswort|das||冠詞、アーティクル|article|||
+der Aufsatz|der|作文、文章|作文、論文|essay|Aufsätze||
+der Artikel|der|冠詞、物品|今出来、愛玩物|article, feature||||auto
+die Angabe|die|告示、宣告、宣稱、開球|不当表示、はったり|information, representation||||auto
+die Info|die||インフォ|information|||
+die Information|die|內情、消息|個人情報、極秘情報|information||||auto
+die Auskunft|die|聲訊|案内係、案内所|information, advice||||auto
+die Raupe|die|蛓、蜀、蠋、蠖|青虫、芋虫|run, pass||||auto
+der Hühnerhof|der||養鶏場|run|||
+die Sequenz|die|序列、排列順序|シークェンス|run, sequence||||auto
+die Fahrt|die|梯、小遊、旅程、車程|上洛、爆走|run, ride||||auto
+der Ansturm|der|洪流、猛攻、突擊、突進|取り付け|run, onslaught||||auto
+die Aufzeichnung|die|視頻錄象|私記、筆録|notes, record||||auto
+die Mitschrift|die||口述筆記|notes, record|||
+der Vorfall|der|脫垂、跌下、升降索|怪事件、別件|event, occurrence||||auto
+der Wettbewerb|der|商戰、競爭|一発勝負、国際競争|contest, event||||auto
+die Begebenheit|die|發生的事情|怪事、生起|event, occurrence||||auto
+die Disziplin|die|紀、紀律、訓育、管教好|オリンピック種目、官紀|event, discipline||||auto
+die Vermählung|die||華燭の典|marriage, marrying|||
+die Kammer|die|小房間、氣泡室|気密室、房|cavity, chamber||||auto
+das Heiraten|das||ハイラーテン、ウエディング|marriage, marrying|||
+die Ehe|die|婚、雙棲|同性婚、妻問婚|marriage, wedlock||||auto
+die Aushöhlung|die|窿、腔、凹洞、空窩|形骸化、空洞化|cavity, hollow||||auto
+die Trauungszeremonie|die||三々九度、神前結婚|marriage, wedding|||
+die Hochzeit|die|重排字句|地味婚、木婚式|marriage, wedding||||auto
+die Eheschließung|die||婚姻届、縁結びの神|marriage, marrying|||
+die Heirat|die|婚事、婚嫁、嫁娶、親事|縁定め、結婚年齢|marriage, marrying||||auto
+die Höhlung|die||虚ろ|cavity, hollow|||
+die Proportion|die|比例、比重、成比例|正比例、プロポーション|proportion||||auto
+das Durchfahren|das||行きずり|passage|||
+die Passage|die||引用句、脱文|passage, pass|||
+die Durchfahrt|die|通行|無害通航、トランシット|passage, lane||||auto
+das Entlüften|das||ベント|bleeding|||
+die Blutung|die||出血多量、くも膜下出血|bleeding|||
+der Aderlass|der|刺絡|刺絡、瀉血|bleeding, venesection||||auto
+der Wettstreit|der|爭論點|争奪戦、角逐|contest, rivalry||||auto
+der Wettkampf|der|賽事|定期戦、棒倒し|contest, match||||auto
+die Entartung|die|蛻化、退步|人間の堕落、縮退|degeneration||||auto
+die Degeneration|die|退化|縮退、アミロイドーシス|degeneration||||auto
+das Pulver|das|散、細粉、麵兒、普爾韋爾|散薬、微粉|powder||||auto
+die Mühelosigkeit|die||易き、易|ease, facility|||
+der Staub|der|壒、灰、塵土、塵埃|火山塵、余塵|powder, dust||||auto
+das Puder|das||紅白粉、粉体|powder|||
+die Leichtigkeit|die|僄、設施、不需要努力|軽め、易々|ease, lightness||||auto
+die Krampfader|die|靜脈瘤、靜脈曲張|静脈瘤|varix||||auto
+der Italiener|der|意大利人|イタリアン、イタリア人|Italian||||auto
+das Frühstück|das|饔、早飯、早餐、早點|ブレックファースト、イングリッシュブレックファースト|breakfast||||auto
+die Wundrose|die||丹毒|erysipelas|||
+der Club|der||カントリークラブ|club|||
+der Klub|der||イベサー、イベントサークル|club|||
+der Lagerplatz|der|宿營地|野営地、ストックヤード|yard||||auto
+die Rahe|die||帆桁|yard|||
+die Werft|die|型造船廠|造船所|yard, dockyard||||auto
+der Yard|der|碼、碼數|ヤール、碼|yard||||auto
+die Umsetzung|die|交易、移植、轉化、轉座|インプリメント、コンバージョン|move, promotion||||auto
+der Spielzug|der||珍プレー|move, play|||
+der Auszug|der|引出、摘錄、片段|抜き書き、手抄|move, departure||||auto
+der Vorstoß|der||雄飛|move, stop|||
+die Entschuldigung|die|原諒、抱歉|詫び言、過度の弁解|excuse, pardon||||auto
+der Vorwand|der|籍口|仮託、藉口|excuse, pretext||||auto
+die Ausflucht|die|遁辭|遁辞、一寸逃れ|excuse||||auto
+die Robe|die|袢、禮袍、袍子|緋の衣、袞竜|gown, robe||||auto
+der Kittel|der||印半纏、上掛け|gown, smock|||
+die Menschlichkeit|die|人道、為人、為人的資格|人間並み、仁心|humanity||||auto
+die Ausrede|die|託辭|遁辞、言い条|excuse, plea||||auto
+der Talar|der|學位服|ローブ|gown, robe||||auto
+die Humanität|die||ヒューマニティー、忠愛|humanity|||
+die Wirbelsäule|die|脊柱、脊椎骨|二分脊椎、脊柱|vertebrae, spine||||auto
+das Bismut|das|鉍|蒼鉛|bismuth||||auto
+der Roman|der|小說、羅曼、羅馬體、長篇小說|ノベル、実験小説|novel||||auto
+der Beschnitt|der|光邊、切光|整枝|bleed||||auto
+die Panik|die|恐慌|周章狼狽、狼狽|panic||||auto
+die Türkei|die|土国、土耳其|オスマントルコ|Turkey||||auto
+die Dankbarkeit|die|感激、謝意、賞識、感謝之心|有難さ、労い|gratitude, appreciation||||auto
+die Verständigung|die|取得一致|納得ずく|understanding||||auto
+die Übereinkunft|die||承知の幕、議定|understanding, agreement|||
+das Frühjahr|das||明春|spring|||
+der Frühling|der|春、桃花、小陽春|行く春、常春|spring, springtime||||auto
+der Lenz|der|春天|陽春|spring||||auto
+die Feder|die|羽、羽毛、鵝毛筆|差し毛、フェザー|spring, feather||||auto
+die Wiederkehr|die||永劫回帰|return, meeting|||
+die Rückgabe|die||奉還、返却口|return, surrender|||
+die Gegenleistung|die|交換條件|反対給付|return, exchange||||auto
+die Steuererklärung|die|納稅申報|修正申告、確定申告|return||||auto
+die Rendite|die|利潤率、收益率|株主資本利益率|return, returns||||auto
+das Echo|das|回音|ローカルエコー、梨の礫|return, echo||||auto
+der Kapitalertrag|der|資本收益、資本收益稅|譲渡所得|return, returns||||auto
+die Granne|die||芒、穎|beard|||
+die Backe|die|頰、臉頰、面頰、腮幫子|横っ面、頬っぺ|cheek, jaw||||auto
+die Wange|die|頰、臉頰、面頰、臉蛋兒|横っ面、頬っぺ|cheek, jowl||||auto
+der Bart|der|鬍子|付け髭、濃いヒゲ|beard, moustache||||auto
+der Richter|der|堂上、法官、芮希特|弾正、法官|justice, judge||||auto
+die Schrumpfung|die||縮約|contraction, atrophy|||
+die Kontraktion|die|害病、收斂、習染、簡略形|コントラクション、縮約|contraction||||auto
+die Pflanzung|die|農園、種植園|仮植え、栽培所|planting, plantation||||auto
+das Bruchstück|das|砟、微少、碎片|割れ、小片|piece, fragment||||auto
+die Anpflanzung|die||人工林|planting, plantation|||
+die Verkürzung|die||コンパクション|contraction, shortening|||
+der Bogen|der|弓、弧、拱、艏|ボーゲン、半弓|elbow, bow||||auto
+der Ellenbogen|der|肘、臂肘|肩肘|elbow||||auto
+das Ellbogengelenk|das||肘関節|elbow, cubitus|||
+der Ellbogen|der|肘、臂肘、肘關節|両肘、エルボー|elbow, cubitus||||auto
+das Vorzeichen|das|先兆、預兆、正負號|不祝儀、調号|sign, accidental||||auto
+die Andeutung|die|暗諷|仄めかし、遠まわし|sign, indication||||auto
+das Kennzeichen|das|特色|リマーク、イヤマーク|sign, characteristic||||auto
+das Schild|das|楯、盾、盾牌|付票、タグ|sign, signboard||||auto
+das Symptom|das|征兆、症候、症狀|他覚症状、無症状|sign, symptom||||auto
+der Respekt|der|崇敬|強持て、愛敬|respect, deference||||auto
+das Postulat|das||公準、実践理性の要請|demand|||
+die Aufforderung|die|邀請書|矢の催促、催告|demand, invitation||||auto
+das Virus|das|病毒|動物ウイルス、濾過性病原体|virus||||auto
+das Schriftstück|das|散文、手寫的文檔|連判状、宸翰|writing, document||||auto
+die Schrift|die|文字、筆跡|時文、行草|writing, type||||auto
+das Büro|das||執務室、当事務所|office, bureau|||
+das Sekretariat|das|祕書處|秘書課、秘書室|office, secretariat||||auto
+das Dienstzimmer|das||職員室|office|||
+das Kontor|das||帳場|office|||
+das Amt|das|主幹、軀幹|兼官、前官|office, bureau||||auto
+die Klinge|die||大身、曲刀|knife, sword|||
+die Störung|die|失調、干涉、憂慮、雜亂|運動障害、双極性障害|disturbance, disorder||||auto
+die Ruhestörung|die|擾民|安眠妨害|disturbance||||auto
+die Gnade|die|原諒、恩典、憐憫、聖寵|朝恩、聖恩|mercy, grace||||auto
+die Barmherzigkeit|die||大慈大悲、仁心|mercy, compassion|||
+das Messer|das|刀、刀子、裁刀、量器|寸鉄|knife||||auto
+der Berufssoldat|der|佣兵、僱佣兵、無期徒刑者、終身勞役的宣告|職業軍人|regular||||auto
+der Stammgast|der||固定客、常得意|regular|||
+der Stammkunde|der|老顧客|得意客、常得意|regular||||auto
+das Eintreffen|das||お成り、参着|arrival|||
+die Ankunft|die|入列|到着次第、安着|arrival||||auto
+die Erregung|die|徵|励磁、性的興奮|agitation||||auto
+die Beunruhigung|die|擾動|寒心、撹乱|agitation, alarm||||auto
+das Schütteln|das||シャイフ|agitation, shake|||
+die Agitation|die|宣傳鼓動|アジテーション、鼓吹|agitation||||auto
+die Zündung|die|灼燒、點火|発火装置、イグニッション|burn, firing||||auto
+die Heizung|die|暖氣、添媒、燒火、加熱器|暖房機|firing, heating||||auto
+der Abschuss|der||射出|firing, shooting|||
+das Abfeuern|das||早撃ち、連射|firing|||
+das Feuern|das||釣瓶打ち|firing|||
+die Promenade|die|走道、木板路|プロムナード、散歩道|walk, mall||||auto
+der Spazierweg|der||散歩道、遊歩道|walk, promenade|||
+die Befriedigung|die|使人滿意的事物|快心、大満足|satisfaction, gratification||||auto
+der Angeklagter|der|人犯|刑事被告人、刑事被告|accused, defendant||||auto
+die Suche|die|探求、遍尋|急募、連想検索|searching, search||||auto
+das Duell|das|拚鬥、決鬥|果たし合い|duel||||auto
+der Kontrakt|der|券、契約|コントラクト|contract||||auto
+die Wassersucht|die|水患|水腫|hydrops, dropsy||||auto
+der Zweikampf|der|決鬥|果たし合い|duel||||auto
+der Kaufmann|der|賈、商人、交易員、交易商|紳商、華商|merchant, businessman||||auto
+der Sattel|der|鞍、拖具、腰肉、鞍子|唐鞍|saddle||||auto
+der Händler|der|商人、交易者、銷售者|地回り、貿易商|merchant, salesman||||auto
+das Einmaleins|das|小九九|九九の表|tables||||auto
+das Gift|das||劇毒、薬毒|poison, venom|||
+der Senior|der|前輩、年長者、老爺爺、退休了的老人|大旦那、古株|senior||||auto
+die Birke|die|樺|樺の木|birch||||auto
+die Schere|die|剪、揃、剪刀、剪子|螯、シヤー|scissors, gap||||auto
+die Befragung|die|問話、詢問|不審尋問、借問|consult, questioning||||auto
+der Dollar|der|麚、銀圓|米ドル、ドルラル|dollar, buck||||auto
+der Sonntag|der|禮拜、週日、日曜日、星期天|ドミンゴ、主日|Sunday||||auto
+der Hodensack|der|陰囊|陰嚢|scrotum||||auto
+der Staphylokokkus|der||ブドウ球菌、葡萄状球菌|staphylococcus|||
+der Kontrast|der|反差、襯度、對比度|ハイコントラスト、硬調|contrast, relief||||auto
+der Kauf|der|收買|又買い、換物|buy, purchase||||auto
+die Gegenüberstellung|die|對審、對照、面對面|面通し、対質|contrast, contrasting||||auto
+der Einkauf|der|買進|売り買い、購求|buy, purchase||||auto
+das Finale|das|終場、終曲|フィナル、終曲|final||||auto
+die Schlussrunde|die||最終回|final|||
+die Finalrunde|die||最終回|final|||
+das Endspiel|das||終盤戦、決勝戦|final|||
+die Abschlussprüfung|die|期末考試|卒業試験|final||||auto
+der Rückzug|der|拉回|総退却、隠退|retreat, withdrawal||||auto
+die Zuflucht|die|庇護所、慰籍地、安全地帶|窮策|retreat, resort||||auto
+der Zufluchtsort|der|港灣、安全的地方|避難所、避難場所|retreat, refuge||||auto
+die Zurückgezogenheit|die||出家遁世|retreat, retirement|||
+der Doppelgänger|der|分身、近照|ドッペルゲンガー、二重身|double||||auto
+die Gewalttätigkeit|die|粗暴的態度|強暴、暴状|violence, outrage||||auto
+die Lehrmeinung|die|學說、學術觀點、專家觀點|他教、真説|doctrine, wisdom||||auto
+die Doktrin|die|主義|プリンシプル、教理|doctrine, teachings||||auto
+das Dogma|das||ドグマ、教条|doctrine, dogma|||
+der Glaubenssatz|der||教理|doctrine, dogma|||
+die Lehre|die|教義、教訓、學徒的學習期|性善説、性悪説|doctrine, lesson||||auto
+die Quantität|die||クォンティティー|quantity|||
+das Tempo|das|馳、拍子|急テンポ、ハイテンポ|pace, rate||||auto
+der Pass|der|助攻、咽喉、山口、關口|ショートパス、チェストパス|pace, pass||||auto
+die Stockung|die|停頓、壅塞、擠滿、阻礙|さらり、凝滞|pause, congestion||||auto
+die Ruhepause|die||中休み、休息時間|pause, break|||
+der Unterbau|der|基業、子結構、次結構、下層建築|下部構造、躯体|foundation, foundations||||auto
+die Stiftung|die|基金會|公益財団、開基|foundation, endowment||||auto
+die Ruptur|die||断裂|rupture|||
+der Humbug|der||いか物|nonsense, humbug|||
+der Unfug|der||戯れ事、おいた|nonsense, mischief|||
+der Riss|der|裂縫|亀裂|crack|Risse||
+der Nonsens|der||愚の骨頂|nonsense, rubbish|||
+der Unsinn|der|夢話、屁話、無聊、瞎話|荒誕、世迷言|nonsense, rubbish||||auto
+das Geschwätz|das|絮語、冗長的廢話、沒條理的長文|与太話、無駄口|nonsense, gossip||||auto
+der Blödsinn|der||大馬鹿、虚誕|nonsense, rubbish|||
+die Grundlegung|die||基礎工事|foundation|||
+das Fundament|das|基址、基石、基腳、底子|素地、ファンデ|foundation, foundations||||auto
+der Repräsentant|der||代表格、駐在員|ambassador, representative|||
+der Botschafter|der|使節、大使|全権大使、特命全権大使|ambassador||||auto
+das Jod|das|碘|ヨジウム、沃素|iodine||||auto
+der Urin|der|尿、尿液|小用、小水|urine||||auto
+die Elefantiasis|die||象皮病|elephantiasis|||
+der Stahl|der|鋼、鋼鐵|耐熱鋼、鋼製|steel||||auto
+die Realität|die|現實|現実性、仮想現実|reality||||auto
+der Harn|der||小水|urine|||
+der Bohrer|der|鑽、蛀蟲、鑚子、鑽子|電気ドリル、穴開け器|steel, drill||||auto
+die Kette|die|鏈、鎖鏈、鏈條、項鏈|直鎖、金鎖|chain, range||||auto
+die Wirklichkeit|die|現實、真事|実のところ、アクチュアリティー|reality||||auto
+die Schlichtheit|die|平坦、謙遜|古拙、平淡|simplicity, plainness||||auto
+die Fessel|die|踠、骹、鏈子、鐐銬|捕り縄、捕縄|chain, ankle||||auto
+die Einfachheit|die|平易、愚笨、樸素、無知|枯淡、繁簡|simplicity, plainness||||auto
+die Taktik|die|戰術|人海戦術、心理作戦|policy, tactics||||auto
+die Richtlinie|die|方針、準繩、指導路線|ガイドライン、基本方針|policy, guideline||||auto
+der Anstand|der|事體、禮節、良知、體統|礼儀作法、嗜み|policy, propriety||||auto
+die Strategie|die|略、戰略|兵略、ストラテジー|policy, strategy||||auto
+die Versicherungspolice|die|保險單|保険証券、保険証書|policy||||auto
+der Versicherungsschein|der||保険証券、保険証書|policy|||
+das Abendbrot|das|晚餐|晩飯|supper||||auto
+der Kreis|der|圓、摶、縣、郡|離心円、方円|circle, ring||||auto
+die Felge|die|輪輞|縁|circle, rim||||auto
+der Zirkel|der|圓周、圓規|両脚規、コンパス座|circle, Compass||||auto
+der Adliger|der|貴族|公達|noble||||auto
+die Adelige|die|貴族們|上つ方|noble||||auto
+der Adeliger|der||禅室、老公|noble|||
+der Einstieg|der|進入、邁進|入山、乗車口|access, entrance||||auto
+der Zutritt|der|入內、入場、存取、引道|アドミッション、木戸御免|access||||auto
+der Einblick|der|看破|透察、窺知|access, examination||||auto
+der Zugriff|der|存取、抓取|ランダムアクセス、シーケンシャルアクセス|access, grasp||||auto
+die Thrombose|die|血栓症|血栓症|thrombosis||||auto
+die Fertigung|die||外国製、モジュラリゼーション|manufacturing, production|||
+das Mysterium|das||秘め事、堂奥|mystery|||
+die Fertigungstechnik|die|工藝、生產技術、製造技術|生産技術、インダストリアルエンジニアリング|manufacturing||||auto
+das Rätsel|das|謎、謎題|謎、なぞなぞ|riddle|Rätsel||
+die Elektrizität|die||正電気、負電気|electricity|||
+die Fingerentzündung|die||ひょう疽|dactylitis|||
+die Salbe|die|膏|付け薬、塗り薬|ointment, salve||||auto
+das Lagerfeuer|das|營火、篝火|キャンプファイヤー、篝火|campfire||||auto
+das Stückchen|das|小塊|端くれ、片鱗|bit, scrap||||auto
+das Häppchen|das|細屑、花絮、點心、一小片|口凌ぎ、摘み物|bit||||auto
+die Deutung|die||叙説|reading, interpretation|||
+die Interpretation|die||俗解、拡大解釈|reading, rendering|||
+die Auslegung|die|規劃、註釋|冗長化、訓詁|reading, construction||||auto
+die Lektüre|die|閱讀|多読、講読|reading, perusal||||auto
+die Lesung|die|念法、閱讀|傍訓、和訓|reading, lesson||||auto
+die Messung|die|量度|生物検定、バイオアッセイ|reading, measuring||||auto
+die Belesenheit|die|學識|該博、博覧|reading||||auto
+das Körpergewicht|das|體重|中肉中背、体量|weight||||auto
+die Wichtung|die||重み付け|weight|||
+das Karo|das||碁盤割り|square, diamonds|||
+das Quadrat|das|嵌塊、正方體|平方形、魔方陣|square||||auto
+die Gewichtung|die|權重、權函數、權重函數|重み付け|weight, emphasis||||auto
+der Schadensersatz|der|賠款、賠償金、損失賠償、損害賠償|報償金、補償金|damages, compensation||||auto
+das Überbein|das|神經節|ガングリオン|ganglion||||auto
+das Radikal|das|字底、字旁、字邊、字頭|遊離基、フリーラジカル|radical||||auto
+die Werkstatt|die|修車鋪|工作室|shop, workshop||||auto
+der Eintrag|der|條目|単記、朱筆|furnish, entering||||auto
+das Ganglion|das|神經節|自律神経節、神経節|ganglion||||auto
+der Schadenersatz|der||損害賠償、損賠|damages, compensation|||
+die Milch|die|乳、奶、湩、牛乳|加工乳、発酵乳|milk||||auto
+der Motor|der|引擎、摩托、起因、馬達|発動機|motor, engine||||auto
+die Verwirrung|die|混淆|ない交ぜ、惑乱|perplexity, confusion||||auto
+das Kreuzzeichen|das|叉叉|バツ印、嬰記号|sharp||||auto
+die Transplantation|die||移植手術、同種移植|grafting, transplantation|||
+das Unentschieden|das||持碁、ドロンゲーム|draw, tie|||
+der Ackerbau|der||有機農法、耕種|agriculture, farming|||
+die Verpflanzung|die|移植|植え替え|grafting, transplantation||||auto
+das Wildbret|das||ジビエ|game|||
+das Wild|das||ジビエ、山鯨|game|||
+der Dämpfer|der|減震器、調節閘、阻尼器|止音器、蒸し器|draw, mute||||auto
+das Spiel|das|博弈、間隙|好試合、押し競|game, play||||auto
+die Besessenheit|die|迷住、附身|神憑り、病みつき|possession||||auto
+das Remis|das|和局、和棋、平局、平棋|ドロンゲーム、相子|draw, tie||||auto
+die Konstruktion|die|作圖、作圖法、施工設計|免震構造、耐震構造|development, structure||||auto
+die Entfaltung|die|展開、詳細說明、逐漸成長|伸展|development, unfolding||||auto
+der Staatenbund|der|盟國、邦聯制|国家連合|confederation, league||||auto
+das Bündnis|das|同盟、私黨|戦略的提携、アンタント|confederation, alliance||||auto
+der Bund|der|盟、箍、腰、箍腰|フレット|confederation, federation||||auto
+der Treff|der||屯|meeting|||
+die Veranstaltung|die|主辦、舉行、舉辦|盛宴、肝いり|meeting, session||||auto
+das Zusammentreffen|das|偶合、偶遇、約會、自會|邂逅、奇遇|meeting, coincidence||||auto
+die Zusammenkunft|die|會談、約會、集會、示威運動|懇親会、親睦会|meeting, gathering||||auto
+das Meeting|das|會議、聚會|電子会議|meeting||||auto
+die Besprechung|die|審讀、自會|合評、月評|meeting, discussion||||auto
+das Treffen|das|會晤、會面、約會|事務会、月例会|meeting, gathering||||auto
+der Durchlauf|der|陘、通路|再実行|pass||||auto
+die Karte|die|片、圖形基礎、圖表輪廓|取り札、地質図|pass, map||||auto
+das Zuspiel|das||パスワーク、オーバーハンドパス|pass|||
+der Passierschein|der|通道證|通行手形、通行許可証|pass, permit||||auto
+das Aggregat|das|一組、一個人|骨材|join, assembly||||auto
+der Deal|der||ニューディール|deal|||
+die Abmachung|die|交易、協議|口約|deal, agreement||||auto
+das Tuch|das|手帕|台布巾、壁代|cloth, blanket||||auto
+die Schatzkammer|die|倉庫、集萃、珍寶館|宝物殿、宝蔵|treasury||||auto
+die Staatskasse|die|國庫|官庫|treasury, exchequer||||auto
+die Kriegsmarine|die||英国海軍|navy|||
+das Leinen|das|亞麻布|リネン、亜麻織物|cloth, linen||||auto
+die Marine|die||陸海軍、水軍|navy|||
+das Hunderennen|das||ドッグレース|dogs|||
+die Himmelsrichtung|die|方位|恵方、暗剣殺|quarter||||auto
+die Mitteilung|die|備忘、留言、通告|通知書、再告|message, remark||||auto
+der Indianer|der|球形糕餅|アメリカインディアン、アメリカンインディアン|Indian||||auto
+der Inder|der||インド人|Indian|||
+die Meldung|die|新聞、音信|聴牌、届け書|message, dispatch||||auto
+die Botschaft|die|息、大使館|サブリミナルメッセージ、伝声|message, embassy||||auto
+die Aufbewahrung|die|守衛、看守、看護、警衛|一時預け、保蔵|trust, care||||auto
+der Gewahrsam|der||留置所|trust, care|||
+die Verwahrung|die||領置、検束|trust, care|||
+das Treuhandverhältnis|das||信頼関係|trust|||
+die Buchung|die||仮記入、ブッキング|entering, reservation|||
+der Trust|der|信託、信赖|企業合同、シビックトラスト|trust||||auto
+die Eintragung|die|賬目|仮登記、仮記入|entering, entry||||auto
+die Brechung|die|折射|屈曲|breaking||||auto
+die Aufzählung|die|細目|一つ書き|bill, list||||auto
+die Gesetzesvorlage|die||法律案|bill|||
+der Schnabel|der|喙、鳥嘴|注ぎ口|bill, jaws||||auto
+die Vorlage|die|助攻、樣品、議案|上提、補殺|bill, assist||||auto
+die Liste|die|譜、列表|黒表、レッドリスト|bill, list||||auto
+der Typus|der|樣式、類型、小伙子|模式標本|type||||auto
+der Typ|der|型、傢伙、樣式、類型|呑気者、手合い|type, version||||auto
+das Modell|das|型、楷模、模式|人体模型、実物大模型|type, version||||auto
+die Schriftart|die|字型、手跡|タイプフェース|type, font||||auto
+der Verschlag|der||差し掛け、差し掛け小屋|shed|||
+der Schopf|der|綹、一叢、一簇|ごま塩頭、肩ロース|shed, tuft||||auto
+der Schuppen|der||収納庫、差し掛け|shed, scurf|||
+die Souveränität|die|主權、自主|国家主権、潜在主権|sovereignty||||auto
+die Tötung|die|殺人、殺戮、一般殺人罪、沒有預謀的殺人|過失殺人、過失致死罪|killing, dispatch||||auto
+die Beruhigung|die|鎮靜|心丈夫、休心|killing, pacification||||auto
+der Bürger|der|公民、提供擔保者|自由民、良民|citizen, commoner||||auto
+der Maurer|der|泥工、瓦匠、瓦工、泥瓦匠|左官屋|mason||||auto
+das Desinfektionsmittel|das|殺菌劑、消毒劑、消毒藥劑|消毒剤、消毒薬|antiseptic, disinfectant||||auto
+der Steinmetz|der|施泰因梅茨|石匠、石屋|mason||||auto
+die Geburt|die|闍多伽|正期産、処女降誕|birth, labour||||auto
+die Hoheit|die|尊嚴、尊貴|専管、猊下|sovereignty, elevation||||auto
+die Böschung|die||傾度、法面|bank, slope|||
+die Injektion|die|注人|皮下注射、筋注|injection||||auto
+die Spritze|die|注射器|洗浄器、注射器|injection, syringe||||auto
+das Spritzen|das||射出|injection|||
+die Injektionslösung|die||注射液|injection|||
+die Eile|die|趕快、輕率|草々、大慌て|hurry, haste||||auto
+das Hühnerauge|das|疣、繭、雞眼、去疣藥|魚の目、鶏眼|corn||||auto
+die Hast|die||大慌て、栃麺棒|hurry, haste|||
+der Bundesstaat|der|州、複合制|連邦国家|federation||||auto
+der Klavus|der||鶏眼|corn|||
+die Klasse|die|綱、類、學級、等艙|第一流、上品|class, cultivation||||auto
+die Gesellschaftsklasse|die||社会階層|class|||
+der Montag|der|週一、星期一、禮拜一|マンデー、ブルーマンデー|Monday||||auto
+der Sauerstoff|der|氧、氧氣|圧縮酸素、溶存酸素|oxygen||||auto
+das Schaukeln|das||ロッキング、揺れ|swinging, swaying|||
+der Südwesten|der||未申、乾坤|southwest|||
+die Verkalkung|die|石灰化|石灰化|calcification, sclerosis||||auto
+die Höflichkeit|die|禮儀、禮度、禮讓、禮貌|待遇表現、慇懃無礼|politeness, courtesy||||auto
+der Rum|der|蘭姆酒|ラム酒|rum||||auto
+der Berg|der|鿍、貝爾格|はげ山、ベルグ|Mount, mountain||||auto
+die Jungfrau|die|室女、淑女、處男、仙女座|処女宮、乙女座|virgin, Virgin||||auto
+der Haufen|der|垜、堆、壝|一塊、同勢|heap, mob||||auto`;
+let db=raw.split('\n').map(x=>x.split('|'));const key='wortreise-v1';let s;try{s=JSON.parse(localStorage.getItem(key))||{}}catch(e){s={}};s.saved??=[];s.seen??=['das Angebot','das Ziel','das Zeugnis','selten','tauschen','hart','sparen','leer','passen'];s.master??=[];s.custom??=[];s.prefs??={count:15};s.review??={};s.activity??={};s.attempts??={right:0,total:0};s.recommended??=[];s.recommended=[...new Set([...s.recommended,...(s.today||[])])];db.push(...s.custom);let page='查單字',q=[],current=null,stats={right:0,total:0},feedback='',locked=false;const $=x=>document.getElementById(x);const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function persist(){try{localStorage.setItem(key,JSON.stringify(s))}catch(e){alert('此瀏覽器無法儲存資料，請使用備份功能。')}}function get(w){return db.find(x=>x[0]===w)}function save(w){if(!s.saved.includes(w))s.saved.push(w);persist();document.querySelectorAll("[data-save]").forEach(b=>{if(b.dataset.save===w)b.textContent="✓ 已收藏"})}function say(w){if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(w);u.lang='de-DE';speechSynthesis.speak(u)}}function card(w){return `<div class="panel"><div class="muted">${esc(w[1])}${(!w[2]||w[8]==="auto")?" · FreeDict 反向比對候選，詞義未校對":""}</div><h2>${esc(w[0])}</h2><p>🇹🇼 ${esc(w[2]||"中文待補（暫不納入測驗）")}${w[8]==="auto"?"（自動比對，待校對）":""}<br>🇯🇵 ${esc(w[3])}<br>🇬🇧 ${esc(w[4])}</p><p><b>形態變化</b><br>${esc(w[5]||"尚未補充")}</p><p><b>例句</b><br>${esc(w[6]||"尚未補充例句")}${w[7]?`<br><span class="muted">${esc(w[7])}</span>`:""}</p><div class="line"><button data-say="${esc(w[0])}">🔊 發音</button><button data-save="${esc(w[0])}">${s.saved.includes(w[0])?'✓ 已收藏':'＋ 收藏'}</button></div></div>`}function lemmaKey(x){return norm(x.normalize("NFC")).replace(/^(der|die|das) /,"")}function daily(){let d=new Date().toLocaleDateString('sv-SE');if(s.day!==d){let excluded=new Set([...s.seen,...(s.recommended||[])].map(lemmaKey));let groups=['v','der','die','das','adj'].map(t=>db.filter(w=>w[2]&&w[8]!=="auto"&&w[1]===t&&!excluded.has(lemmaKey(w[0]))));let offset=Math.floor(new Date(d+"T00:00:00Z").getTime()/86400000)%groups.length;let rotated=groups.slice(offset).concat(groups.slice(0,offset));let g=rotated.find(a=>a.length>=10)||groups.sort((a,b)=>b.length-a.length)[0];s.today=g.slice(0,Number(s.prefs.count)||15).map(w=>w[0]);s.day=d;s.recommended=[...new Set([...(s.recommended||[]),...s.today])];persist()}return (s.today||[]).map(get).filter(Boolean)}function start(words){words=words.filter(w=>w[2]&&w[8]!=="auto");if(!words.length)return alert('請先收藏或加入單字');q=words.slice(0,10).flatMap(w=>[{w,d:0,n:0},{w,d:1,n:0}]);q.sort((a,b)=>a.d-b.d);stats={right:0,total:0};current=q.shift();feedback='';locked=false;page='測驗';render()}function norm(x){return x.trim().toLowerCase().replace(/[，、；。,.!?]/g,' ').replace(/\s+/g,' ')}function answer(force){if(locked||!current)return;let a=$('ans').value,w=current.w;if(!a.trim())return;let ok=force===true||(current.d===0?norm(a)===norm(w[0]):w[2].split(/[、，；]/).some(t=>norm(t)===norm(a)));stats.total++;s.attempts.total++;if(ok)s.attempts.right++;let day=new Date().toLocaleDateString('sv-SE');s.activity[day]=(s.activity[day]||0)+1;let rec=s.review[w[0]]||{box:0,due:day};if(!ok){rec.box=0;rec.due=day;s.master=s.master.filter(x=>x!==w[0])}s.review[w[0]]=rec;if(ok){stats.right++;current.n++;if(current.n<2)q.push(current)}else{current.n=0;q.splice(Math.min(2,q.length),0,current)}if(!s.seen.includes(w[0]))s.seen.push(w[0]);persist();feedback=(ok?'✓ 正確':'再練一次')+' · '+w[0]+' — '+w[2];locked=true;render()}function next(){if(!locked)return;current=q.shift();locked=false;feedback='';if(!current){s.master=[...new Set([...s.master,...sessionWords])];for(let word of sessionWords){let r=s.review[word]||{box:0};r.box=Math.min(5,r.box+1);let date=new Date();date.setDate(date.getDate()+[0,1,3,7,14,30][r.box]);r.due=date.toLocaleDateString('sv-SE');s.review[word]=r}persist()}render()}let sessionWords=[];function launch(ws){sessionWords=ws.slice(0,10).map(w=>w[0]);start(ws)}const cities=[
+['Köln','科隆','NRW','rhein','#b96b50','科隆大教堂與萊茵河','科隆大教堂是哥德式建築，也是聯合國教科文組織世界遺產。','Entschuldigung, wie komme ich zum Dom?','不好意思，請問怎麼去大教堂？','zum Dom','去大教堂','科隆位於哪條河旁？',['萊茵河','易北河','多瑙河'],0],
+['Berlin','柏林','BER','gate','#a88c65','布蘭登堡門','布蘭登堡門是德國統一的重要象徵。','Wo kann ich eine Fahrkarte kaufen?','我可以在哪裡買車票？','die Fahrkarte','車票','布蘭登堡門位於哪座城市？',['漢堡','柏林','慕尼黑'],1],
+['Hamburg','漢堡','HH','port','#507d89','港口與倉庫城','漢堡的倉庫城以紅磚建築與運河聞名。','Wann fährt die nächste Fähre?','下一班渡輪何時出發？','die Fähre','渡輪','漢堡倉庫城最具代表性的建材？',['紅磚','竹子','大理石'],0],
+['München','慕尼黑','BY','church','#b68d48','瑪利亞廣場','瑪利亞廣場是慕尼黑歷史中心。','Ich hätte gern eine Brezel.','我想要一個蝴蝶餅。','die Brezel','蝴蝶餅','慕尼黑是哪個邦的首府？',['薩克森','巴伐利亞','黑森'],1],
+['Dresden','德勒斯登','SN','dome','#9c7773','聖母教堂','德勒斯登聖母教堂在二戰後重建，於2005年重新啟用。','Ist der Eintritt frei?','入場免費嗎？','der Eintritt','入場','聖母教堂於哪一年重新啟用？',['1990','2005','2020'],1],
+['Heidelberg','海德堡','BW','castle','#a46c54','城堡與內卡河','海德堡大學創立於1386年。','Kann ich zu Fuß zum Schloss gehen?','我可以走路去城堡嗎？','zu Fuß','步行','海德堡大學創立於哪一年？',['1386','1806','1950'],0],
+['Frankfurt','法蘭克福','HE','sky','#668582','美茵河與天際線','法蘭克福是歐洲中央銀行所在地。','Wo muss ich umsteigen?','我必須在哪裡轉車？','umsteigen','轉車','哪個機構位於法蘭克福？',['歐洲中央銀行','聯合國總部','歐洲議會主要會址'],0],
+['Leipzig','萊比錫','SN','music','#8c8061','音樂之城','巴赫曾在萊比錫聖多馬教堂任職。','Gibt es heute ein Konzert?','今天有音樂會嗎？','das Konzert','音樂會','哪位作曲家與萊比錫聖多馬教堂密切相關？',['蕭邦','巴赫','德布西'],1],
+['Freiburg','弗萊堡','BW','church','#668b66','黑森林入口','弗萊堡老城以小水渠 Bächle 聞名。','Kann ich hier ein Fahrrad mieten?','我可以在這裡租腳踏車嗎？','mieten','租借','弗萊堡老城著名的小水渠叫什麼？',['Bächle','Dom','Hafen'],0],
+['Bremen','不來梅','HB','gate','#ad785b','市政廳與城市樂手','不來梅城市樂手是格林童話中的故事。','Darf ich hier ein Foto machen?','我可以在這裡拍照嗎？','das Foto','照片','不來梅城市樂手出自哪個童話集？',['格林童話','安徒生童話','伊索寓言'],0],
+['Nürnberg','紐倫堡','BY','castle','#a56e59','皇帝堡','紐倫堡以歷史老城與聖誕市集聞名。','Wie viel kostet das?','這個多少錢？','kosten','花費','紐倫堡著名冬季活動是什麼？',['聖誕市集','啤酒節','櫻花祭'],0],
+['Düsseldorf','杜塞道夫','NRW','sky','#6c8390','萊茵河畔與日本街','杜塞道夫有知名的日本商店與餐廳聚集區。','Ich suche ein japanisches Restaurant.','我在找日本餐廳。','suchen','尋找','杜塞道夫位於哪個邦？',['北萊茵－西發利亞','柏林','薩爾'],0]];
+s.travel??={stamps:[],answers:0,right:0};let cityIndex=null,travelStep=0,travelFeedback='';
+function cityArt(c,i){let shapes={rhein:'<path d="M0 158Q120 115 360 145V220H0Z" fill="#769caa"/><path d="M105 160V70L125 12 145 70V160H170V70L190 12 210 70V160Z"/><path d="M0 158Q180 55 360 158" fill="none" stroke="#594b42" stroke-width="7"/>',gate:'<path d="M60 70H300V88H60Z M70 90H90V165H70Z M120 90H140V165H120Z M170 90H190V165H170Z M220 90H240V165H220Z M270 90H290V165H270Z M50 165H310V177H50Z"/>',port:'<path d="M0 155H360V220H0Z" fill="#7297a5"/><path d="M30 155V90L65 55 100 90V155H110V70L145 38 180 70V155H190V95L225 60 260 95V155H270V80L300 50 330 80V155Z"/>',church:'<path d="M70 165V95L120 50 170 95V165H180V75L200 15 220 75V165H230V105L265 75 300 105V165Z"/>',dome:'<path d="M80 165V100H110Q100 55 180 32Q260 55 250 100H280V165Z M170 35V12H190V35Z"/>',castle:'<path d="M50 165V75H85V55H105V75H130V165H140V100H220V165H230V65H250V45H270V65H300V165Z"/>',sky:'<path d="M30 165V100H75V165H85V65H130V165H140V30H185V165H195V85H235V165H245V50H285V165H295V115H330V165Z"/>',music:'<path d="M70 165V90L180 40 290 90V165Z M170 165V105H190V165Z"/><path d="M300 35V95Q275 85 275 105Q275 125 300 110V55L330 45V90Q305 80 305 100Q305 120 330 105V25Z" fill="#705640"/>'};return `<svg class="postart" viewBox="0 0 360 220" role="img" aria-label="${esc(c[1])}風格化城市插畫"><defs><linearGradient id="sky${i}" x2="0" y2="1"><stop stop-color="#f5dfb8"/><stop offset="1" stop-color="#fff1d6"/></linearGradient><pattern id="paper${i}" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".5" fill="#735a3d" opacity=".16"/></pattern></defs><rect width="360" height="220" fill="url(#sky${i})"/><circle cx="285" cy="48" r="30" fill="#e9ad63"/><path d="M0 130Q70 65 150 130T360 120V220H0Z" fill="#a6ad8a"/><path d="M0 170Q100 125 200 170T360 155V220H0Z" fill="#758e77"/><g fill="${c[4]}" stroke="#55483d" stroke-width="1.5">${shapes[c[3]]}</g><rect width="360" height="220" fill="url(#paper${i})"/><text x="18" y="205" font-family="Georgia" font-size="23" fill="#fff7e7" font-weight="bold">${esc(c[0])}</text></svg>`}
+function travelView(){let n=s.travel.stamps.length;if(cityIndex===null)return `<section class="passport"><small>DEUTSCHLAND · REISEPASS</small><h2>Deine Reise beginnt hier.</h2><p>十二座城市，一本德文旅行護照。完成情境德文與文化挑戰，收集城市印章。</p><div class="passportstats"><span>${n} / ${cities.length} 城市印章 · ${xp()} XP</span><span>${s.travel.answers?Math.round(s.travel.right/s.travel.answers*100)+'%':'—'} 挑戰正確率</span></div><progress max="${cities.length}" value="${n}"></progress><p>Lv. ${1+Math.floor(xp()/100)} · ${["初次啟程","城市漫遊者","德文旅人","生活探險家"][Math.min(3,Math.floor(xp()/100))]}</p><button data-page="生活任務">前往德國生活任務</button></section><div class="travelgrid">${cities.map((c,i)=>`<article class="postcard">${cityArt(c,i)}<div class="postbody"><small>${c[2]} · STATION ${String(i+1).padStart(2,'0')}</small><h3>${esc(c[0])} <span>${esc(c[1])}</span></h3><p>${esc(c[5])}</p><button data-city="${i}">${s.travel.stamps.includes(i)?'✓ 再次探索':'探索城市'}</button></div></article>`).join('')}</div>`;let c=cities[cityIndex];let opts=travelStep===1?[c[9],cities[(cityIndex+1)%cities.length][9],cities[(cityIndex+2)%cities.length][9]]:c[12];return `<button id="travelback" class="alt">← 返回旅行護照</button><article class="postcard citydetail">${cityArt(c,cityIndex)}<div class="postbody"><small>REISEZIEL · ${c[2]}</small><h2>${esc(c[0])} · ${esc(c[1])}</h2><p>${esc(c[6])}</p><div class="ticket"><small>SPRACH-TICKET · 情境德文</small><h3>${esc(c[7])}</h3><p>${esc(c[8])}</p><button data-say="${esc(c[7])}">🔊 聽德文</button><p><b>${esc(c[9])}</b> · ${esc(c[10])}</p></div>${travelStep===0?'<button id="travelstart">開始城市挑戰</button>':travelStep===3?'<div class="stamp">REISEPASS ✓<br>城市印章已取得</div><button id="travelback">返回護照</button>':`<h3>${travelStep===1?'挑戰 1 / 2 · '+esc(c[10])+' 的德文是？':'挑戰 2 / 2 · '+esc(c[11])}</h3><div class="traveloptions">${(travelStep===1?[c[9],cities[(cityIndex+1)%cities.length][9],cities[(cityIndex+2)%cities.length][9]].sort((a,b)=>a.localeCompare(b)):c[12]).map((v,j)=>`<button data-travelanswer="${j}">${esc(v)}</button>`).join('')}</div><p role="status">${esc(travelFeedback)}</p>`}</div></article>`}
+const missions=[['Wohnungssuche','租房看房','🏠','你想詢問什麼時候可以看房。','Wann kann ich die Wohnung besichtigen?','Ich möchte die Wohnung kündigen.','Wo ist der Flughafen?','Wann kann ich die Wohnung besichtigen?','我什麼時候可以看房？'],['Sprachschule','語言學校','📚','你抵達語言學校，想詢問課程何時開始。','Wann beginnt der Kurs?','Wie viel kostet das Brot?','Ich habe den Zug verpasst.','Wann beginnt der Kurs?','課程何時開始？'],['Im Café','咖啡店','☕','你想點一杯燕麥奶咖啡。','Ich hätte gern einen Kaffee mit Hafermilch.','Ich brauche einen Mietvertrag.','Ich möchte umsteigen.','Ich hätte gern einen Kaffee mit Hafermilch.','我想要一杯加燕麥奶的咖啡。'],['Am Bahnhof','火車站','🚆','你想知道火車從哪個月台出發。','Von welchem Gleis fährt der Zug ab?','Ist die Wohnung möbliert?','Kann ich bar bezahlen?','Von welchem Gleis fährt der Zug ab?','火車從哪個月台出發？'],['Beim Bürgeramt','市民服務處','📄','你想詢問登記住址需要哪些文件。','Welche Unterlagen brauche ich für die Anmeldung?','Wo kann ich einen Kaffee kaufen?','Wann fährt die Fähre?','Welche Unterlagen brauche ich für die Anmeldung?','辦理登記需要哪些文件？'],['Im Supermarkt','超市','🛒','你想詢問是否能刷卡。','Kann ich mit Karte bezahlen?','Kann ich hier übernachten?','Wo ist der Hörsaal?','Kann ich mit Karte bezahlen?','我可以刷卡嗎？'],['Beim Arzt','診所','🩺','你想預約看診。','Ich möchte einen Termin vereinbaren.','Ich möchte ein Zimmer vermieten.','Ich suche den Bahnhof.','Ich möchte einen Termin vereinbaren.','我想預約。'],['An der Universität','大學','🎓','你想詢問申請期限。','Wann endet die Bewerbungsfrist?','Wie schmeckt die Suppe?','Ist der Zug pünktlich?','Wann endet die Bewerbungsfrist?','申請期限何時截止？']];
+s.travel.missions??=[];let missionIndex=null,missionFeedback='';function xp(){return s.master.length*10+s.travel.stamps.length*50+s.travel.missions.length*30}const cafes=[['ERNST Kaffeeröster','Bonner Straße 56, 50677 Köln','Südstadt','自家烘焙、手沖咖啡'],['ERNST Kaffeeröster','Weyertal 32, 50937 Köln','Sülz','現代風格、精品咖啡'],['HEILANDT Café Sülz','Sülzburgstraße 1, 50937 Köln','Sülz','社區咖啡店、糕點'],['VAN DYCK Espressobar','Körnerstraße 43, 50823 Köln','Ehrenfeld','義式咖啡、咖啡豆'],['Kaffeesaurus','Friesenplatz 15, 50672 Köln','Innenstadt','早午餐、自家烘焙'],['Meine Ecke Specialty Coffee','Leonhard-Tietz-Straße 4, 50676 Köln','Altstadt-Süd','手沖與義式咖啡'],['about coffee','Glockengasse 68, 50667 Köln','Altstadt-Nord','咖啡與早餐'],['omo Kaffee','Anna-Schneider-Steig 3, Köln','Rheinauhafen','萊茵河港區咖啡'],['Habitat Coffee','Burgunderstraße 11, Köln','Südstadt','精品咖啡、糕點'],['People People Coffee','Maastrichter Straße 24, Köln','Belgisches Viertel','咖啡與抹茶']];s.travel.cafes??=[];s.travel.journal??={};s.travel.wishlist??=[];s.travel.room??=[];let cafeFilter='all';const furniture=[['lamp','閱讀燈','💡',0],['plant','室內植物','🪴',50],['books','德文書架','📚',100],['coffee','咖啡機','☕',150],['chair','閱讀椅','🪑',200],['music','唱片收藏','🎵',300],['art','旅行海報','🖼️',400],['bike','城市腳踏車','🚲',500]];function roomView(){return `<section class="panel"><small>MEIN ZUHAUSE · KÖLN</small><h2>我的德國小屋</h2><p>目前 ${xp()} XP · 達到門檻即可免費解鎖家具，不扣除經驗值。</p><div class="roomscene"><div class="roomwindow">☀️<br>🌳 🏘️ 🌳</div><div class="roomitems">${furniture.filter(f=>s.travel.room.includes(f[0])).map(f=>`<span title="${f[1]}">${f[2]}</span>`).join('')||'你的新家等待布置'}</div></div><div class="travelgrid">${furniture.map(f=>`<div class="tile"><h3>${f[2]} ${f[1]}</h3><p>${f[3]} XP 解鎖</p><button data-furniture="${f[0]}" ${xp()<f[3]?'disabled':''}>${s.travel.room.includes(f[0])?'收起家具':xp()>=f[3]?'放入小屋':'尚未解鎖'}</button></div>`).join('')}</div></section>`}const realPlaces=[['Odonien','Hornstraße 85, 50823 Köln','Techno','工業藝術空間、電子音樂活動','die Veranstaltung','活動'],['Gewölbe','Hans-Böckler-Platz 2, 50672 Köln','Techno','地下電子音樂、Techno 與 House','die Garderobe','衣帽間'],['Bootshaus','Auenweg 173, 51063 Köln','Techno','大型電子音樂場館，曲風依活動而異','die Eintrittskarte','入場券'],['fi','Widdersdorfer Straße 246, 50825 Köln','Techno','工業區地下電子音樂場館','die Tanzfläche','舞池'],['Little Link','Maastrichter Straße 20, 50672 Köln','酒吧','創意調酒與工業風空間','die Getränkekarte','飲料單'],['Seiberts','Friesenwall 33, 50672 Köln','酒吧','復古風格與創意調酒','alkoholfrei','無酒精的'],['Toddy Tapper','Schillingstraße 27, 50670 Köln','酒吧','小型創意調酒吧','die Rechnung','帳單'],['Grace & Grape','Kyffhäuserstraße 17, 50674 Köln','酒吧','葡萄酒與無酒精飲品選擇','die Auswahl','選擇'],['Museum Ludwig','Heinrich-Böll-Platz, 50667 Köln','藝術文化','現代藝術、畢卡索與普普藝術','die Ausstellung','展覽'],['MAKK','An der Rechtschule 7, 50667 Köln','藝術文化','設計與應用藝術','die Gestaltung','設計'],['NS-Dokumentationszentrum','Appellhofplatz 23–25, 50667 Köln','藝術文化','歷史紀念館','die Erinnerung','記憶'],['Kölnisches Stadtmuseum','Minoritenstraße 13, 50667 Köln','藝術文化','科隆城市歷史','die Geschichte','歷史'],['Flora und Botanischer Garten','Alter Stammheimer Weg, 50735 Köln','散步自然','植物園與溫室','das Gewächshaus','溫室'],['Walther König','Ehrenstraße 4, 50672 Köln','書店','藝術與設計書籍','der Bildband','圖文畫冊'],['Thalia Mayersche','Neumarkt 2, 50667 Köln','書店','大型綜合書店','der Roman','小說'],['Postkartenladen','Breite Straße 93, 50667 Köln','書店','明信片與設計小物','die Postkarte','明信片'],['Kunst- und Museumsbibliothek','Heinrich-Böll-Platz, 50667 Köln','書店','藝術圖書館與閱覽室','der Lesesaal','閱覽室']];s.travel.places??={};let placeFilter='全部';function placesView(){return `<section class="passport"><small>KÖLN · CITY GUIDE</small><h2>Entdecke deine Stadt.</h2><p>真實生活探索 · ${realPlaces.length} 個地點 · ${Object.values(s.travel.places).filter(x=>x.visited).length} 已造訪</p></section><div class="line">${['全部','Techno','酒吧','藝術文化','散步自然','書店','想去'].map(k=>`<button data-placefilter="${k}" class="${k===placeFilter?'alt':''}">${k}</button>`).join('')}</div><div class="travelgrid">${realPlaces.map((c,i)=>{let r=s.travel.places[i]||{};if(placeFilter!=='全部'&&(placeFilter==='想去'?!r.wish:c[2]!==placeFilter))return '';return `<article class="postcard"><div class="placeart ${c[2]==='Techno'?'nightart':''}">${({'Techno':'♫','酒吧':'◇','藝術文化':'▧','散步自然':'❋','書店':'▤'})[c[2]]}<small>${c[2]}</small></div><div class="postbody"><h3>${esc(c[0])}</h3><p>${esc(c[3])}</p><p>${esc(c[1])}</p><div class="ticket"><b>${esc(c[4])}</b> · ${esc(c[5])}<p><button data-say="${esc(c[4])}">🔊 聽單字</button></p></div><p><a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c[0]+' '+c[1]+' Germany')}">📍 Google Maps</a></p><button data-placewish="${i}" class="alt">${r.wish?'♥ 已收藏':'♡ 想去'}</button><p><button data-placevisit="${i}">${r.visited?'✓ 已造訪（取消）':'標記已造訪'}</button></p></div></article>`}).join('')}</div><p class="muted">2026-12-15 地點資料；出發前確認營業狀態、活動曲風、票價及入場規定。</p>`}function cafeView(){let entries=Object.values(s.travel.journal),total=entries.reduce((a,r)=>a+(Number(r.cost)||0),0);return `<section class="panel"><small>REAL PLACES · KÖLN COFFEE PASSPORT</small><h2>Meine Kaffeereise ☕</h2><div class="grid"><div class="tile">已造訪<h2>${s.travel.cafes.length} / ${cafes.length}</h2></div><div class="tile">心願清單<h2>${s.travel.wishlist.length}</h2></div><div class="tile">日記記錄花費<h2>€${total.toFixed(2)}</h2></div></div><progress max="${cafes.length}" value="${s.travel.cafes.length}"></progress><p class="line">${[['all','全部'],['wish','想去'],['visited','已造訪']].map(([k,v])=>`<button data-cafefilter="${k}" class="${cafeFilter===k?'alt':''}">${v}</button>`).join('')}</p><div class="travelgrid">${cafes.map((c,i)=>{let r=s.travel.journal[i]||{};if(cafeFilter==='wish'&&!s.travel.wishlist.includes(i)||cafeFilter==='visited'&&!s.travel.cafes.includes(i))return '';return `<article class="postcard"><div class="cafeart">☕ <span>${esc(c[2])}</span></div><div class="postbody"><h3>${esc(c[0])}</h3><p>${esc(c[3])}</p><p>${esc(c[1])}</p><p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c[0]+' '+c[1]+' Germany')}" target="_blank" rel="noopener noreferrer">📍 Google Maps</a></p><button data-wish="${i}" class="alt">${s.travel.wishlist.includes(i)?'♥ 已收藏':'♡ 想去'}</button><p><button data-cafe="${i}">${s.travel.cafes.includes(i)?'✓ 已造訪（取消）':'標記已造訪'}</button></p><details><summary>我的咖啡日記 ${r.rating?'★ '+esc(String(r.rating)):''}</summary><form id="journal-${i}" class="journalform"><label>造訪日期<input name="date" type="date" value="${esc(r.date||'')}"></label><label>評分<select name="rating">${[0,1,2,3,4,5].map(n=>`<option value="${n}" ${Number(r.rating||0)===n?'selected':''}>${n?'★'.repeat(n):'未評分'}</option>`).join('')}</select></label><label>花費（EUR）<input name="cost" type="number" min="0" step="0.01" value="${esc(String(r.cost??''))}"></label><label>心得<textarea name="note" rows="4" maxlength="2000">${esc(r.note||'')}</textarea></label><button>儲存日記</button></form></details></div></article>`}).join('')}</div><p class="muted">出發前請確認最新營業資訊。打卡與日記皆為自行記錄，不使用定位；每店保存一筆日記。</p></section>`}function missionView(){if(missionIndex===null)return `<div class="panel"><h2>Köln · Alltag erleben</h2><p>完成八項生活任務，收集經驗值。每項首次完成 +30 XP。</p><div class="travelgrid">${missions.map((m,i)=>`<article class="tile"><h2>${m[2]}</h2><h3>${esc(m[0])}</h3><p>${esc(m[1])}</p><button data-mission="${i}">${s.travel.missions.includes(i)?'✓ 再練習':'接受任務'}</button></article>`).join('')}</div></div>`;let m=missions[missionIndex],options=m.slice(4,7).sort((a,b)=>a.localeCompare(b));return `<div class="panel"><button id="missionback">← 任務清單</button><h2>${m[2]} ${esc(m[0])}</h2><div class="ticket">${esc(m[3])}</div><p>選出最適合的德文句子：</p><div class="traveloptions">${options.map((o,i)=>`<button data-missionanswer="${i}">${esc(o)}</button>`).join('')}</div><p role="status">${esc(missionFeedback)}</p>${missionFeedback.startsWith('✓')?`<p>${esc(m[8])}</p><button data-say="${esc(m[7])}">🔊 聽句子</button>`:''}</div>`}
+const lessons=[
+['A1','冠詞與格位','主詞用 Nominativ，直接受詞通常用 Akkusativ；helfen 等動詞要求 Dativ。','Ich helfe dem Mann.｜我幫助那位男士。',[['Ich sehe ___ Mann.','den','dem','der','des',0,'sehen 的直接受詞用 Akkusativ。'],['Ich helfe ___ Frau.','die','der','das','den',1,'helfen 要求 Dativ。']]],
+['A1','主句語序','陳述句的限定動詞位於第二個句法位置。','Heute lerne ich Deutsch.｜今天我學德文。',[['Morgen ___ ich nach Köln.','ich fahre','fahre','fahren','gefahren',1,'時間放第一位，動詞仍在第二位。']]],
+['A2','Perfekt','haben 或 sein 加第二分詞；表示位置改變的不及物動詞常用 sein。','Ich bin nach Köln gefahren.｜我去了科隆。',[['Ich ___ gestern angekommen.','habe','bin','werde','hat',1,'ankommen 搭配 sein。'],['Ich habe das Buch ___.','lesen','gelesen','gelest','las',1,'lesen 的第二分詞是 gelesen。']]],
+['A2','雙向介詞','表示位置用 Dativ；表示移動的目的地用 Akkusativ。','Das Buch liegt auf dem Tisch.｜書在桌上。',[['Ich lege das Buch auf ___ Tisch.','dem','den','der','des',1,'放到桌上表示目的地。'],['Das Bild hängt an ___ Wand.','die','der','den','das',1,'位置用 Dativ。']]],
+['A2','反身動詞','反身代名詞依人稱及格位變化。','Ich interessiere mich für Musik.｜我對音樂有興趣。',[['Wir freuen ___ auf die Reise.','sich','uns','euch','mich',1,'wir 的反身代名詞是 uns。']]],
+['A2','形容詞字尾','定冠詞後的形容詞通常使用弱變化。','Ich kaufe einen neuen Mantel.｜我買一件新外套。',[['Mit einem ___ Freund.','guter','guten','gutes','gut',1,'Dativ 不定冠詞後使用 -en。']]],
+['B1','關係子句','關係代名詞的性與數取決於先行詞，格位取決於子句功能。','Die Frau, der ich helfe, ist nett.｜我幫助的女士很親切。',[['Der Mann, ___ ich sehe, ist nett.','der','dem','den','dessen',2,'sehen 的受詞為陽性 Akkusativ。'],['Die Kinder, ___ ich helfe, sind nett.','die','denen','deren','den',1,'複數 Dativ 關係代名詞為 denen。']]],
+['B1','從屬連接詞','weil、obwohl、dass、wenn 引導子句，限定動詞放句末。','Obwohl ich müde bin, lerne ich.｜雖然累，我仍學習。',[['Obwohl es regnet, ___ wir spazieren.','wir gehen','gehen','gegangen','geht',1,'從句占第一位，主句動詞緊接其後。']]],
+['B1','不定式子句','um … zu 表示目的，通常與主句共享主詞。','Ich lerne, um die Prüfung zu bestehen.｜我學習以通過考試。',[['Ich lerne, um in Deutschland ___.','studieren','zu studieren','studiert','zu studiert',1,'um … zu 搭配不定式。']]],
+['B1','Konjunktiv II','würde 加不定式表示假設；hätte、wäre 常用於願望與禮貌請求。','Ich hätte gern einen Kaffee.｜我想要一杯咖啡。',[['Wenn ich Zeit hätte, ___ ich reisen.','werde','würde','war','bin',1,'假設情境使用 würde。']]],
+['B1','被動式','過程被動式由 werden 加第二分詞構成。','Das Haus wird gebaut.｜房子正在興建。',[['Der Brief wird ___.','schreiben','geschrieben','schreibt','schrieb',1,'werden 加第二分詞。']]],
+['B2','Genitiv','陽性及中性名詞的 Genitiv 通常加 -s 或 -es。','Die Tür des Hauses ist offen.｜房子的門開著。',[['Wegen ___ Wetters bleiben wir zu Hause.','dem','das','des','den',2,'標準書面語 wegen 搭配 Genitiv。']]],
+['B2','間接引語','Konjunktiv I 常用於轉述他人的話。','Er sagt, er sei krank.｜他說他生病了。',[['Sie sagt, sie ___ keine Zeit.','habe','haben','hast','gehabt',0,'haben 的第三人稱 Konjunktiv I 是 habe。']]]];
+// Stable question order preserves existing wrong-question IDs.
+const drillNouns=[['Mann','der','男人'],['Frau','die','女人'],['Kind','das','孩子'],['Lehrer','der','老師'],['Studentin','die','女大學生'],['Mädchen','das','女孩'],['Freund','der','朋友'],['Nachbarin','die','鄰居'],['Baby','das','嬰兒'],['Arzt','der','醫生'],['Ärztin','die','女醫生'],['Pferd','das','馬'],['Hund','der','狗'],['Katze','die','貓'],['Tier','das','動物']];
+const articleOptions=['der','die','das','den','dem'];function articleQuestion(prompt,correct,explanation){let opts=[correct,...articleOptions.filter(x=>x!==correct)].slice(0,4);let shift=prompt.length%4;opts=opts.slice(shift).concat(opts.slice(0,shift));return [prompt,...opts,opts.indexOf(correct),explanation]}
+for(const [noun,gender,zh] of drillNouns){let acc=gender==='der'?'den':gender,dat=gender==='die'?'der':'dem';lessons[0][4].push(articleQuestion('Ich sehe ___ '+noun+'.',acc,'sehen 搭配 Akkusativ；'+gender+' → '+acc+'。'));lessons[0][4].push(articleQuestion('Ich helfe ___ '+noun+'.',dat,'helfen 搭配 Dativ；'+gender+' → '+dat+'。'));lessons[6][4].push(articleQuestion('Das ist '+gender+' '+noun+', ___ ich sehe.',acc,'關係代名詞依先行詞的性及子句中的 Akkusativ 決定。'));lessons[6][4].push(articleQuestion('Das ist '+gender+' '+noun+', ___ ich helfe.',dat,'helfen 要求 Dativ。'))}
+const objects=[['Tisch','der'],['Schrank','der'],['Stuhl','der'],['Wand','die'],['Tür','die'],['Fenster','das'],['Regal','das'],['Bett','das']];for(const [n,g] of objects){let a=g==='der'?'den':g,d=g==='die'?'der':'dem';lessons[3][4].push(articleQuestion('Ich stelle die Lampe neben ___ '+n+'.',a,'移動的目的地使用 Akkusativ。'));lessons[3][4].push(articleQuestion('Die Lampe steht neben ___ '+n+'.',d,'靜態位置使用 Dativ。'))}
+
+const extraGrammar=[
+[1,'Morgen ___ ich nach Köln.','fahre','ich fahre','fahren','gefahren','時間副詞在第一位，變位動詞在第二位。'],
+[1,'Nach dem Unterricht ___ wir Kaffee.','trinken','wir trinken','getrunken','trinkt','句首時間片語占第一位。'],
+[2,'Sie ___ gestern nach Berlin gefahren.','ist','hat','war','wird','fahren 表示移動時使用 sein。'],
+[2,'Ich ___ den Termin vergessen.','habe','bin','war','werde','vergessen 的完成式使用 haben。'],
+[2,'Wir haben die Wohnung ___.','besichtigt','gebesichtigt','besichtigen','besichtigte','be- 不可分前綴不加 ge-。'],
+[2,'Er hat mich gestern ___.','angerufen','geanrufen','anrufen','anruft','anrufen 的分詞為 angerufen。'],
+[4,'Ich interessiere ___ für Medien.','mich','mir','sich','mein','sich interessieren für 使用 Akkusativ。'],
+[4,'Ich wasche ___ die Hände.','mir','mich','mein','sich','已有直接受詞 die Hände，反身代名詞用 Dativ。'],
+[5,'Ich suche eine ___ Wohnung.','helle','hellen','helles','heller','陰性 Akkusativ，eine 後形容詞 -e。'],
+[5,'Mit einem ___ Freund gehe ich aus.','guten','guter','gutes','gute','Dativ 不定冠詞後形容詞 -en。'],
+[5,'Das ist ein ___ Angebot.','gutes','guten','gute','guter','中性 Nominativ，ein 後 -es。'],
+[6,'Die Frau, ___ ich geholfen habe, ist nett.','der','die','den','das','helfen 支配 Dativ，陰性關係代名詞 der。'],
+[6,'Das Buch, ___ ich lese, ist spannend.','das','dem','den','der','lesen 的直接受詞為 Akkusativ。'],
+[6,'Die Freunde, mit ___ ich wohne, sind nett.','denen','die','der','dem','複數 Dativ 關係代名詞 denen。'],
+[7,'Ich lerne Deutsch, weil ich in Köln ___ möchte.','studieren','möchte studieren','studiere','studiert','從句情態動詞在句尾，不定式在其前。'],
+[7,'Obwohl es regnet, ___ wir spazieren.','gehen','wir gehen','gegangen','geht','從句占主句第一位，主句動詞緊接逗號。'],
+[7,'Ich weiß nicht, ___ der Kurs beginnt.','wann','denn','deshalb','trotzdem','間接問句使用 wann。'],
+[8,'Ich lerne, um die Prüfung ___.','zu bestehen','bestehen zu','besteht','bestanden','um ... zu 表目的。'],
+[8,'Ich versuche, früh ___.','aufzustehen','zu aufstehen','aufstehen zu','aufgestanden','可分動詞 zu 放在前綴與詞幹之間。'],
+[9,'___ Sie mir bitte helfen?','Könnten','Können Sie','Könnt','Kann','Könnten Sie 是禮貌請求。'],
+[9,'Wenn ich mehr Zeit hätte, ___ ich mehr lesen.','würde','werde','wurde','war','非現實假設使用 Konjunktiv II。'],
+[10,'Die Wohnung ___ gerade renoviert.','wird','hat','ist worden','werden','現在式過程被動：werden + Partizip II。'],
+[10,'Der Brief wurde gestern ___.','geschrieben','schreiben','schreibt','geschreibte','被動句使用第二分詞。'],
+[11,'Wegen ___ Wetters bleiben wir zu Hause.','des schlechten','dem schlechtes','das schlechte','den schlechten','Genitiv 中性：des + -en，名詞加 -s。'],
+[12,'Er sagt, er ___ krank.','sei','bin','seien','seid','sein 的第三人稱 Konjunktiv I 為 sei。']
+];
+extraGrammar.forEach(([i,p,a,b,c,d,e],j)=>{let opts=[a,b,c,d],k=j%4;opts=opts.slice(4-k).concat(opts.slice(0,4-k));lessons[i][4].push([p,...opts,k,e])});
+s.grammar??={attempts:0,right:0,wrong:{},done:{}};let gl=-1,gq=0,gfeedback='',greview=false;function grammarView(){if(gl<0)return `<div class="passport"><small>GRAMMATIK AKADEMIE</small><h2>Deutsch verstehen.</h2><p>${lessons.length} 堂文法課 · ${lessons.reduce((n,l)=>n+l[4].length,0)} 題 · ${Object.keys(s.grammar.done).length} 堂完成 · ${s.grammar.attempts?Math.round(s.grammar.right/s.grammar.attempts*100):0}% 正確率</p><button id="greview">複習錯題 (${Object.keys(s.grammar.wrong).length})</button></div><div class="travelgrid">${lessons.map((l,i)=>`<div class="tile"><small>${l[0]}</small><h3>${l[1]}</h3><button data-gl="${i}">${s.grammar.done[i]?'✓ 再練習':'開始課程'}</button></div>`).join('')}</div>`;let l=lessons[gl],q=l[4][gq];return `<div class="panel"><button id="gback">返回課程</button><h2>${l[0]} · ${l[1]}</h2><p>${l[2]}</p><div class="ticket">${l[3]}</div><div class="gprogress"><span style="width:${(gq+1)/l[4].length*100}%"></span></div><p class="muted">${greview?"錯題複習":"第 "+(gq+1)+" / "+l[4].length+" 題"}</p><h3>${esc(q[0])}</h3><div class="traveloptions">${q.slice(1,5).map((v,i)=>`<button class="${gfeedback&&i===q[5]?'gcorrect':''}" data-ga="${i}" ${gfeedback?'disabled':''}>${esc(v)}</button>`).join('')}</div><p role="status">${esc(gfeedback)}</p>${gfeedback?'<button id="gnext">下一題</button>':''}</div>`}
+function render(){ $('nav').innerHTML=['查單字','每日推薦','單字庫','測驗','文法學院','德國探索','生活任務','城市指南','我的小屋','學習統計','設定'].map(t=>`<button class="${page===t?'alt':''}" data-page="${t}">${t}</button>`).join('');let h='';if(page==='查單字')h=`<div class="panel"><h2>Wörterbuch</h2><form id="search"><div class="line"><input id="term" placeholder="輸入德文、中文、日文或英文" required><button>查詢</button></div></form><p class="muted">共 ${db.length} 筆詞條 · ${db.filter(w=>w[2]).length} 筆有中文 · ${db.filter(w=>!w[2]).length} 筆缺中文。另有 ${db.filter(w=>w[8]==="auto").length} 筆自動翻譯待校對。完全使用本地詞庫，查無結果可手動新增。動詞顯示第三人稱現在式、過去式、完成式。</p></div><div id="results">${card(db[0])}</div>`;if(page==='每日推薦'){let a=daily();h=`<div class="panel"><h2>今日單字 · ${a.length} 個</h2><p>同詞性推薦，排除已記錄考過或推薦過的詞。詞庫不足時不以舊詞補足。</p><button id="all">全部收藏</button> <button id="dailytest">開始下一組測驗</button></div>`+a.map(card).join('')}if(page==='單字庫')h=`<div class="panel"><h2>Meine Wörter · ${s.saved.length}</h2><p>已熟練 ${s.master.length} 個</p><button id="test">測驗未熟練單字</button> <button id="review">複習收藏</button></div>`+s.saved.map(get).filter(Boolean).map(w=>card(w)+`<button class="alt" data-remove="${esc(w[0])}">移除收藏</button>`).join('');if(page==='測驗')h=current?`<div class="panel"><div class="muted">${current.d?'德翻中':'中翻德（名詞須含冠詞）'} · 剩餘 ${q.length+1} 項待熟練</div><h1>${esc(current.w[current.d?0:2])}</h1><form id="quiz"><input id="ans" autocomplete="off" ${locked?'disabled':''} placeholder="輸入答案"><p>${locked?`<b>${esc(feedback)}</b><br><button type="button" id="next">下一題</button>`:'<button>確認答案</button>'}</p></form><p>正確 ${stats.right} / ${stats.total} · 每個方向連續答對兩次才算熟練</p></div>`:`<div class="panel"><h2>${stats.total?'旅行印章已取得！':'準備好出發了嗎？'}</h2><p>${stats.total?'本輪正確率 '+Math.round(stats.right/stats.total*100)+'%':'從單字庫或每日推薦開始測驗。'}</p></div>`;if(page==='文法學院')h=grammarView();if(page==='德國探索')h=travelView();if(page==='生活任務')h=missionView()+cafeView();if(page==='我的小屋')h=roomView();if(page==='城市指南')h=placesView();if(page==='學習統計'){let days=Object.keys(s.activity).sort().reverse(),today=new Date().toLocaleDateString('sv-SE'),due=dueWords();let streak=0,d=new Date();if(!s.activity[today])d.setDate(d.getDate()-1);while(s.activity[d.toLocaleDateString('sv-SE')]){streak++;d.setDate(d.getDate()-1)}h=`<div class="panel"><h2>Meine Reise · 學習統計</h2><div class="grid"><div class="tile">累積正確率<h2>${s.attempts.total?Math.round(s.attempts.right/s.attempts.total*100)+'%':'尚無資料'}</h2></div><div class="tile">連續學習<h2>${streak} 天</h2></div><div class="tile">已熟練<h2>${s.master.length} 字</h2></div><div class="tile">待複習<h2>${due.length} 字</h2></div></div><p><button id="duequiz">開始間隔複習</button></p><p class="muted">統計自 5.0 起累積；舊版未記錄的答題次數不補造。</p></div><div class="panel"><h3>最近學習紀錄</h3>${days.slice(0,14).map(x=>`<p>${esc(x)} · ${s.activity[x]} 次作答</p>`).join('')||'尚無紀錄'}</div>`}if(page==='設定')h=`<div class="panel"><h2>詞庫來源與授權</h2><p>新增候選詞來自 FreeDict English–German Ding 1.9-fd1（Frank Richter、Einhard Leichtfuß、Sebastian Humenda；GPLv3 / AGPLv3）及 Japanese–German 0.2.0（James William Breen、EDRDG、WaDokuJT / Ulrich Apel；CC BY-SA 3.0）。經反向抽取、交叉比對與排序，非原詞典的人工校對結果。</p><p><a href="https://freedict.org/">FreeDict 原始資料與授權</a> · <a href="https://www.gnu.org/licenses/">GNU licenses</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p><p>中文候選來自 HanDeDict（Gábor L Ugray 發布，2026-12-15，CC BY-SA 3.0；<a href="https://handedict.zydeo.net/">來源</a>），經反向抽取。原始詞庫及轉換程式隨開發包提供；公開部署前請確認各資料授權義務。</p></div><div class="panel"><h2>學習偏好</h2><label>每日推薦數量 <select id="dailycount">${[10,15,20].map(n=>`<option ${Number(s.prefs.count)===n?"selected":""}>${n}</option>`).join('')}</select></label><p class="muted">新設定從下一天起生效。</p><h2>學習紀錄</h2><p>已推薦 ${s.recommended.length} 字 · 已熟練 ${s.master.length} 字 · 已考過或匯入排除 ${s.seen.length} 個詞。可匯入以前考過的單字，每行一個。</p><textarea id="old" rows="5" placeholder="der Tisch"></textarea><p><button id="import">匯入舊單字</button> <button id="backup">匯出備份</button></p><label>還原備份 <input type="file" id="restore" accept="application/json"></label></div><div class="panel"><h2>批次匯入詞條</h2><label>匯入 JSON、TSV 或文字詞庫 <input type="file" id="wordfile" accept=".json,.tsv,.txt"></label><p>每行七欄，以 | 或 Tab 分隔：德文、詞性、中文、日文、英文、形態變化、例句。詞性使用 v / der / die / das / adj。</p><textarea id="bulk" rows="6" style="width:100%" placeholder="德文|v|中文|日文|英文|變化|例句"></textarea><p><button id="bulkadd">匯入詞條</button></p><p id="bulkstatus" role="status"></p></div><div class="panel"><h2>新增詞條</h2><form id="custom">${['德文（名詞含冠詞）','詞性 v / der / die / das / adj','中文（同義詞用、分隔）','日文','英文','形態變化','德文例句','例句中文翻譯'].map((p,i)=>`<p><input ${i<3?'required':''} name="f${i}" placeholder="${p}"></p>`).join('')}<button>新增</button></form></div>`;$('app').innerHTML=h;if(page==='測驗'&&current){if(!locked)$('ans').focus();else $('next').focus()}}
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.page){page=d.page;render()}if(d.gl!==undefined){gl=Number(d.gl);gq=0;gfeedback='';greview=false;render()}if(b.id==='gback'){gl=-1;render()}if(b.id==='greview'){let k=Object.keys(s.grammar.wrong)[0];if(k){[gl,gq]=k.split(':').map(Number);greview=true;gfeedback='';render()}else alert('目前沒有錯題')}if(d.ga!==undefined&&!gfeedback){let q=lessons[gl][4][gq],k=gl+':'+gq,ok=Number(d.ga)===q[5];s.grammar.attempts++;if(ok){s.grammar.right++;delete s.grammar.wrong[k]}else s.grammar.wrong[k]=true;gfeedback=(ok?'✓ 正確！':'正解：'+q[q[5]+1]+'。')+' '+q[6];persist();render()}if(b.id==='gnext'){if(greview){let k=Object.keys(s.grammar.wrong).find(k=>k!==gl+':'+gq);if(k)[gl,gq]=k.split(':').map(Number);else gl=-1}else if(++gq>=lessons[gl][4].length){s.grammar.done[gl]=true;gl=-1;persist()}gfeedback='';render()}if(d.placefilter){placeFilter=d.placefilter;render()}if(d.placewish!==undefined||d.placevisit!==undefined){let i=Number(d.placewish??d.placevisit),r=s.travel.places[i]||{},k=d.placewish!==undefined?'wish':'visited';r[k]=!r[k];s.travel.places[i]=r;persist();render()}if(d.cafefilter){cafeFilter=d.cafefilter;render()}if(d.wish!==undefined){let i=Number(d.wish);s.travel.wishlist=s.travel.wishlist.includes(i)?s.travel.wishlist.filter(x=>x!==i):[...s.travel.wishlist,i];persist();render()}if(d.furniture){let f=furniture.find(x=>x[0]===d.furniture);if(f&&xp()>=f[3]){s.travel.room=s.travel.room.includes(f[0])?s.travel.room.filter(x=>x!==f[0]):[...s.travel.room,f[0]];persist();render()}}if(d.cafe!==undefined){let i=Number(d.cafe);s.travel.cafes=s.travel.cafes.includes(i)?s.travel.cafes.filter(x=>x!==i):[...s.travel.cafes,i];persist();render()}if(d.mission!==undefined){missionIndex=Number(d.mission);missionFeedback='';render()}if(b.id==='missionback'){missionIndex=null;render()}if(d.missionanswer!==undefined){let m=missions[missionIndex],opts=m.slice(4,7).sort((a,b)=>a.localeCompare(b));if(opts[Number(d.missionanswer)]===m[7]){if(!s.travel.missions.includes(missionIndex))s.travel.missions.push(missionIndex);missionFeedback='✓ 任務完成！';persist()}else missionFeedback='再試一次，想想情境需要什麼。';render()}if(d.city!==undefined){cityIndex=Number(d.city);travelStep=0;travelFeedback='';render()}if(b.id==='travelback'){cityIndex=null;render()}if(b.id==='travelstart'){travelStep=1;travelFeedback='';render()}if(d.travelanswer!==undefined){let c=cities[cityIndex],opts=[c[9],cities[(cityIndex+1)%cities.length][9],cities[(cityIndex+2)%cities.length][9]].sort((a,b)=>a.localeCompare(b));let ok=travelStep===1?opts[Number(d.travelanswer)]===c[9]:Number(d.travelanswer)===c[13];s.travel.answers++;if(ok){s.travel.right++;travelStep++;travelFeedback='';if(travelStep===3&&!s.travel.stamps.includes(cityIndex))s.travel.stamps.push(cityIndex)}else travelFeedback='再試一次！';persist();render()}if(d.save)save(d.save);if(d.say)say(d.say);if(d.remove){s.saved=s.saved.filter(x=>x!==d.remove);persist();render()}if(b.id==='all'){s.saved=[...new Set([...s.saved,...daily().map(w=>w[0])])];persist();render()}if(b.id==='dailytest')launch(daily().filter(w=>!s.master.includes(w[0])));if(b.id==='test')launch(s.saved.filter(w=>!s.master.includes(w)).map(get).filter(Boolean));if(b.id==='review')launch(s.saved.map(get).filter(Boolean));if(b.id==='next')next();if(b.id==='duequiz')launch(dueWords());if(b.id==='import'){s.seen=[...new Set([...s.seen,...$('old').value.split(/\n/).map(x=>x.trim()).filter(Boolean)])];s.today=(s.today||[]).filter(x=>!new Set(s.seen.map(lemmaKey)).has(lemmaKey(x)));persist();render()}if(b.id==='bulkadd'){let result=importRows($('bulk').value);$('bulkstatus').textContent=`新增 ${result.added} 字，重複 ${result.duplicates} 字，格式錯誤 ${result.invalid} 行。`;persist()}if(b.id==='backup'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='wortreise-backup.json';a.click();URL.revokeObjectURL(a.href)}});function dueWords(){let today=new Date().toLocaleDateString('sv-SE');return Object.entries(s.review).filter(([w,r])=>r.due<=today).map(([w])=>get(w)).filter(Boolean)}function importRows(text){let added=0,duplicates=0,invalid=0;let keys=new Set(db.map(w=>lemmaKey(w[0])));for(let line of text.split(/\r?\n/)){if(!line.trim())continue;let w=line.split(line.includes('\t')?'\t':'|').map(x=>x.trim());if(![7,8].includes(w.length)||!w[0]||!w[2]||!['v','der','die','das','adj'].includes(w[1])){invalid++;continue}if(['der','die','das'].includes(w[1])){if(/^(der|die|das) /i.test(w[0])&&!w[0].startsWith(w[1]+' ')){invalid++;continue}if(!w[0].startsWith(w[1]+' '))w[0]=w[1]+' '+w[0]}let k=lemmaKey(w[0]);if(keys.has(k)){duplicates++;continue}keys.add(k);db.push(w);s.custom.push(w);added++}return {added,duplicates,invalid}}let lookupSeq=0;function onlineLookup(term){$('results').innerHTML='<div class="panel">本地詞庫尚未收錄此詞。<p>可在設定中新增詞條。</p><button data-page="設定">前往新增</button></div>'}document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id.startsWith('journal-')){let i=Number(e.target.id.slice(8)),r=Object.fromEntries(new FormData(e.target));if(!cafes[i]||Number(r.cost)<0)return;s.travel.journal[i]=r;persist();render();return}if(e.target.id==='search'){lookupSeq++;let term=$('term').value;let t=norm(term);let a=db.filter(w=>w.slice(0,5).some((v,i)=>i!==1&&norm(v||'').includes(t))||norm(w[5]||'').split(/[^\p{L}]+/u).includes(t)||norm(w[0]).replace(/^(der|die|das) /,'')===t);if(a.length){$('results').innerHTML=a.sort((x,y)=>Number(lemmaKey(y[0])===lemmaKey(term))-Number(lemmaKey(x[0])===lemmaKey(term))).map(card).join('')}else onlineLookup(term)}if(e.target.id==='quiz')answer();if(e.target.id==='custom'){let w=[...new FormData(e.target).values()];if(db.some(x=>lemmaKey(x[0])===lemmaKey(w[0])))return alert('此詞已存在');if(!['v','der','die','das','adj'].includes(w[1]))return alert('請輸入指定詞性');db.push(w);s.custom.push(w);persist();page='查單字';render();$('results').innerHTML=card(w)}});document.addEventListener('change',async e=>{if(e.target.id==='dailycount'){s.prefs.count=Number(e.target.value);persist()}if(e.target.id==='wordfile'&&e.target.files[0]){try{let f=e.target.files[0],t=await f.text();if(f.name.endsWith('.json')){let a=JSON.parse(t);if(!Array.isArray(a)||!a.every(r=>Array.isArray(r)&&r.every(v=>typeof v==='string'&&!/[|\t\r\n]/.test(v))))throw Error();t=a.map(r=>r.join('|')).join('\n')}let r=importRows(t);persist();$('bulkstatus').textContent=`新增 ${r.added} 字，重複 ${r.duplicates} 字，錯誤 ${r.invalid} 行。`}catch(e){alert('詞庫格式不正確')}}if(e.target.id==='restore' &&e.target.files[0]){try{let x=JSON.parse(await e.target.files[0].text());if(!['saved','seen','master','custom'].every(k=>Array.isArray(x[k])))throw Error();s=x;persist();location.reload()}catch(e){alert('備份格式不正確')}}});render();</script></html>
